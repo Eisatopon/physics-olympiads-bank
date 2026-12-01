@@ -71,6 +71,7 @@
     /* physics rows (oibf, izho below) */
     --plancks: #6a3fb5; --plancks-ink: #45297a; --plancks-tint: #efe9f8;
     --greece: #1f5fbf; --greece-ink: #163f82; --greece-tint: #e6eefb;
+    --bphor1: #6a1b9a; --bphor1-ink: #4a126c; --bphor1-tint: #f1e5f7;
     --bphor2: #ad1457; --bphor2-ink: #780e3c; --bphor2-tint: #fbe4ee;
     --cpho: #c62828; --cpho-ink: #8f1c1c; --cpho-tint: #fbe3e3;
     --eefo: #0072ce; --eefo-ink: #004a87; --eefo-tint: #e3f0fb;
@@ -325,6 +326,7 @@
 .problem, .ex-item { --f: var(--ink); }  /* default row colour: the physics rows have no own palette */
 .f-plancks { --f: var(--plancks); --f-ink: var(--plancks-ink); --f-tint: var(--plancks-tint); }
 .f-greece { --f: var(--greece); --f-ink: var(--greece-ink); --f-tint: var(--greece-tint); }
+.f-bphor1 { --f: var(--bphor1); --f-ink: var(--bphor1-ink); --f-tint: var(--bphor1-tint); }
 .f-bphor2 { --f: var(--bphor2); --f-ink: var(--bphor2-ink); --f-tint: var(--bphor2-tint); }
 .f-cpho { --f: var(--cpho); --f-ink: var(--cpho-ink); --f-tint: var(--cpho-tint); }
 .f-eefo { --f: var(--eefo); --f-ink: var(--eefo-ink); --f-tint: var(--eefo-tint); }
@@ -1213,10 +1215,10 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261124-norway';
+const DATA_VERSION = '20261201-bphor1';
 const FIRST = 1967, LAST = 2026;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', plancks: 'world', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
+const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', plancks: 'world', bphor1: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-physics:set:v1';  // same origin as the math bank: keep the keys apart
@@ -1224,6 +1226,7 @@ const STORAGE_KEY = 'eisatopon-physics:set:v1';  // same origin as the math bank
 const COUNTRIES = [
     { key: 'plancks', name: 'PLANCKS', flag: '🎓', file: 'PLANCKS-problems.json', titled: true, kind: 'years', scope: 'undergraduate', full: 'PLANCKS (IAPS), international final of the theoretical physics competition for undergraduate and master students' },
     { key: 'greece', name: 'Greece', flag: '🇬🇷', file: 'Greece-EEF-problems.json', titled: true, kind: 'years', full: 'Panhellenic Physics Competition of the Hellenic Physical Society (ΕΕΦ), Grades 10–12 national final · English translation · problems © ΕΕΦ' },
+    { key: 'bphor1', name: 'BPhO Round 1', flag: '🇬🇧', file: 'BPhO-R1-problems.json', titled: true, kind: 'years', full: 'British Physics Olympiad, Round 1 (Section 1 short problems, Section 2 long questions) · problems © BPhO' },
     { key: 'bphor2', name: 'BPhO Round 2', flag: '🇬🇧', file: 'BPhO-R2-problems.json', titled: true, kind: 'years', full: 'British Physics Olympiad, Round 2 (Paper 3 until 2010) · problems © BPhO' },
     { key: 'cpho', name: 'China', flag: '🇨🇳', file: 'CPhO-problems.json', kind: 'years', full: 'Chinese Physics Olympiad (Chinese Physical Society), final and semifinal theory · English translation' },
     { key: 'eefo', name: 'Estonia', flag: '🇪🇪', file: 'Estonia-EFO-problems.json', titled: true, kind: 'years', full: 'Estonian Physics Olympiad (Eesti koolinoorte füüsikaolümpiaad), final round, gymnasium paper, grades 10–12 · Estonian original and English' },
@@ -2384,6 +2387,7 @@ const ORGS = {
     apho: ['APhO', 'the Asian Physics Olympiad (host organisers)', 'the APhO organisers'],
     nbpho: ['NBPhO', 'the Nordic-Baltic Physics Olympiad (formerly the Estonian-Finnish Olympiad) committee', 'the NBPhO organisers'],
     plancks: ['PLANCKS', 'IAPS (International Association of Physics Students) and the PLANCKS organising committees', 'the PLANCKS organisers'],
+    bphor1: ['BPhO Round 1', 'the British Physics Olympiad', 'British Physics Olympiad'],
     bphor2: ['BPhO Round 2', 'the British Physics Olympiad', 'British Physics Olympiad'],
     cap: ['CAP Prize Exam', 'the Canadian Association of Physicists / Canadian Physics Olympiad', 'Canadian Association of Physicists'],
     aso: ['ASO Physics', 'Australian Science Innovations (Australian Science Olympiads)', 'Australian Science Innovations'],

@@ -74,6 +74,7 @@
     --bphor1: #6a1b9a; --bphor1-ink: #4a126c; --bphor1-tint: #f1e5f7;
     --bphospc: #a0458f; --bphospc-ink: #6e2c62; --bphospc-tint: #f6e8f3;
     --bphoipc: #3f7f9c; --bphoipc-ink: #285a70; --bphoipc-tint: #e6f1f6;
+    --bphopc: #5c4fb0; --bphopc-ink: #3e3480; --bphopc-tint: #ebe9f7;
     --bphor2: #ad1457; --bphor2-ink: #780e3c; --bphor2-tint: #fbe4ee;
     --cpho: #c62828; --cpho-ink: #8f1c1c; --cpho-tint: #fbe3e3;
     --eefo: #0072ce; --eefo-ink: #004a87; --eefo-tint: #e3f0fb;
@@ -331,6 +332,7 @@
 .f-bphor1 { --f: var(--bphor1); --f-ink: var(--bphor1-ink); --f-tint: var(--bphor1-tint); }
 .f-bphospc { --f: var(--bphospc); --f-ink: var(--bphospc-ink); --f-tint: var(--bphospc-tint); }
 .f-bphoipc { --f: var(--bphoipc); --f-ink: var(--bphoipc-ink); --f-tint: var(--bphoipc-tint); }
+.f-bphopc { --f: var(--bphopc); --f-ink: var(--bphopc-ink); --f-tint: var(--bphopc-tint); }
 .f-bphor2 { --f: var(--bphor2); --f-ink: var(--bphor2-ink); --f-tint: var(--bphor2-tint); }
 .f-cpho { --f: var(--cpho); --f-ink: var(--cpho-ink); --f-tint: var(--cpho-tint); }
 .f-eefo { --f: var(--eefo); --f-ink: var(--eefo-ink); --f-tint: var(--eefo-tint); }
@@ -1028,7 +1030,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://archimedes.eisatopon.gr/#dataset",
    "name": "Archimedes – World Physics Olympiads Bank",
-   "description": "Archimedes – World Physics Olympiads Bank: 8,250 problem statements of physics olympiads and related competitions (36 collections: APhO, Australia, BPhO Intermediate Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, Germany, Greece, Greece – Panhellenic Exams, India, India – JEE Advanced, IPhO, IZhO, Japan, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2026, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
+   "description": "Archimedes – World Physics Olympiads Bank: 8,319 problem statements of physics olympiads and related competitions (37 collections: APhO, Australia, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, Germany, Greece, Greece – Panhellenic Exams, India, India – JEE Advanced, IPhO, IZhO, Japan, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2026, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
    "url": "https://archimedes.eisatopon.gr/",
    "keywords": [
     "physics",
@@ -1037,6 +1039,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
     "APhO",
     "Australia",
     "BPhO Intermediate Physics Challenge",
+    "BPhO Physics Challenge",
     "BPhO Round 1",
     "BPhO Round 2",
     "BPhO Senior Physics Challenge",
@@ -1106,6 +1109,10 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "url": "https://www.bpho.org.uk/Papers/IPC/",
+     "verification": "unverified"
+    },
+    {
+     "url": "https://www.bpho.org.uk/Papers/PC/",
      "verification": "unverified"
     },
     {
@@ -1299,6 +1306,12 @@ dialog p { color: var(--muted); font-size: .92rem; }
      "name": "BPhO Intermediate Physics Challenge",
      "encodingFormat": "application/json",
      "contentUrl": "https://archimedes.eisatopon.gr/BPhO-IPC-problems.json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "BPhO Physics Challenge",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://archimedes.eisatopon.gr/BPhO-PC-problems.json"
     },
     {
      "@type": "DataDownload",
@@ -1737,10 +1750,10 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261205-bphoipc';
+const DATA_VERSION = '20261205-bphopc';
 const FIRST = 1967, LAST = 2026;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
+const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-physics:set:v1';  // same origin as the math bank: keep the keys apart
@@ -1751,6 +1764,7 @@ const COUNTRIES = [
     { key: 'bphor1', name: 'BPhO Round 1', flag: '🇬🇧', file: 'BPhO-R1-problems.json', titled: true, kind: 'years', full: 'British Physics Olympiad, Round 1 (Section 1 short problems, Section 2 long questions) · problems © BPhO' },
     { key: 'bphospc', name: 'BPhO Senior Physics Challenge', flag: '🇬🇧', file: 'BPhO-SPC-problems.json', titled: true, kind: 'years', full: 'British Physics Olympiad, Senior Physics Challenge (Year 12; AS Challenge until 2019): multiple choice and written questions · problems © BPhO' },
     { key: 'bphoipc', name: 'BPhO Intermediate Physics Challenge', flag: '🇬🇧', file: 'BPhO-IPC-problems.json', titled: true, kind: 'years', full: 'British Physics Olympiad, Intermediate Physics Challenge (Year 11; Physics Challenge until 2019): multiple choice, short and longer questions · problems © BPhO' },
+    { key: 'bphopc', name: 'BPhO Physics Challenge', flag: '🇬🇧', file: 'BPhO-PC-problems.json', titled: true, kind: 'years', full: 'British Physics Olympiad, Physics Challenge (Year 13; A2 Challenge 2012–2019, Paper 1 until 2011), sat in September/October · problems © BPhO' },
     { key: 'bphor2', name: 'BPhO Round 2', flag: '🇬🇧', file: 'BPhO-R2-problems.json', titled: true, kind: 'years', full: 'British Physics Olympiad, Round 2 (Paper 3 until 2010) · problems © BPhO' },
     { key: 'cpho', name: 'China', flag: '🇨🇳', file: 'CPhO-problems.json', kind: 'years', full: 'Chinese Physics Olympiad (Chinese Physical Society), final and semifinal theory · English translation' },
     { key: 'eefo', name: 'Estonia', flag: '🇪🇪', file: 'Estonia-EFO-problems.json', titled: true, kind: 'years', full: 'Estonian Physics Olympiad (Eesti koolinoorte füüsikaolümpiaad), final round, gymnasium paper, grades 10–12 · Estonian original and English' },
@@ -2914,6 +2928,7 @@ const ORGS = {
     bphor1: ['BPhO Round 1', 'the British Physics Olympiad', 'British Physics Olympiad'],
     bphospc: ['BPhO Senior Physics Challenge', 'the British Physics Olympiad', 'British Physics Olympiad'],
     bphoipc: ['BPhO Intermediate Physics Challenge', 'the British Physics Olympiad', 'British Physics Olympiad'],
+    bphopc: ['BPhO Physics Challenge', 'the British Physics Olympiad', 'British Physics Olympiad'],
     bphor2: ['BPhO Round 2', 'the British Physics Olympiad', 'British Physics Olympiad'],
     cap: ['CAP Prize Exam', 'the Canadian Association of Physicists / Canadian Physics Olympiad', 'Canadian Association of Physicists'],
     aso: ['ASO Physics', 'Australian Science Innovations (Australian Science Olympiads)', 'Australian Science Innovations'],

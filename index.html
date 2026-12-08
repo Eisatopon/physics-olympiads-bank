@@ -97,6 +97,7 @@
     --aso: #0a7d6e; --aso-ink: #055046; --aso-tint: #dff3ef;
     --cap: #d84315; --cap-ink: #9a2f0e; --cap-tint: #fde9e2;
     --usapho: #5b3fa0; --usapho-ink: #3f2b70; --usapho-tint: #ece6f7;
+    --fma: #2f6f9f; --fma-ink: #1f4c6e; --fma-tint: #e5eff7;
     --apho: #2e7d32; --apho-ink: #1f5723; --apho-tint: #e3f2e4;
     --nbpho: #4891d9; --nbpho-ink: #2b5e94; --nbpho-tint: #e6f0fb;
     --eupho: #283593; --eupho-ink: #1a237e; --eupho-tint: #e8eaf6;
@@ -355,6 +356,7 @@
 .f-aso { --f: var(--aso); --f-ink: var(--aso-ink); --f-tint: var(--aso-tint); }
 .f-cap { --f: var(--cap); --f-ink: var(--cap-ink); --f-tint: var(--cap-tint); }
 .f-usapho { --f: var(--usapho); --f-ink: var(--usapho-ink); --f-tint: var(--usapho-tint); }
+.f-fma { --f: var(--fma); --f-ink: var(--fma-ink); --f-tint: var(--fma-tint); }
 .f-apho { --f: var(--apho); --f-ink: var(--apho-ink); --f-tint: var(--apho-tint); }
 .f-nbpho { --f: var(--nbpho); --f-ink: var(--nbpho-ink); --f-tint: var(--nbpho-tint); }
 .f-eupho { --f: var(--eupho); --f-ink: var(--eupho-ink); --f-tint: var(--eupho-tint); }
@@ -1030,7 +1032,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://archimedes.eisatopon.gr/#dataset",
    "name": "Archimedes – World Physics Olympiads Bank",
-   "description": "Archimedes – World Physics Olympiads Bank: 8,319 problem statements of physics olympiads and related competitions (37 collections: APhO, Australia, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, Germany, Greece, Greece – Panhellenic Exams, India, India – JEE Advanced, IPhO, IZhO, Japan, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2026, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
+   "description": "Archimedes – World Physics Olympiads Bank: 8,932 problem statements of physics olympiads and related competitions (38 collections: APhO, Australia, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, Germany, Greece, Greece – Panhellenic Exams, India, India – JEE Advanced, IPhO, IZhO, Japan, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2026, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
    "url": "https://archimedes.eisatopon.gr/",
    "keywords": [
     "physics",
@@ -1049,6 +1051,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
     "Czechia",
     "Estonia",
     "EuPhO",
+    "F=ma",
     "Germany",
     "Greece",
     "Greece – Panhellenic Exams",
@@ -1157,6 +1160,10 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "url": "https://eupho.ee/",
+     "verification": "unverified"
+    },
+    {
+     "url": "https://www.aapt.org/physicsteam/PT-exams.cfm",
      "verification": "unverified"
     },
     {
@@ -1366,6 +1373,12 @@ dialog p { color: var(--muted); font-size: .92rem; }
      "name": "EuPhO",
      "encodingFormat": "application/json",
      "contentUrl": "https://archimedes.eisatopon.gr/EuPhO-theory-problems.json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "F=ma",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://archimedes.eisatopon.gr/USA-Fma-problems.json"
     },
     {
      "@type": "DataDownload",
@@ -1750,10 +1763,10 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261205-bphopc';
+const DATA_VERSION = '20261208-fma';
 const FIRST = 1967, LAST = 2026;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
+const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-physics:set:v1';  // same origin as the math bank: keep the keys apart
@@ -1787,6 +1800,7 @@ const COUNTRIES = [
     { key: 'aso', name: 'Australia', flag: '🇦🇺', file: 'ASO-Physics-problems.json', titled: true, kind: 'years', full: 'Australian Science Olympiad – Physics (Australian Science Innovations) · problems © ASI' },
     { key: 'cap', name: 'Canada', flag: '🇨🇦', file: 'CAP-problems.json', kind: 'years', full: 'CAP High School/CEGEP Prize Exam (Canadian Physics Olympiad), Sections A and B · problems © CAP / CPO' },
     { key: 'usapho', name: 'USAPhO', flag: '🇺🇸', file: 'USAPhO-problems.json', kind: 'years', full: 'United States Physics Olympiad (AAPT), Parts A and B · problems © AAPT', credit: 'Adapted from USAPhO (retyped, statement only). © AAPT. Not affiliated with AAPT, USAPhO or the U.S. Physics Team.' },
+    { key: 'fma', name: 'F=ma', flag: '🇺🇸', file: 'USA-Fma-problems.json', kind: 'years', full: 'United States F=ma exam (AAPT), first round of the U.S. Physics Team selection: multiple choice · problems © AAPT', credit: 'Adapted from the AAPT F=ma exam (retyped, statement only). © AAPT. Not affiliated with AAPT, USAPhO or the U.S. Physics Team.' },
     { key: 'apho', name: 'APhO', flag: '🌏', file: 'APhO-theory-problems.json', titled: true, kind: 'years', scope: 'regional', full: 'Asian Physics Olympiad, theoretical problems' },
     { key: 'nbpho', name: 'NBPhO', flag: '🌍', file: 'NBPhO-problems.json', titled: true, kind: 'years', scope: 'regional', full: 'Nordic-Baltic Physics Olympiad (formerly Estonian-Finnish Olympiad), theoretical problems, numbered as printed' },
     { key: 'eupho', name: 'EuPhO', flag: '🇪🇺', file: 'EuPhO-theory-problems.json', titled: true, kind: 'years', scope: 'regional', full: 'European Physics Olympiad, theoretical problems' },
@@ -2916,6 +2930,7 @@ async function openRelatedProblem(uid) {
 /* Per-problem credit lines requested by organisers (shown on cards, in print and in Ask AI prompts). */
 const CREDITS = {
     usapho: p => '© AAPT · adapted from USAPhO',
+    fma: p => '© AAPT · adapted from the F=ma exam',
 };
 // Every other row: competition, original organiser, rights holder and what this bank changed.
 // [competition, organiser, rights holder, language of the official paper if it is translated]
@@ -2967,7 +2982,7 @@ function orgCredit(p) {
 }
 function creditText(p) { return CREDITS[p.country] ? CREDITS[p.country](p) : orgCredit(p); }
 function orgDisclaimer(key) {
-    if (key === 'usapho') return 'Not affiliated with, endorsed by or supported by AAPT, USAPhO or the U.S. Physics Team.';
+    if (key === 'usapho' || key === 'fma') return 'Not affiliated with, endorsed by or supported by AAPT, USAPhO or the U.S. Physics Team.';
     return ORGS[key] ? `Not affiliated with, endorsed by or supported by ${ORGS[key][1]}.` : '';
 }
 function creditHtml(p) { const t = creditText(p); return t ? `<p class="p-credit">${esc(t)}</p>` : ''; }

@@ -1032,7 +1032,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://archimedes.eisatopon.gr/#dataset",
    "name": "Archimedes – World Physics Olympiads Bank",
-   "description": "Archimedes – World Physics Olympiads Bank: 8,932 problem statements of physics olympiads and related competitions (38 collections: APhO, Australia, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, Germany, Greece, Greece – Panhellenic Exams, India, India – JEE Advanced, IPhO, IZhO, Japan, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2026, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
+   "description": "Archimedes – World Physics Olympiads Bank: 9,006 problem statements of physics olympiads and related competitions (38 collections: APhO, Australia, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, Germany, Greece, Greece – Panhellenic Exams, India, India – JEE Advanced, IPhO, IZhO, Japan, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2026, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
    "url": "https://archimedes.eisatopon.gr/",
    "keywords": [
     "physics",
@@ -1168,6 +1168,10 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "url": "https://www.scienceolympiaden.de/ipho/internationale-physik-olympiade-material-download/aufgaben",
+     "verification": "unverified"
+    },
+    {
+     "url": "https://www.scienceolympiaden.de/ipho/internationale-physik-olympiade-material-download/aufgaben/1-erste-runde",
      "verification": "unverified"
     },
     {
@@ -1763,7 +1767,7 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261208-fma';
+const DATA_VERSION = '20261210-germanyr1';
 const FIRST = 1967, LAST = 2026;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
 const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
@@ -1781,7 +1785,7 @@ const COUNTRIES = [
     { key: 'bphor2', name: 'BPhO Round 2', flag: '🇬🇧', file: 'BPhO-R2-problems.json', titled: true, kind: 'years', full: 'British Physics Olympiad, Round 2 (Paper 3 until 2010) · problems © BPhO' },
     { key: 'cpho', name: 'China', flag: '🇨🇳', file: 'CPhO-problems.json', kind: 'years', full: 'Chinese Physics Olympiad (Chinese Physical Society), final and semifinal theory · English translation' },
     { key: 'eefo', name: 'Estonia', flag: '🇪🇪', file: 'Estonia-EFO-problems.json', titled: true, kind: 'years', full: 'Estonian Physics Olympiad (Eesti koolinoorte füüsikaolümpiaad), final round, gymnasium paper, grades 10–12 · Estonian original and English' },
-    { key: 'germany', name: 'Germany', flag: '🇩🇪', file: 'Germany-PhysikOlympiade-problems.json', titled: true, kind: 'years', full: 'PhysikOlympiade in Deutschland (selection competition for the IPhO), Round 2, with sample problems of Rounds 3–4 · German original and English translation' },
+    { key: 'germany', name: 'Germany', flag: '🇩🇪', file: 'Germany-PhysikOlympiade-problems.json', titled: true, kind: 'years', full: 'PhysikOlympiade in Deutschland (selection competition for the IPhO), Rounds 1 and 2, with sample problems of Rounds 3–4 · German original and English translation' },
     { key: 'jpho', name: 'Japan', flag: '🇯🇵', file: 'JPhO-problems.json', kind: 'years', full: 'Physics Challenge (Japan Physics Olympiad), Second Challenge theory · English translation' },
     { key: 'nlnno', name: 'Netherlands', flag: '🇳🇱', file: 'Netherlands-NNO-problems.json', kind: 'years', full: 'Dutch National Physics Olympiad (Nationale Natuurkunde Olympiade), final round, theory · Dutch original and English translation' },
     { key: 'norway', name: 'Norway', flag: '🇳🇴', file: 'Norway-Fysikkolympiaden-problems.json', kind: 'years', full: 'Norwegian Physics Olympiad (Fysikkolympiaden), Second Round and Norwegian Final · Norwegian original and English translation' },

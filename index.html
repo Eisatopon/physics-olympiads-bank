@@ -98,6 +98,7 @@
     --cap: #d84315; --cap-ink: #9a2f0e; --cap-tint: #fde9e2;
     --usapho: #5b3fa0; --usapho-ink: #3f2b70; --usapho-tint: #ece6f7;
     --fma: #2f6f9f; --fma-ink: #1f4c6e; --fma-tint: #e5eff7;
+    --unamouc: #1f4e8c; --unamouc-ink: #153661; --unamouc-tint: #e7eef8;
     --nsep: #2e7d5b; --nsep-ink: #1e5640; --nsep-tint: #e6f3ec;
     --brawl: #b5542a; --brawl-ink: #7d3a1c; --brawl-tint: #f8ebe4;
     --apho: #2e7d32; --apho-ink: #1f5723; --apho-tint: #e3f2e4;
@@ -359,6 +360,7 @@
 .f-cap { --f: var(--cap); --f-ink: var(--cap-ink); --f-tint: var(--cap-tint); }
 .f-usapho { --f: var(--usapho); --f-ink: var(--usapho-ink); --f-tint: var(--usapho-tint); }
 .f-fma { --f: var(--fma); --f-ink: var(--fma-ink); --f-tint: var(--fma-tint); }
+.f-unamouc { --f: var(--unamouc); --f-ink: var(--unamouc-ink); --f-tint: var(--unamouc-tint); }
 .f-nsep { --f: var(--nsep); --f-ink: var(--nsep-ink); --f-tint: var(--nsep-tint); }
 .f-brawl { --f: var(--brawl); --f-ink: var(--brawl-ink); --f-tint: var(--brawl-tint); }
 .f-apho { --f: var(--apho); --f-ink: var(--apho-ink); --f-tint: var(--apho-tint); }
@@ -1036,7 +1038,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://archimedes.eisatopon.gr/#dataset",
    "name": "Archimedes – World Physics Olympiads Bank",
-   "description": "Archimedes – World Physics Olympiads Bank: 10,515 problem statements of physics olympiads and related competitions (40 collections: APhO, Australia, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, Germany, Greece, Greece – Panhellenic Exams, India, India – JEE Advanced, India – NSEP, IPhO, IZhO, Japan, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Brawl Online, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2027, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
+   "description": "Archimedes – World Physics Olympiads Bank: 10,981 problem statements of physics olympiads and related competitions (41 collections: APhO, Australia, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, Germany, Greece, Greece – Panhellenic Exams, India, India – JEE Advanced, India – NSEP, IPhO, IZhO, Japan, Mexico – UNAM OUC, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Brawl Online, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2027, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
    "url": "https://archimedes.eisatopon.gr/",
    "keywords": [
     "physics",
@@ -1065,6 +1067,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
     "IPhO",
     "IZhO",
     "Japan",
+    "Mexico – UNAM OUC",
     "NBPhO",
     "Netherlands",
     "Norway",
@@ -1218,6 +1221,10 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "url": "https://www.jpho.jp/challenge/c-exam.html",
+     "verification": "unverified"
+    },
+    {
+     "url": "https://www.olimpiadas.unam.mx/anteriores/",
      "verification": "unverified"
     },
     {
@@ -1451,6 +1458,12 @@ dialog p { color: var(--muted); font-size: .92rem; }
      "name": "Japan",
      "encodingFormat": "application/json",
      "contentUrl": "https://archimedes.eisatopon.gr/JPhO-problems.json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "Mexico – UNAM OUC",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://archimedes.eisatopon.gr/Mexico-UNAM-OUC-Fisica-problems.json"
     },
     {
      "@type": "DataDownload",
@@ -1793,10 +1806,10 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261210-nsep';
+const DATA_VERSION = '20261210-unamouc';
 const FIRST = 1967, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', brawl: 'world', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', nsep: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
+const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', unamouc: 'americas', brawl: 'world', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', nsep: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-physics:set:v1';  // same origin as the math bank: keep the keys apart
@@ -1832,6 +1845,7 @@ const COUNTRIES = [
     { key: 'cap', name: 'Canada', flag: '🇨🇦', file: 'CAP-problems.json', kind: 'years', full: 'CAP High School/CEGEP Prize Exam (Canadian Physics Olympiad), Sections A and B · problems © CAP / CPO' },
     { key: 'usapho', name: 'USAPhO', flag: '🇺🇸', file: 'USAPhO-problems.json', kind: 'years', full: 'United States Physics Olympiad (AAPT), Parts A and B · problems © AAPT', credit: 'Adapted from USAPhO (retyped, statement only). © AAPT. Not affiliated with AAPT, USAPhO or the U.S. Physics Team.' },
     { key: 'fma', name: 'F=ma', flag: '🇺🇸', file: 'USA-Fma-problems.json', kind: 'years', full: 'United States F=ma exam (American Association of Physics Teachers, AAPT), first round of the U.S. Physics Team selection: multiple choice · problems © AAPT', credit: 'Adapted from the AAPT F=ma exam (retyped, statement only). © AAPT. Not affiliated with AAPT, USAPhO or the U.S. Physics Team.' },
+    { key: 'unamouc', name: 'Mexico – UNAM OUC', flag: '🇲🇽', file: 'Mexico-UNAM-OUC-Fisica-problems.json', kind: 'years', full: 'Olimpiada Universitaria del Conocimiento (OUC) of the Universidad Nacional Autónoma de México (UNAM), Physics: multiple choice · Spanish original and English translation · problems © UNAM' },
     { key: 'brawl', name: 'Physics Brawl Online', flag: '🌐', file: 'Physics-Brawl-Online-problems.json', titled: true, kind: 'years', scope: 'international', full: 'Physics Brawl Online (FYKOS, Charles University, Prague): international online team competition, main problems and thematic series · problems © FYKOS, CC BY-SA 3.0' },
     { key: 'apho', name: 'APhO', flag: '🌏', file: 'APhO-theory-problems.json', titled: true, kind: 'years', scope: 'regional', full: 'Asian Physics Olympiad, theoretical problems' },
     { key: 'nbpho', name: 'NBPhO', flag: '🌍', file: 'NBPhO-problems.json', titled: true, kind: 'years', scope: 'regional', full: 'Nordic-Baltic Physics Olympiad (formerly Estonian-Finnish Olympiad), theoretical problems, numbered as printed' },
@@ -2995,6 +3009,7 @@ const ORGS = {
     moscow: ['Moscow Physics Olympiad', 'the organisers of the Moscow School Olympiad in Physics', 'the Moscow Olympiad organisers', 'Russian'],
     inpho: ['INPhO', 'HBCSE (Homi Bhabha Centre for Science Education, TIFR)', 'HBCSE'],
     nsep: ['NSEP', 'the Indian Association of Physics Teachers (IAPT)', 'Indian Association of Physics Teachers (IAPT)'],
+    unamouc: ['UNAM OUC Física', 'the Universidad Nacional Autónoma de México (UNAM), Olimpiada Universitaria del Conocimiento', 'Universidad Nacional Autónoma de México (UNAM)', 'Spanish'],
     cpho: ['CPhO', 'the Chinese Physical Society', 'Chinese Physical Society', 'Chinese'],
     jpho: ['Physics Challenge (JPhO)', 'the Japan Physics Olympiad Committee (JPhO)', 'JPhO', 'Japanese'],
     nlnno: ['Natuurkunde Olympiade', 'the Stichting Natuurkunde Olympiade Nederland', 'Stichting Natuurkunde Olympiade Nederland', 'Dutch'],

@@ -49,6 +49,507 @@
    ]
   },
   {
+   "year": 2003,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Written questions",
+     "title": "Take-off of a Boeing 737",
+     "problem": "Question 1\n\nA Boeing 737 has a mass of $58{,}000\\ \\mathrm{kg}$ and reaches a take-off speed of $285\\ \\mathrm{km/h}$ at the end of the runway after $30\\ \\mathrm{s}$ of acceleration. It has two engines, each capable of producing a thrust of $90{,}000\\ \\mathrm{N}$. Calculate the acceleration in $\\mathrm{m/s^{2}}$, assuming it is uniform, and the force required to produce it. Explain why your answer does not match the thrust data for the engines. [4]"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Written questions",
+     "title": "Speed of comets",
+     "problem": "Question 2\n\nComets usually travel on highly elliptical orbits around the Sun. They travel much faster when closer to the Sun than they do when they are further away. Why is this? [4]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Written questions",
+     "title": "Specific heat capacity of water",
+     "problem": "Question 3\n\nThe specific heat capacity of a substance is defined as the energy required to raise $1\\ \\mathrm{kg}$ of the substance by $1\\ ^\\circ\\mathrm{C}$.\n\n(a) A kettle with a power rating of $2.0\\ \\mathrm{kW}$ takes $1.4$ minutes to raise the temperature of $500\\ \\mathrm{g}$ of water from $20\\ ^\\circ\\mathrm{C}$ to $100\\ ^\\circ\\mathrm{C}$. Calculate the specific heat capacity of water. [3]\n\n(b) Some hot water is added to three times its mass of water at $10\\ ^\\circ\\mathrm{C}$ and the resulting temperature is $20\\ ^\\circ\\mathrm{C}$. Calculate the temperature of the hot water. [3]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Written questions",
+     "title": "Traffic light circuit with diodes",
+     "problem": "Question 4\n\nThe diagram below shows a 'traffic light' system. A cell is connected to terminals X and Y.\n\n(a) Explain how you connect the circuit to light the red lamp, and how you connect it to light the green lamp. [4]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2003-1-4-fig1.png\n\n(b) You can switch the red to green by connecting a DPDT (double pole double throw) switch into the circuit as shown below. This type of switch is shown in the diagram below. With the switch in the UP position, X is connected to M, and Y to P. When the switch is flicked DOWN, X is connected to N, and Y to Q.\n\nShow how to connect M, N, P and Q to the traffic light in order that UP lights the red light, and DOWN lights the green one. [2]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2003-1-4-fig2.png\n\n(c) To what would you connect the traffic light circuit to light both lamps at once? [1]"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Written questions",
+     "title": "Moments and the metre rule",
+     "problem": "Question 5\n\n(a) Define the moment of a force about a point. [2]\n\n(b) Describe how you would use a metre rule, a $100\\ \\mathrm{g}$ mass and some thread in order to find the mass of an apple. [2]\n\n(c) A uniform metre rule of weight $0.9\\ \\mathrm{N}$ is suspended horizontally by two vertical loops of thread $A$ and $B$, placed at $20\\ \\mathrm{cm}$ and $30\\ \\mathrm{cm}$ from its ends respectively. Find positions on the rule at which a $2\\ \\mathrm{N}$ weight must be suspended:\n\n(i) to make $A$ become slack; [4]\n\n(ii) to make $B$ become slack. [2]"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Written questions",
+     "title": "Force on an accelerating truck",
+     "problem": "Question 6\n\nThe graph below shows the force on a truck as its engine accelerates it from rest. It reaches full speed after travelling $1500\\ \\mathrm{m}$. The truck's mass is $30\\,000\\ \\mathrm{kg}$. In this question, friction may be neglected.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2003-1-6-fig1.png\n\n(a) What is the acceleration of the truck? [2]\n\n(b) What is the area under the line on this graph? What are the units of this 'area'? [2]\n\n(c) Sketch a graph of the velocity (on $y$ axis) as a function of time (on the $x$ axis). [4]\n\n(d) Compare your answer in part (b) to the kinetic energy of the truck after it has reached full speed. [2]"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Written questions",
+     "title": "Ripple tank and stroboscope",
+     "problem": "Question 7\n\nIn an experiment in a ripple tank, plane water waves are produced with a frequency of $20\\ \\mathrm{Hz}$. The waves travel at a speed of $40\\ \\mathrm{cm/s}$ through a gap in a barrier of width $1\\ \\mathrm{cm}$.\n\n(a) Calculate the wavelength of the waves. [2]\n\n(b) Draw a diagram to show how the waves would spread through the gap. [2]\n\n(c) Draw a diagram to show what happens when the gap is made $4\\ \\mathrm{cm}$ wide. [2]\n\n(d) A hand-held stroboscope is used to observe the experiment. Such a stroboscope may easily be constructed out of a disc with $10$ slits in it, equally spaced around its circumference. If you observe the waves through the rotating disc, you will see them several times a second. Explain why the waves look stationary under a stroboscope rotating at $2\\ \\mathrm{Hz}$. [3]\n\n(e) Describe what you would see if you were to observe the experiment through the stroboscope rotating at a frequency of:\n\n(i) $1\\ \\mathrm{Hz}$; [1]\n\n(ii) $4\\ \\mathrm{Hz}$; [1]\n\n(iii) $1.9\\ \\mathrm{Hz}$. [1]\n\n(f) Suggest why, in cine films, wheels sometimes seem to rotate backwards on forward-moving vehicles. [3]"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Written questions",
+     "title": "Pumping out a coffer dam",
+     "problem": "Question 8\n\nBefore a new bridge can be built over an estuary, coffer dams are sunk into the river bed, as shown in the diagram below. Each dam is, in effect, a large tube. The water then needs to be pumped out. Concrete can then be poured in to form the supports for the bridge.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2003-1-8-fig1.png\n\nIf the river is $20\\mathrm{m}$ deep, and the cross sectional area of the coffer dam tubes is $10\\mathrm{m^{2}}$, work out the energy needed in order to pump the water out. Take the density of river water to be $1025\\ \\mathrm{kg/m^{3}}$, and the Earth's gravitational field strength ($g$) as $9.81\\ \\mathrm{N/kg}$. You may assume that you have perfectly efficient pumps available. [6]"
+    }
+   ]
+  },
+  {
+   "year": 2004,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Rate of burning fuel",
+     "problem": "Question 1\n\nA jet aircraft burns $100$ tonnes of fuel in $10$ hours. One tonne is the same as $1000\\ \\mathrm{kg}$. What is the average rate of burning fuel?\n\nA. $2.8\\ \\mathrm{kg/s}$\n\nB. $2.8\\ \\mathrm{N/kg}$\n\nC. $2.8\\ \\mathrm{J/m}$\n\nD. $0.1\\ \\mathrm{tonne/hr}$\n\nE. $167\\ \\mathrm{N/kg}$"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Cooling a metal bar",
+     "problem": "Question 2\n\nWhen a metal bar is cooled it contracts. Which statement is true?\n\nA. Density and mass decrease\n\nB. Density decreases, mass stays same\n\nC. Volume increases\n\nD. Density and mass stay the same\n\nE. Mass stays the same, density increases"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Period of a mass on a spring",
+     "problem": "Question 3\n\nA mass of $100\\ \\mathrm{g}$, which is attached to the end of a spring is pulled down a little and released so that it oscillates. If, in the next five seconds, it passes through its rest position ten times. What, approximately, is the period of oscillation?\n\nA. $2.5\\ \\mathrm{s}$\n\nB. $0.5\\ \\mathrm{s}$\n\nC. $1\\ \\mathrm{s}$\n\nD. $2\\ \\mathrm{s}$\n\nE. $0.2\\ \\mathrm{s}$"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Incorrectly wired toaster",
+     "problem": "Question 4\n\nThe electric plug on a metal toaster is incorrectly wired. Only one of the three connections is made to the correct terminal - the other two are the wrong way round. The toaster delivers a potentially lethal shock to anyone who touches the casing. Which wire is correctly connected?\n\nA. Neutral\n\nB. Live\n\nC. Earth\n\nD. Red wire\n\nE. Brown wire"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Lifting a sack of potatoes",
+     "problem": "Question 5\n\nPoint Q is $3\\ \\mathrm{m}$ above and $4\\ \\mathrm{m}$ to the North of Point P. Ignoring friction, how much energy does it take to move a $5\\ \\mathrm{kg}$ sack of potatoes from P to Q?\n\nA. $15\\ \\mathrm{J}$\n\nB. $20\\ \\mathrm{J}$\n\nC. $150\\ \\mathrm{J}$\n\nD. $200\\ \\mathrm{J}$\n\nE. $250\\ \\mathrm{J}$"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Identifying radiation",
+     "problem": "Question 6\n\nA radioactive source points at a radiation detector $1\\ \\mathrm{cm}$ away. Moving the detector to $3\\ \\mathrm{cm}$ from the source greatly reduces the radiation detected. However, when a $5\\ \\mathrm{mm}$ aluminium sheet is then placed in front of the detector there is no change in the reading. The source is then removed, and the detector's reading halves. What kind of radiation was emitted?\n\nA. alpha\n\nB. beta\n\nC. gamma & beta\n\nD. alpha & beta\n\nE. alpha & gamma"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Depth of water in a well",
+     "problem": "Question 7\n\nA stone is released from rest and takes $2.2\\ \\mathrm{s}$ to fall from the top to the bottom of an empty well. Water is pumped into the well, and on a second occasion the stone now takes $0.8\\ \\mathrm{s}$ to drop from the top of the well to make a 'plop' as it hits the water surface. What is the depth of the water in the well?\n\nA. $24.2\\ \\mathrm{m}$\n\nB. $9.8\\ \\mathrm{m}$\n\nC. $21\\ \\mathrm{m}$\n\nD. $3.2\\ \\mathrm{m}$\n\nE. $22.5\\ \\mathrm{m}$"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Electric locomotive current",
+     "problem": "Question 8\n\nAn electric locomotive is connected to a $20\\ \\mathrm{kV}$ supply via an overhead wire. The return path for the current flows through the two identical parallel rails. If the engine has a power of $5\\ \\mathrm{MW}$, what is the current in each rail?\n\nA. $125\\ \\mathrm{A}$\n\nB. $250\\ \\mathrm{A}$\n\nC. $1.25\\ \\mathrm{kA}$\n\nD. $20\\ \\mathrm{kV}$\n\nE. $5\\ \\mathrm{MW}$"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Water flow through a boiler",
+     "problem": "Question 9\n\nWater in a central heating system enters a $10\\ \\mathrm{kW}$ boiler at a temperature of $25\\ ^\\circ\\mathrm{C}$ and leaves at a temperature of $60\\ ^\\circ\\mathrm{C}$. If $4200\\ \\mathrm{J}$ of energy is needed to increase the temperature of $1\\ \\mathrm{kg}$ of water by $1\\ ^\\circ\\mathrm{C}$, how much water flows through the boiler each second?\n\nA. $35\\ \\mathrm{g/s}$\n\nB. $40\\ \\mathrm{g/s}$\n\nC. $58\\ \\mathrm{g/s}$\n\nD. $68\\ \\mathrm{g/s}$\n\nE. $95\\ \\mathrm{g/s}$"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Units in E = mc squared",
+     "problem": "Question 10\n\nA pupil, using Einstein's famous equation $E=mc^{2}$, enters the mass $m$ in grams. If the student uses the value of $3\\times10^{8}\\ \\mathrm{m/s}$ for the value of $c$, the speed of light in vacuum, what are the units of energy $E$?\n\nA. kilowatt\n\nB. watt\n\nC. megajoule\n\nD. millijoule\n\nE. joule"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Section B (written answers)",
+     "title": "Fly between periscope mirrors",
+     "problem": "Question 11\n\nA submariner looks into the lower mirror of a periscope. A fly has founds its way between the mirrors and is buzzing around. The diagram shows the mirrors and the position of the fly.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2004-2-1-fig1.png\n\n(a) Indicate, on the diagram, the orientation and approximate position of the image of the fly at this moment. [2]\n\n(b) If the fly were to move in the direction of the arrow A, the image of the fly would also move. Indicate, on the diagram, which way the image of the fly would move. [1]\n\n(c) If the fly were to move from its original position in the direction of arrow B, the image of the fly would move too. Indicate, on the diagram, which way the image would move. [1]"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Section B (written answers)",
+     "title": "Model rocket and pyrotechnic detonators",
+     "problem": "Question 12\n\nModel rocket motors contain gunpowder, which is detonated electrically by a resistor attached to the explosive. When the rocket is to be fired, a current of $5\\ \\mathrm{A}$ is passed through the resistor for $0.5\\ \\mathrm{s}$.\n\n(a) Why does this cause the propellant to ignite? [1]\n\n(b) The battery pack used to provide the current has a voltage of $4\\ \\mathrm{V}$. Calculate the energy transferred to the resistor before the propellant ignites. [2]\n\nA similar technique is used in theatres to produce loud bangs, bright flashes or smoke. Here a $24\\ \\mathrm{V}$ supply is used to detonate, electronically, specially constructed fireworks called pyrotechnics. For safety reasons, the explosive must detonate within $0.05\\ \\mathrm{s}$ of the current being switched on. Assume that the energy needed to detonate the pyrotechnic is the same as that needed by the detonator in the rocket.\n\n(c) Calculate the current needed to detonate the pyrotechnic within $0.05\\ \\mathrm{s}$. [2]\n\n(d) Calculate the resistance of the pyrotechnic, assuming that it remains constant. [1]\n\n(e) The resistor functions as the detonator in the pyrotechnic. It is a piece of thin metal wire. Will its resistance change as the current is passed? If so, will it go up or down? Why? [2]"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Section B (written answers)",
+     "title": "Voltage of a thundercloud",
+     "problem": "Question 13\n\nThis question estimates the voltage of a thundercloud. We start with a simpler situation. Two parallel plates of metal are held $5\\ \\mathrm{mm}$ apart, and a voltage of $5000\\ \\mathrm{V}$ is maintained between the plates.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2004-2-3-fig1.png\n\n(a) State how much energy, $E$, would be required to move a unit coulomb charge from one plate to the other. [2]\n\n(b) If a coulomb of charge is transferred from one plate to another, state the relationship between the energy transferred, $E$, and the force, $F$, on the charge assuming $F$ is constant. Determine $F$. [2]\n\nYour answer to (b) is equal in magnitude to the quantity called electric field strength, $\\mathcal{E}$, which has units of volts per metre. This is equal to the force per coulomb of charge placed between the plates.\n\nWhen the voltage is raised to $15\\ \\mathrm{kV}$, a spark forms between the two plates.\n\n(c) What is the electric field strength, $\\mathcal{E}$, between the plates now? [2]\n\n(d) What voltage would be needed to produce the same electric field strength between the ground and the base of a thundercloud at an altitude of $1500\\ \\mathrm{m}$? [2]\n\nNote that the actual voltage on a thundercloud differs greatly from your answer in part (d). This is partly due to the process of spark growth. It does not form as a consequence of one event."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Section B (written answers)",
+     "title": "Wind turbine energy",
+     "problem": "Question 14\n\nThis questions concerns wind energy\n\nThe average wind speed at $25.0\\ \\mathrm{m}$ above the Earth's surface, on top of a hill, is $7.00\\ \\mathrm{m\\,s^{-1}}$. A wind turbine on the top of the hill has the rotational centre of its blades at $25.0\\ \\mathrm{m}$ above the ground and has blades of radius $5.00\\ \\mathrm{m}$. The density of the air is $1.30\\ \\mathrm{kg\\,m^{-3}}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2004-2-4-fig1.png\n\nImagine the circle described by the tips of the rotating blades.\n\n(a) What is the volume of air passing through this circle each second? [2]\n\n(b) What is the mass of this air? [1]\n\n(c) What is the kinetic energy of the mass of air? [1]\n\n(d) The turbine converts $40\\%$ of the wind energy into electrical energy. What is the power output of the generator?\n\nThe electrical power is transmitted to a farm through a cable with a resistance of $15$ ohms at a voltage of $1000\\ \\mathrm{V}$.\n\n(e) What fraction of the power is lost in transmission? [4]"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Section B (written answers)",
+     "title": "Newton and the Moon's fall",
+     "problem": "Question 15\n\nIn this question, you will follow the thoughts that convinced Sir Isaac Newton of the Universal Law of Gravitation.\n\nLet us first consider an apple falling. Near the surface of the Earth an apple, when released from rest, accelerates towards the centre of the Earth at approximately $10\\ \\mathrm{m/s^{2}}$.\n\n(a) Show that an apple will fall $5.0\\ \\mathrm{m}$ in $1.0\\ \\mathrm{s}$. [2]\n\nThe Greeks showed that the Moon is roughly $60$ times further from the centre of the Earth than an apple at the Earth's surface. Newton expected the acceleration due to the Earth's gravitational force at the Moon's orbit to be smaller than at the surface of the Earth. The question was, how much smaller? Sixty times?\n\nNewton had a remarkable intuition, and expected the acceleration due to gravity not to be $60$ times smaller, but $60\\times60$ times smaller; that is $3600$ times smaller.\n\n(b) Show that the Moon must fall approximately $1.4\\ \\mathrm{mm}$ towards the centre of the Earth if it initially has zero velocity in this direction. [2]\n\n(c) The Moon takes approximately $28$ days to orbit the Earth, at a radius of $384\\,000\\ \\mathrm{km}$. Show that the speed of the Moon in its orbit is approximately $1.0\\ \\mathrm{km/s}$. [2]\n\nStudy the diagram below, which is NOT TO SCALE.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2004-2-5-fig1.png\n\nNewton argued that if there was no gravitational acceleration at A towards the centre of the Earth at O, the Moon would continue to move along the straight line from A, that forms the tangent at A, to, say, B, a point on this tangent. Therefore the Moon, in travelling in its orbit, can be considered, to a good approximation, to \"fall\" below B, along BO, to C.\n\n(d) What is the distance AB if the Moon reaches point B one second after being at point A? [1]\n\n(e) Apply Pythagoras' Theorem to show that, using distances measured in km,\n\n$$(1.0)^{2}=2rx+x^{2},$$\n\nwhere $r$ is the radius of the Moon's orbit, OA or OC, and $x$ is the distance the Moon \"falls\" in $1.0\\ \\mathrm{s}$, BC. [4]\n\n(f) Use the expression in part (e) to show that a fall of $1.3\\ \\mathrm{mm}$ each second is necessary to describe the motion of the Moon in its orbit. To within the approximations made, this is equal to the answer to (b). [2]"
+    }
+   ]
+  },
+  {
+   "year": 2005,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Weight of a man",
+     "problem": "Question 1\n\nWhat is the best estimate for the weight of a man?\n\nA. $50\\ \\mathrm{N}$\n\nB. $25\\ \\mathrm{kg}$\n\nC. $65\\ \\mathrm{kg}$\n\nD. $750\\ \\mathrm{N}$\n\nE. $750\\ \\mathrm{kg}$"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Expanded polystyrene insulation",
+     "problem": "Question 2\n\nExpanded polystyrene consists of cells of trapped air. This is a much better insulator than free air because moving air can transfer heat by\n\nA. conduction\n\nB. convection\n\nC. radiation\n\nD. expansion\n\nE. contraction"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Two identical springs",
+     "problem": "Question 3\n\nTwo identical springs have unstretched lengths of $20\\ \\mathrm{cm}$. A mass of $200\\ \\mathrm{g}$ is attached to the end of one spring and the spring lengthens to $25\\ \\mathrm{cm}$. A mass of $80\\ \\mathrm{g}$ is hung on the end of the other spring. How long does it become?\n\nA. $10\\ \\mathrm{cm}$\n\nB. $15\\ \\mathrm{cm}$\n\nC. $20\\ \\mathrm{cm}$\n\nD. $22\\ \\mathrm{cm}$\n\nE. $23\\ \\mathrm{cm}$"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Bird on a power cable",
+     "problem": "Question 4\n\nA child who climbs up a pylon and touches a high voltage power cable is almost certain to be killed. Why can a bird perch safely on the same cable?\n\nA. The bird stands on the cable and touches nothing else.\n\nB. The bird's wings trap air between the feathers.\n\nC. The bird's feet do not conduct.\n\nD. Birds always stand on one foot.\n\nE. The cable is covered by an insulator."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Masses and volumes of four blocks",
+     "problem": "Question 5\n\nThe masses, $M$, and volumes, $V$, of four solid blocks, W, X, Y and Z, are measured, and the results are shown graphically in Figure 5; origin O.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2005-1-5-fig1.png\n\nWhich two blocks could be made of the same material?\n\nA. W and Y\n\nB. W and X\n\nC. X and Y\n\nD. W and Z\n\nE. X and Z"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Light refracted into glass",
+     "problem": "Question 6\n\nA ray of light with a frequency of $5\\times10^{14}\\ \\mathrm{Hz}$ is refracted from a vacuum into glass. A - E in Table 6 shows the likely frequency, wavelength and speed of the light within the glass block. Which is the correct row? ($1\\ \\mathrm{nm}=10^{-9}\\ \\mathrm{m}$)\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Tick} & \\text{Frequency / Hz} & \\text{Wavelength / nm} & \\text{Velocity / m s}^{-1}\\\\\\hline \\text{A} & 5.0\\times10^{14} & 600 & 3.0\\times10^{8}\\\\\\hline \\text{B} & 5.0\\times10^{14} & 400 & 3.0\\times10^{8}\\\\\\hline \\text{C} & 7.5\\times10^{14} & 600 & 4.5\\times10^{8}\\\\\\hline \\text{D} & 5.0\\times10^{14} & 400 & 2.0\\times10^{8}\\\\\\hline \\text{E} & 3.3\\times10^{14} & 600 & 2.0\\times10^{8}\\\\\\hline \\end{array}$$\n\nTable 6"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Police radar beam",
+     "problem": "Question 7\n\nA police officer directs a beam of radiation at a car. He detects a returning beam. The waves were:\n\nA. ultra-violet\n\nB. radio waves\n\nC. gamma-rays\n\nD. microwaves\n\nE. X-rays"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Decay of iodine-131",
+     "problem": "Question 8\n\nIodine-131 is a radioactive substance with a half-life of $8$ days. A sealed container holds $16\\ \\mathrm{mg}$ of iodine-131. How much iodine-131 will be left after $24$ days?\n\nA. $2\\ \\mathrm{mg}$\n\nB. $4\\ \\mathrm{mg}$\n\nC. $8\\ \\mathrm{mg}$\n\nD. $12\\ \\mathrm{mg}$\n\nE. $16\\ \\mathrm{mg}$"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Solar eclipse geometry",
+     "problem": "Question 9\n\nDuring a Solar eclipse, the Moon just manages to block sunlight from reaching a part of Earth. This implies that the ratio Distance to Moon: Distance to Sun is equal to:\n\nA. Radius of Moon: Radius of Sun\n\nB. Radius of Earth: Radius of Sun\n\nC. Radius of Sun: Radius of Moon\n\nD. Radius of Sun: Radius of Earth\n\nE. Radius of Moon: Radius of Earth"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Rabbit's unit of time",
+     "problem": "Question 10\n\nA rabbit measures the acceleration of a falling carrot down a well. Rabbits use metres, but have their own unit of time - the thump (th). There are three thumps in one second. We would obtain the acceleration as $9.8\\ \\mathrm{m/s^{2}}$. What would the rabbit measure?\n\nA. $1.1\\ \\mathrm{m/th^{2}}$\n\nB. $3.3\\ \\mathrm{m/th^{2}}$\n\nC. $29\\ \\mathrm{m/th^{2}}$\n\nD. $29\\ \\mathrm{m/th}$\n\nE. $2.9\\ \\mathrm{m/th^{2}}$"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Section B (written answers)",
+     "title": "Clapping and echoes",
+     "problem": "Question 11\n\nA girl stands $130\\ \\mathrm{m}$ away from a high wall. She claps her hands together at a steady rate such that $37$ claps are made in $30$ seconds; starting at time $t=0$ and ending at $t=30\\ \\mathrm{s}$ Each clap, except the first, coincides with the echo of the one before. Calculate the speed of sound. [3]"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Section B (written answers)",
+     "title": "Heating water with an immersion heater",
+     "problem": "Question 12\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2005-2-2-fig1.png\n\nFigure 12 shows an electrical immersion heater in a cylinder of water. Two thermometers, A and B, are placed in the positions shown, and the heater is switched on, for a finite time, $t_f$. Sketch, on the same axes, graphs of the two temperatures, $T_A$ and $T_B$, against time $t$. [3]"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Section B (written answers)",
+     "title": "Asteroid impact energy",
+     "problem": "Question 13\n\n(a) Calculate the kinetic energy of an asteroid of mass $8.0\\times10^{12}\\ \\mathrm{kg}$ approaching the Earth at a speed of $4.0\\ \\mathrm{km/s}$. [3]\n\n(b) Calculate the energy necessary to heat a lake of volume $2.0\\times10^{8}\\ \\mathrm{m^{3}}$ from $15\\ ^\\circ\\mathrm{C}$ to $100\\ ^\\circ\\mathrm{C}$, given that $1\\ \\mathrm{kg}$ of water requires $4200\\ \\mathrm{J}$ to raise its temperature by $1\\ ^\\circ\\mathrm{C}$ and that the density of water is $1000\\ \\mathrm{kg/m^{3}}$. Assume there is no evaporation. [3]\n\n(c) Calculate the gravitational potential energy gained by a square continent of area $3500\\ \\mathrm{km}\\times3500\\ \\mathrm{km}$, and depth $10.0\\ \\mathrm{km}$, made of rock of density $2500\\ \\mathrm{kg/m^{3}}$, when it is raised through a height of $1.00\\ \\mathrm{km}$; the gravitational field strength being $10.0\\ \\mathrm{N/kg}$. [3]\n\n(d) From your answers to (b) and (c) determine, by calculation, the effect of the asteroid in (a) hitting (i) a lake with $1000$ times the volume of water in (b) and (ii) the continent in (c). [2]"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Section B (written answers)",
+     "title": "Car accelerometer",
+     "problem": "Question 14\n\nThe device in Figure 14 is an accelerometer which is fitted to a car. It consist of a spherical ball, mass $0.09\\ \\mathrm{kg}$, attached to a pointer which can move horizontally against a fixed scale that gives the acceleration of the car; O indicates zero acceleration. On each side of the ball are attached identical springs, $\\mathrm{S_1}$ and $\\mathrm{S_2}$, that are fixed at their ends. The device is enclosed in a rigid transparent housing.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2005-2-4-fig1.png\n\nThe car accelerates towards A.\n\n(a) In which direction does the pointer move? [1]\n\n(b) Explain why does it moves in this direction. [2]\n\nEach spring requires a $0.4\\ \\mathrm{N}$ force to extend or compress it by $1.0\\ \\mathrm{cm}$.\n\n(c) What steady force is needed to move the pointer $2.0\\ \\mathrm{cm}$ from O? [2]\n\n(d) What steady acceleration is required to move the pointer in (c)? [1]\n\nThe car starts from rest at time $t=0$ and travels along a straight road. The accelerometer readings are recorded in Table 14.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Time / s} & \\text{Acceleration / m/s}^{2}\\\\\\hline 0.00-3.00 & 11.00\\\\\\hline 3.00-4.50 & 7.00\\\\\\hline 4.50-7.00 & 0.00\\\\\\hline \\end{array}$$\n\nTable 14\n\n(e) How fast is the car travelling after $7.00\\ \\mathrm{s}$? [1]\n\n(f) How far does the car travel in the first $7.00\\ \\mathrm{s}$? [3]\n\n(g) Aeroplanes are fitted with three accelerometers as part of their navigation equipment. Why are three accelerometers needed? [2]"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Section B (written answers)",
+     "title": "Capacitor powering a memory card",
+     "problem": "Question 15\n\nAny object that is isolated electrically from earth can store electric charge. For example, you have probably experienced the build up of static charge on your clothes on a cold dry day.\n\nFigure 15(a) shows a plate, X, electrically isolated from another plate, Y, directly below it. The lower plate is earthed and a cell is used to charge up the top plate, X. The two plates form a device known as a capacitor.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2005-2-5-fig1.png\n\n(a) Indicate, by arrows, on the diagram the direction in which electrons move onto and off the plates when the switch is closed. [1]\n\n(b) The amount of charge capable of being stored on the X plate gets larger as you increase the voltage of the cell; this charge is proportional to the charging voltage. The ability of the X plate to store charge is called its capacitance. This quantity measures the extra charge stored each time the voltage is increased by $1\\ \\mathrm{V}$. State below the unit of capacitance. [1]\n\n(c) A small memory card takes a $20\\ \\mathrm{mA}$ current from a $12\\ \\mathrm{V}$ supply. Its battery is connected in parallel with the capacitor, which quickly charges up to $12\\ \\mathrm{V}$. The X plate has $0.07$ units of capacitance, Figure 15(c).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2005-2-5-fig2.png\n\n(i) Calculate the resistance of the memory card. [1]\n\n(ii) Calculate the charge stored on the X plate. [2]\n\n(iii) The battery is removed for replacement. It must be changed before the capacitor 'runs out' of charge, or else the data saved on the card will be lost. Estimate the time required to change the battery before the data is lost. [2]\n\n(iv) Give two reasons why the time you have calculated in (iii) is only an estimate. In each case indicate if your result is too long or too short. [3]"
+    }
+   ]
+  },
+  {
+   "year": 2006,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Hammer dropped on the Moon",
+     "problem": "Question 1\n\nOne of the Apollo astronauts dropped a hammer on the Moon where the acceleration due to gravity is $1.7\\ \\mathrm{m/s^{2}}$. If it took $1\\ \\mathrm{s}$ for the hammer to hit the surface of the Moon, what was its average speed during that second?\n\nA. $0.85\\ \\mathrm{m/s}$\n\nB. $1.7\\ \\mathrm{m/s}$\n\nC. $3.4\\ \\mathrm{m/s}$\n\nD. $4.9\\ \\mathrm{m/s}$\n\nE. $9.8\\ \\mathrm{m/s}$"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Units of beaver energy",
+     "problem": "Question 2\n\nBeavers measure the energy needed to drag a tree trunk to a dam. The dragging force is measured in grunts, the distance in steps. The energy needed is measured in\n\nA. $\\mathrm{grunt\\ step^{2}}$\n\nB. $\\mathrm{steps/grunt}$\n\nC. $\\mathrm{grunt\\ steps}$\n\nD. $\\mathrm{grunts/step}$\n\nE. $\\mathrm{grunts}$"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Martian measures a hammer",
+     "problem": "Question 3\n\nA Martian measures a hammer on Earth, and then repeats the measurements on Mars. Which will be different?\n\nA. The mass\n\nB. The weight\n\nC. The density\n\nD. The volume\n\nE. The length"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Double-decker bus in the wind",
+     "problem": "Question 4\n\nA double-decker bus is in danger of being blown over on a very windy day. To make it more stable the driver should ask the passengers to\n\nA. Spread out evenly over the bus\n\nB. Lie down and spread out evenly over the bus\n\nC. All go downstairs\n\nD. All go upstairs\n\nE. Winch the engine upstairs"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Ray of light entering a glass block",
+     "problem": "Question 5\n\nThe diagram below shows a ray of light entering a glass block. Which statement is false?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2006-1-5-fig1.png\n\nA. The light travels more slowly in the glass than in air.\n\nB. The light ray is bent towards the normal to the surface as it enters the glass.\n\nC. The light has a lower frequency in the glass than in the air.\n\nD. The wavelength of the light is smaller in the glass than in the air.\n\nE. The phenomenon depicted here is called refraction."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Force that does no work",
+     "problem": "Question 6\n\nOne of the following forces does no work. Which is it?\n\nA. A teacher push-starting his car.\n\nB. The brakes slowing a car down.\n\nC. A vice, holding a piece of wood ready for sawing.\n\nD. Your weight, as you fall from a diving board.\n\nE. A mass hanging on a spring"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Half-life from count rates",
+     "problem": "Question 7\n\nThe count rate from a radioactive source is measured at one minute intervals. The results are recorded as follows:\n\n$$\\begin{array}{lccc}\\text{time}/\\mathrm{s} & 0 & 60 & 120\\\\ \\text{count per second} & 16883 & 4120 & 1020\\end{array}$$\n\nWhat is the approximate value of the half-life?\n\nA. $20\\ \\mathrm{s}$\n\nB. $30\\ \\mathrm{s}$\n\nC. $40\\ \\mathrm{s}$\n\nD. $50\\ \\mathrm{s}$\n\nE. $60\\ \\mathrm{s}$"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Table top on four legs",
+     "problem": "Question 8\n\nA $20\\ \\mathrm{kg}$ table top is to be supported by four $2\\ \\mathrm{kg}$ legs. Adjacent legs are held together by a horizontal $1\\ \\mathrm{kg}$ strut at a height of $10\\ \\mathrm{cm}$ above the floor. The force exerted by each leg on the floor will be approximately\n\nA. $50\\ \\mathrm{N}$\n\nB. $60\\ \\mathrm{N}$\n\nC. $70\\ \\mathrm{N}$\n\nD. $80\\ \\mathrm{N}$\n\nE. $100\\ \\mathrm{N}$"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Object dropped from 10 m",
+     "problem": "Question 9\n\nAn object of weight $20\\ \\mathrm{N}$ drops from rest to the ground $10\\ \\mathrm{m}$ below. It strikes the ground with force of about\n\nA. $10\\ \\mathrm{N}$\n\nB. $20\\ \\mathrm{N}$\n\nC. $40\\ \\mathrm{N}$\n\nD. $200\\ \\mathrm{N}$\n\nE. can't be determined from this information"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Crash test drop height",
+     "problem": "Question 10\n\nA government agency drops an $800\\ \\mathrm{kg}$ car onto a concrete surface to simulate a crash at $31\\ \\mathrm{m/s}$ ($70\\ \\mathrm{mph}$). Assuming that the air resistance can be neglected, and that the gravitational field strength is $9.8\\ \\mathrm{N/kg}$, from what height should the car be dropped?\n\nA. $0.5\\times800\\times31^{2}$\n\nB. $0.5\\times800\\times31^{2}\\div9.8$\n\nC. $0.5\\times9.8\\times800\\times31^{2}$\n\nD. $0.5\\times31^{2}\\div9.8$\n\nE. $0.5\\times31\\div9.8$"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Section B (written answers)",
+     "title": "Truck rolling down a slope",
+     "problem": "Question 11\n\nA truck (with a faulty handbrake) starts from rest and rolls down a slope of constant gradient. After the truck has rolled $50\\ \\mathrm{m}$ along the slope the speedometer reads $36\\ \\mathrm{km/h}$. Calculate the gradient of the hill (you may neglect friction and other losses). [3]"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Section B (written answers)",
+     "title": "Disk siren",
+     "problem": "Question 12\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2006-2-2-fig1.png\n\nThe diagram above shows the basic idea behind a disk siren. It consists of a disk in which there are $16$ equally spaced holes, all at the same distance from its axle. When a jet of air is directed at the holes and the disc is rotated at a particular constant rate, the frequency of the note produced is $320\\ \\mathrm{Hz}$.\n\n(a) Calculate the frequency of the note produced when a disk containing $24$ holes is rotated at $4/3$ times the rate. [2]\n\n(b) How does the sound of this note compare with the sound of the original note? [1]\n\n(c) Explain how a sound is produced by the siren. [2]"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Section B (written answers)",
+     "title": "Spiral accelerator energy",
+     "problem": "Question 13\n\nIn a spiral accelerator, a particle is accelerated $10{,}000$ times through the same potential difference of $10\\ \\mathrm{kV}$.\n\nCalculate the energy acquired by\n\n(a) an electron [1]\n\n(b) a proton [1]\n\n(c) an oxygen nucleus (an oxygen atom stripped of all its electrons) [1]\n\n(Don't worry about the construction of the accelerator - all that matters is that the particle traverses $10\\ \\mathrm{kV}$ $10{,}000$ times.)\n\nYou might find the following data helpful:\n\nCharge on the electron $=-1.6\\times10^{-19}\\ \\mathrm{C}$\n\nAtomic number of Oxygen $=8$."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Section B (written answers)",
+     "title": "Car off a motorway bridge",
+     "problem": "Question 14\n\nWhen investigating a road accident the police found that a car had crashed through the side of a road bridge over a motorway. The bridge was $20\\ \\mathrm{m}$ above the motorway and the point of impact of the car with the ground was found to be $50\\ \\mathrm{m}$ in front of the point where the car left the bridge. The speed limit on the road bridge was $50\\ \\mathrm{km/h}$. You may neglect air resistance.\n\n(a) Calculate the time it takes the car to fall $20\\ \\mathrm{m}$. [2]\n\n(b) What distance would the car cover at $50\\ \\mathrm{km/h}$ in this time? [1]\n\n(c) Does the information given indicate that the car was exceeding the speed limit when it crashed? [2]"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Section B (written answers)",
+     "title": "Solar panel on Earth and Venus",
+     "problem": "Question 15\n\nIf there is no cloud cover, the intensity of sunlight on the surface of the Earth is approximately $1\\ \\mathrm{kW}$ per square metre directly facing the Sun.\n\n(a) A solar cell is $30\\%$ efficient and has an area of $10\\ \\mathrm{m^{2}}$. It generates an output of $230\\ \\mathrm{V}$. What is the maximum current you could draw from it? [3]\n\n(b) The solar cell is installed on a roof, directly pointing at the Sun. A few hours later, it no longer points directly at the Sun - in fact it would need to be rotated by $20^\\circ$ to point directly at the Sun. What is the total solar energy falling upon it in two minutes? [3]\n\n(c) A passing, light-fingered, alien sees your nice Solar Panel, steals it, and takes it home to Venus The Earth is $1.50\\times10^{11}\\ \\mathrm{m}$ from the Sun, whereas Venus is typically $2/3$ of this distance from the Sun. Assuming that the thief's family install their panel, assume on a cloudless part of their planet (not easy) pointing directly at the Sun - will it collect more or less solar energy each minute than it would on Earth? Explain your answer. You may assume that its efficiency is not affected by the horrendous climate. [3]\n\n(d) Estimate the output power of the solar cell when installed facing the Sun on Venus. [2]"
+    },
+    {
+     "day": 2,
+     "number": 6,
+     "paper_label": "Section B (written answers)",
+     "title": "Latent heat of vaporisation of water",
+     "problem": "Question 16\n\nA particularly important quantity in the physics of solids and liquids is the energy required to change the state of one kilogram of a substance without change in temperature. For example, $1\\ \\mathrm{kg}$ of water requires a very large quantity of energy to change its state at $100\\ ^\\circ\\mathrm{C}$ from liquid to gas, some $2.3\\ \\mathrm{MJ}$. Indeed, this large energy is released when steam condenses back into $1\\ \\mathrm{kg}$ of water at $100\\ ^\\circ\\mathrm{C}$. It is the reason why scalding by steam can be a very serious injury.\n\nA beaker of water is placed on a mass balance and an immersion heater is used to heat the water. A voltmeter measures the potential difference across the heater to be $240\\ \\mathrm{V}$. An ammeter measures the current through the heater to be $8.3\\ \\mathrm{A}$. When the water starts to boil a stopwatch is started and the mass balance reading $M$ is recorded at $10\\ \\mathrm{s}$ intervals.\n\nThe results are below:\n\n$$\\begin{array}{|c|c|}\\hline t/\\mathrm{s} & M/\\mathrm{g}\\\\\\hline 0 & 168\\\\\\hline 10 & 159\\\\\\hline 20 & 151\\\\\\hline 30 & 142\\\\\\hline 40 & 133\\\\\\hline 50 & 124\\\\\\hline 60 & 116\\\\\\hline 70 & 107\\\\\\hline \\end{array}$$\n\n(a) On the graph paper provided, plot a graph of this data and use it to calculate the rate of reduction in mass of the water as it boils. Show all your working. [5]\n\n(b) Use your value for the rate of reduction of mass to calculate the energy required to change the state of one kilogram of water at $100\\ ^\\circ\\mathrm{C}$. [2]\n\n(c) $0.9\\ \\mathrm{kg}$ of water at $0\\ ^\\circ\\mathrm{C}$ is heated by bubbling through it a jet of steam at $100\\ ^\\circ\\mathrm{C}$. What is the temperature of the water when $0.1\\ \\mathrm{kg}$ of steam has condensed? [6]\n\nAdditional information: The energy required to raise the temperature of $1\\ \\mathrm{kg}$ of water by $1\\ ^\\circ\\mathrm{C}$ is $4200\\ \\mathrm{J}$."
+    }
+   ]
+  },
+  {
+   "year": 2007,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Lifting a bag of potatoes",
+     "problem": "Question 1\n\nThe energy required to lift a $5\\ \\mathrm{kg}$ bag of potatoes onto a shelf $1.5\\ \\mathrm{m}$ off the floor in a supermarket is approximately\n\nA. $7.5\\ \\mathrm{J}$\n\nB. $50\\ \\mathrm{J}$\n\nC. $75\\ \\mathrm{J}$\n\nD. $112\\ \\mathrm{J}$"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Sugar shipped from Brazil to Britain",
+     "problem": "Question 2\n\nThe Earth's gravitational field is stronger in Britain than in Brazil. $100\\ \\mathrm{kg}$ of sugar is to be loaded on board ship in Brazil. You will get the highest weight reading on the scales when the sugar is unloaded in Britain, if\n\nA. the Brazilian port loads $100\\ \\mathrm{kg}$ of sugar using Brazilian scales, and the British port uses British scales\n\nB. both ports use Brazilian scales\n\nC. both ports use British scales\n\nD. the Brazilian port uses British scales, and the British port uses Brazilian scales."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Reaction-time ruler",
+     "problem": "Question 3\n\nA special kind of ruler can be used to measure reaction times. You position the 'zero' mark between your friend's first finger and thumb. Without warning, you let go of the ruler, and your friend has to grab it as soon as possible. You can read the reaction time from labelled marks on the ruler. The marks are separated from each other by $0.01\\ \\mathrm{s}$ intervals of 'falling' time. This means that\n\nA. each mark is the same distance from the one before it\n\nB. the marks get closer together as you go away from the zero\n\nC. the marks get further apart as you go away from the zero\n\nD. as you go away from the zero, the marks get closer together then further apart again."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Energy use of a lift",
+     "problem": "Question 4\n\nThe car of a frictionless lift is exactly balanced by its counterweight when it is empty. The motor is perfectly efficient, but does not generate useful electricity when the lift slows down. The electrical energy used when lifting a person from the ground to the tenth floor of a building does NOT depend on\n\nA. the maximum speed reached by the lift\n\nB. the mass of the person in the lift\n\nC. the mass of the lift car plus passenger\n\nD. the height of each floor of the building"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Two warthogs",
+     "problem": "Question 5\n\nTwo warthogs have equal kinetic energy when running at top speed. One runs $5\\%$ faster than the other. This means the mass of the faster one is roughly\n\nA. $5\\%$ less than the slower one\n\nB. $10\\%$ less than the slower one\n\nC. $2.5\\%$ less than the slower one\n\nD. $5\\%$ more than the slower one"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Secret agent's journey",
+     "problem": "Question 6\n\nA secret agent has to pick up a vital document at exactly $11\\ \\mathrm{am}$. The journey involves $32\\ \\mathrm{km}$ on roads where the average speed is $80\\ \\mathrm{km/hr}$, and $6.6\\ \\mathrm{km}$ on roads where the average speed is $50\\ \\mathrm{km/hr}$. The journey must start begin at\n\nA. 10:16\n\nB. 10:24\n\nC. 10:28\n\nD. 11:32"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Woodpecker units",
+     "problem": "Question 7\n\nWoodpeckers measure frequency in rattles and time in pecks. The frequency in rattles is equal to the number of waves made during each peck. If one rattle is the same as $20\\ \\mathrm{Hz}$, one peck is\n\nA. $20\\ \\mathrm{s}$\n\nB. $1.0\\ \\mathrm{s}$\n\nC. $0.02\\ \\mathrm{s}$\n\nD. $0.05\\ \\mathrm{s}$"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Light-dependent resistor at a cricket match",
+     "problem": "Question 8\n\nA cricket match must not be continued if the light level falls below $180$ lux. Lux are units of light intensity. At $180$ lux, the resistance of a light dependent resistor (LDR) is $1.5\\ \\mathrm{k\\Omega}$. You construct a circuit for use by an umpire with the LDR, a $9\\ \\mathrm{V}$ battery and an ammeter all connected in series. One day the ammeter reads $10\\ \\mathrm{mA}$. Should the game continue?\n\nA. Yes, because the current is higher than that expected at 180 lux\n\nB. Yes, because the current is lower than that expected at 180 lux\n\nC. No, because the current is higher than that expected at 180 lux\n\nD. No, because the current is lower than that expected at 180 lux."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Residual current device",
+     "problem": "Question 9\n\nA residual current device (RCD) is a type of circuit breaker which has saved many lives. It is incorporated into the main switch in many modern fuse boxes, and turns the power off if a current of more than $30\\ \\mathrm{mA}$ flows through a fault (or a person) to earth. It can tell that this is happening when\n\nA. the current in the neutral wire is more than $30\\ \\mathrm{mA}$\n\nB. the current in the neutral wire is greater than that in the live wire\n\nC. the current in the live wire is greater than that in the neutral wire\n\nD. the current in the live wire is greater than that in the earth wire."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Day and night on the Moon",
+     "problem": "Question 10\n\nThe Moon takes $27$ days to complete one orbit round the Earth. The Earth takes $24$ hours to rotate once about its own axis. Observers on Earth always see the same side of the Moon. This means that a person on the side of the Moon facing the Earth will\n\nA. never experience night\n\nB. never experience day\n\nC. will experience night and day in 24 hour cycles (like on Earth)\n\nD. will experience night and day in 27 day cycles"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Section B (short answers)",
+     "title": "Clamp ammeter",
+     "problem": "Question 1\n\nElectricians can measure the current flowing in a cable without disconnecting it. They do this using a 'clamp ammeter'. The device is shown in the diagram.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2007-2-1-fig1.png\n\n(a) Why does the voltmeter show a reading when there is a current in the mains cable? [2]\n\n(b) If the current in the cable doubles, what do you expect to happen to the reading on the voltmeter? Give your reason. [2]\n\n(c) Would this device work in another country where the electricity network operates on direct current (d.c.)? Explain. [3]\n\n(d) Could you use this device to measure the current flowing in a neutral wire? Explain. [2]"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Section B (short answers)",
+     "title": "Hydraulic car lift",
+     "problem": "Question 2\n\nA mechanic uses a hydraulic car lift to raise a car which requires a new exhaust. The mass of the car is $900\\ \\mathrm{kg}$. The car is driven onto a metal grid, which is supported by four columns in a rectangular arrangement. Hydraulic fluid enters cavities in the columns, and the car is lifted $2\\ \\mathrm{m}$.\n\n(a) Calculate the force exerted by each of the four columns on the supporting grid. State any assumptions. [3]\n\nEach of the supporting columns is cylindrical, with a cylindrical cavity inside each. The cavity has a cross-sectional area of $20\\ \\mathrm{cm^{2}}$.\n\n(b) Calculate the minimum pressure of the hydraulic fluid required to lift the car. [3]\n\n(c) The hydraulic fluid for all of the columns is compressed in another cylinder by a pump. This 'master cylinder' has a cross sectional area of $1\\ \\mathrm{cm^{2}}$. Calculate the force exerted on the cylinder by the pump in order to lift the car. [3]\n\n(d) If the pump broke down, could the mechanic operate the master cylinder with physical force? Explain. [2]\n\n(e) Assuming the fluid to be incompressible, calculate the volume of fluid which would need to be pumped into the master cylinder to make the car rise by $2\\ \\mathrm{m}$. [3]"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Section B (short answers)",
+     "title": "Stretching springs",
+     "problem": "Question 3\n\nThis question is concerned with stretching springs. A loaded spring is mounted vertically as shown in Figure 1. $h_1$ is the height of the bottom of the load from the bench.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2007-2-3-fig1.png\n\nA student measures $h_1$ for different loads. All loads are cubes of equal dimensions, but are of different densities. The measurements are shown in the table:\n\n$$\\begin{array}{|c|c|}\\hline \\text{Load}/\\mathrm{N} & h_1/\\mathrm{mm}\\\\\\hline 1.00 & 184\\\\\\hline 2.00 & 179\\\\\\hline 3.00 & 173\\\\\\hline 4.00 & 168\\\\\\hline 5.00 & 162\\\\\\hline \\end{array}$$\n\n(a) Plot a graph of $h_1$ ($y$-axis) against Load ($x$-axis). You should use a scale for $h_1$ of $140\\ \\mathrm{mm}-190\\ \\mathrm{mm}$, and a scale for Load of $0\\ \\mathrm{N}-10\\ \\mathrm{N}$. [5]\n\n(b) What is the meaning of the intercepts on the axes? [3]\n\n(c) Use your graph to calculate the change in Load which gives a change in $h_1$ of $1\\ \\mathrm{mm}$. Show your working. [2]\n\nIn Figure 2 a similar experiment is performed with springs identical to the spring in Figure 1. The two springs are effectively sharing the load.\n\n(d) On your graph, draw a line that would represent the data for the experiment in Figure 2. What is the value of $h_2$ when the load is $10\\ \\mathrm{N}$? [3]"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Section C (longer answers)",
+     "title": "Eratosthenes and Aristarchus",
+     "problem": "Question 1\n\nEratothsenes, in about $300$ BC, determined the circumference of the Earth from available data. He discovered that at Syrene, S, the Sun was directly overhead at noon on a certain day of the year. At exactly the same time, on the same day, of the year, Eratothsenes measured the angle between the Sun's rays and the vertical at Alexandria, A, $800\\ \\mathrm{km}$ due North of Syrene. He did this by measuring the length, $12.3\\ \\mathrm{cm}$, of the shadow cast by a vertical pole $1.00\\ \\mathrm{m}$ in length:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2007-3-1-fig1.png\n\nThe diagram is not to scale.\n\n(a) Show that the angle the Sun's rays make with the vertical is about $7.0^\\circ$. [3]\n\n(b) From the information above, show that the circumference of the Earth, $C$, is about $4.1\\times10^{4}\\ \\mathrm{km}$. [3]\n\nHINT: Study the following diagram indicating Syrene, S, and Alexandria, A.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2007-3-1-fig2.png\n\nLater Aristarchus of Samos ($310-230$ BC) also determined, approximately, the size and distance of the Moon. During an eclipse of the Moon, the Moon passes through the Earth's shadow:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2007-3-1-fig3.png\n\nIt was observed that the Moon moved through one Moon diameter (measured against the background stars) in one hour (i.e. from position X to position Y in the diagram). It was also observed that the Moon took approximately $2.5$ hours to pass through the Earth's shadow region, during which time the full Moon was obscured from view (i.e. from Y to Z).\n\n(c) Calculate the width of the shadow region in terms of the Moon's diameter. [2]\n\n(d) Assuming, as is clear from the diagram, that the shadow region of the Earth is equal to one Earth diameter, show that the diameter of the Moon is about $5.2\\times10^{3}\\ \\mathrm{km}$. [2]\n\nLet us use the results of parts (a) - (d) to determine the distance to the Moon. It turns out that a coin $0.8\\ \\mathrm{cm}$ in diameter held $0.88\\ \\mathrm{m}$ from the eye just blots out the Moon.\n\n(e) Calculate the ratio of the coin's distance from the eye to the coin's diameter. [1]\n\n(f) Calculate the distance from the Moon to the observer with the coin. [3]"
+    }
+   ]
+  },
+  {
    "year": 2008,
    "problems": [
     {
@@ -155,6 +656,116 @@
      "paper_label": "Section C (longer answers)",
      "title": "Microwave interference experiment",
      "problem": "Question 15\n\nSome students are interested in the wavelength of the microwave radiation used in mobile phone communication. Their teacher advises them to carry out an experiment to measure the interference effects between two microwaves beams from two special sources. The students don't know anything about interference effects so their teacher gives them the following useful information:\n\n- The microwaves from the two sources have to have exactly the same frequency, wavelength and amplitude and be in phase (which means that both sources give out a 'peak' at the same time as each other).\n- If the distance travelled by the two microwaves beams (from the source to the detector) is the same, or different by a whole number of wavelengths, then the microwaves add up and a 'maxima' is detected.\n- If the distance travelled by the two microwaves beams (from the source to the detector) is different by half a wavelength then the microwaves cancel out and a 'minima' is detected.\n\nThe students successfully complete the experiment and produce the following sketch (not to scale) of their results:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2008-3-3-fig1.png\n\n(a)(i) By drawing a scale diagram or otherwise, determine the difference in the distance travelled by the two microwave beams from the sources to the position of the first minima.\n\n(The graph paper can be used to draw a scale diagram) [3]\n\n(ii) Therefore suggest a value for the wavelength of the microwaves. [2]\n\n(iii) Calculate the frequency of the microwave radiation ($c=3\\times10^{8}\\ \\mathrm{m/s}$) [2]\n\n(b) Suggest a reason why using two identical mobile phones as the microwave sources would probably not have worked in this experiment. [1]"
+    }
+   ]
+  },
+  {
+   "year": 2009,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Density of two blocks",
+     "problem": "Question 1\n\nA cube of material A has sides length $x$ and a mass $m$.\n\nA block of material B has mass $2m$ and dimensions of $x$, $2x$ and $4x$ as shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-1-1-fig1.png\n\nThe density of material B is:\n\nA. Four times that of material A\n\nB. Twice that of material A\n\nC. The same as material A\n\nD. Half that of material A\n\nE. Quarter that of material A"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Power in resistor circuits",
+     "problem": "Question 2\n\nThe 5 circuits shown all contain a $2\\ \\mathrm{V}$ cell (with no internal resistance) and various combinations of $10\\ \\Omega$ resistors.\n\nIn which circuit is the greatest power dissipated?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-1-2-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Beta absorption and background radiation",
+     "problem": "Question 3\n\nA student investigates how easily beta particles, from a radioactive source, are absorbed by aluminium. Using a Geiger-Mueller tube they measure how many counts are detected in $100$ seconds for various different thicknesses of aluminium. The student finds that it is difficult to accurately determine the number of counts due to the beta particles since they are rather \"drowned out\" by the effect of background radiation. They want to increase the ratio of \"counts due to the source\" to \"counts due to the background radiation\".\n\nWhich of the following measures would not help?\n\nA. Reduce the distance between the beta source and the detector from $20\\ \\mathrm{cm}$ to $5\\ \\mathrm{cm}$.\n\nB. Increase the time taken for the measurement from $100$ seconds to $1000$ seconds\n\nC. Place the entire apparatus within a lead-lined box.\n\nD. Use a source with higher activity (one which emits more beta particles per second)\n\nE. Use a detector that only detects beta particles"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Generator output and frequency",
+     "problem": "Question 4\n\nA generator is connected to an oscilloscope so that the peak output voltage and the frequency can be measured. The generator is initially operated so that it makes $600$ revolutions per minute which produces a peak output voltage of $2.0\\ \\mathrm{V}$ at a frequency of $10\\ \\mathrm{Hz}$. When the generator is then operated at $1200$ revolutions per minute the output voltage and frequency will be:\n\n$$\\begin{array}{|l|l|l|}\\hline & \\text{Peak voltage} & \\text{Frequency}\\\\\\hline \\text{A.} & \\text{greater than }2\\ \\mathrm{V} & 20\\ \\mathrm{Hz}\\\\\\hline \\text{B.} & \\text{greater than }2\\ \\mathrm{V} & 5\\ \\mathrm{Hz}\\\\\\hline \\text{C.} & \\text{Exactly }2\\ \\mathrm{V} & 10\\ \\mathrm{Hz}\\\\\\hline \\text{D.} & \\text{Less than }2\\ \\mathrm{V} & 20\\ \\mathrm{Hz}\\\\\\hline \\text{E.} & \\text{Less than }2\\ \\mathrm{V} & 5\\ \\mathrm{Hz}\\\\\\hline \\end{array}$$"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Tyre pressure in pascals",
+     "problem": "Question 5\n\nCar tyre pressures are often measured in units of psi (pounds force per square inch) which is not the same as the standard unit of pressure, the Pascal (where $1\\ \\mathrm{Pa}=1\\ \\mathrm{N/m^{2}}$). Given that $1.00$ inch $\\equiv2.54\\ \\mathrm{cm}$ and $1.00$ pound force $\\equiv4.45\\ \\mathrm{N}$, then a tyre pressure of $36.0$ psi is equivalent to a standard pressure of:\n\nA. $14.2\\ \\mathrm{Pa}$\n\nB. $63.1\\ \\mathrm{Pa}$\n\nC. $160\\ \\mathrm{Pa}$\n\nD. $6310\\ \\mathrm{Pa}$\n\nE. $248000\\ \\mathrm{Pa}$"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Box pushed up a slope",
+     "problem": "Question 6\n\nA student pushes a box of mass $30\\ \\mathrm{kg}$ up a slope at a constant velocity.\n\nThey exert a constant force of $250\\ \\mathrm{N}$ over the entire $10\\ \\mathrm{m}$ length of the slope. The slope is inclined as shown in the diagram.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-1-6-fig1.png\n\nThe amount of energy dissipated due to friction is:\n\nA. $1000\\ \\mathrm{J}$\n\nB. $1500\\ \\mathrm{J}$\n\nC. $2500\\ \\mathrm{J}$\n\nD. $3000\\ \\mathrm{J}$\n\nE. $7500\\ \\mathrm{J}$"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Dispersion in a prism",
+     "problem": "Question 7\n\nWhen a light beam containing both red and blue light is shone through a prism it can be made to disperse (split into separate colours) due to the refraction of the light. Which of the following statements is true?\n\nA. The speed of the red light is greater than the speed of blue light in the prism.\n\nB. The frequency of the red light is higher than the frequency of the blue light.\n\nC. The material of the prism has a lower refractive index for blue light than for red light.\n\nD. The wavelength of the red and blue light increases inside the prism.\n\nE. Before entering the prism, red light travels faster than blue light."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Specific heat capacity from a kettle",
+     "problem": "Question 8\n\nA $3.00\\ \\mathrm{kW}$ electric kettle can bring $1.00$ litre of cold tap water, initially at $15.0\\ ^\\circ\\mathrm{C}$, to the boil in $2.00$ minutes. (For cold water, $1\\ \\mathrm{cm^{3}}$ has a mass of $1\\ \\mathrm{g}$).\n\nThis suggests an approximate value for the specific heat capacity of tap water of:\n\nA. $24000\\ \\mathrm{J/kg/^\\circ C}$\n\nB. $4240\\ \\mathrm{J/kg/^\\circ C}$\n\nC. $4180\\ \\mathrm{J/kg/^\\circ C}$\n\nD. $71.0\\ \\mathrm{J/kg/^\\circ C}$\n\nE. $4.24\\ \\mathrm{J/kg/^\\circ C}$"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Image of a fly in a plane mirror",
+     "problem": "Question 9\n\nA student observes the image of a fly in a plane mirror.\n\nThe fly then moves to the position marked X.\n\nWhere does the image of the fly move to?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-1-9-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Section A (multiple choice)",
+     "title": "Two cannonballs",
+     "problem": "Question 10\n\nA cannon fires a cannonball of mass $m$ vertically upwards with an initial velocity $v$ and it achieves a maximum height $h$.\n\nA second cannon now fires a different cannonball of mass $2m$ vertically upwards with an initial velocity of $2v$.\n\nThe second cannonball achieves a maximum height of:\n\nA. $8h$\n\nB. $4h$\n\nC. $2h$\n\nD. $h$\n\nE. $h/2$"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Section B (short answers)",
+     "title": "Charged rod and neutral objects",
+     "problem": "Question 11\n\nIt can be demonstrated in a science laboratory that a charged plastic rod can be used to pick up small uncharged objects such as scraps of paper or pieces of polystyrene.\n\nExplain clearly how a positively charged plastic rod is able to attract a small neutral object. [4]"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Section B (short answers)",
+     "title": "Activity of a decaying sample",
+     "problem": "Question 12\n\nConsider a sample a radioactive isotope that decays to produce a stable isotope.\n\nExplain why the activity of the sample reduces over a period of time. [4]"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Section C (longer answers)",
+     "title": "Space rocket launch",
+     "problem": "Question 13\n\nA space rocket is launched vertically from the surface of the Earth.\n\nWhen the rocket is launched it has a mass of $746$ tonnes ($1$ tonne $=1\\times10^{3}\\ \\mathrm{kg}$) and produces a thrust of $11.95\\ \\mathrm{MN}$.\n\n(a) Calculate the initial acceleration of the rocket [1]\n\n(b) On the axes below, plot a velocity - time graph for the first $60\\ \\mathrm{s}$ of the rocket flight. Label the velocity axes with an appropriate scale.\n\nAssume the rocket starts from rest and the acceleration remains constant. [2]\n\n(c) In reality the rocket burns $2235\\ \\mathrm{kg}$ of fuel per second and so the overall mass of the rocket reduces, this affects the acceleration.\n\nOn the axes below sketch an acceleration - time graph for the first $60$ seconds of the rocket flight taking into account the reduction in mass.\n\n(Your sketch graph should clearly show the shape of the graph and pass through approximately the right points but does not have to be a completely accurate plot).\n\nLabel the acceleration axes with an appropriate scale.\n\nAssume that the thrust remains constant through-out this period. [3]\n\n(d) The actual acceleration of a rocket, $60$ seconds after launch, does not quite agree with the simple theoretical value. Suggest one factor, other than thrust or mass, that may also affect the actual acceleration. [1]\n\n(e) Due to the rotation of the earth, a rocket already has kinetic energy, even before it is launched. It is often advantageous to launch a rocket from as close to the equator as possible so that the rocket benefits as much as possible from this kinetic energy.\n\nGiven the following:\n\n$\\bullet$ The European Spaceport, in French Guiana, is at a latitude of $5.3^\\circ$ North of the equator\n\n$\\bullet$ NASA's launch facilities, at Cape Canaveral, are at a latitude of $28.3^\\circ$ North of the equator\n\n$\\bullet$ The radius of the earth is $6400\\ \\mathrm{km}$\n\nShow that rockets launched from Europe's Spaceport benefit from about $27\\%$ more kinetic energy at take-off than a similar rocket launched from Cape Canaveral. [3]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-3-1-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Section C (longer answers)",
+     "title": "Light meter with an LDR",
+     "problem": "Question 14\n\nA student constructs a light meter from a light dependant resistor (LDR).\n\nThe resistance of the LDR changes with light level, as shown below.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-3-2-fig1.png\n\n(a) The first circuit the student tries is made from a $3.0\\ \\mathrm{V}$ battery and an ammeter as shown.\n\nAssume the battery and ammeter have zero resistance.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-3-2-fig2.png\n\nCalculate the reading on the ammeter when the light level is $10$ lux. [1]\n\n(b) The student finds that in bright light the current is too high and the battery goes flat too quickly.\n\nTo overcome this problem, a new circuit is constructed from two resistors and a voltmeter, as shown.\n\nAssume the voltmeter has an infinite resistance.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-3-2-fig3.png\n\n(i) Show that, when the light level is $10$ lux, the current in the circuit is $0.2\\ \\mathrm{mA}$. [1]\n\n(ii) Hence calculate the reading on the voltmeter when the light level is $10$ lux. [2]\n\n(c) On the axes shown, sketch a graph of voltage versus light level for the circuit shown above. Add an appropriate scale to the voltage axes. [3]\n\n(d) The student modifies the circuit, to that shown in the diagram below, with an unknown resistor R:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-3-2-fig4.png\n\nWhen the light level is $60$ lux and the switch is closed the voltmeter reads $1.0\\ \\mathrm{V}$.\n\n(i) Calculate the value of R. [3]\n\n(ii) Explain carefully why the student might wish to alter the circuit in this way. [1]"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Section C (longer answers)",
+     "title": "Solar energy investigations",
+     "problem": "Question 15\n\nSome students investigate the amount of energy available from solar radiation.\n\n(a) For their first investigation they use a children's outdoor paddling pool which is $4\\ \\mathrm{m}$ in diameter and $20\\ \\mathrm{cm}$ deep. Cold water is allowed to flow in to one side of the pool at a rate of $20$ litres per minute, and the same amount of water overflows from the other side of the pool ($1$ litre $\\equiv1\\ \\mathrm{kg}$ of water). The water in the pool mixes evenly so that it is all heated by the energy from the sun and the pool is in thermal equilibrium.\n\nOn a good sunny day, the sun provides energy to raise the temperature of the water between entering and leaving the pool - that is, the water flowing out of the pool is warmer than the water flowing in.\n\nThe students measure the temperature rise to be $3\\ ^\\circ\\mathrm{C}$.\n\n(i) Given that the specific heat capacity of water is $4200\\ \\mathrm{J/kg/^\\circ C}$, calculate the energy from the sun, received by the $20$ litres of water, between entering and leaving the pool in one minute. [1]\n\n(ii) Therefore, calculate the solar power per square metre falling on the surface of the pool. [2]\n\n(iii) Suggest why the value calculated in (a)(ii) is likely to be too low. [1]\n\n(b) For their second investigation, the students use an electrical (photovoltaic) solar cell connected in a simple circuit, as shown. The solar cell is placed in the same sunlight as in the first investigation.\n\nIn this investigation the following measurements were made:\n\nDimension of solar cell $=15\\ \\mathrm{cm}\\times15\\ \\mathrm{cm}$\n\nCurrent in circuit $=200\\ \\mathrm{mA}$\n\nVoltage across solar cell $=7\\ \\mathrm{V}$\n\n(Recall $P=V\\times I$)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphoipc-2009-3-3-fig1.png\n\n(i) Calculate the power per square metre generated by the solar cell. [1]\n\n(ii) Assuming that the value for the solar power per square metre, calculated in (a)(ii), is the correct value and that it is the same for the solar cell, calculate the efficiency of the solar cell. [1]\n\n(c) The students find the following facts about solar radiation on earth:\n\n$\\bullet$ The power per square meter is also known as intensity ($I$).\n\n$\\bullet$ Above the atmosphere, the intensity ($I$) of the solar radiation is about $1.4\\ \\mathrm{kW/m^{2}}$.\n\n$\\bullet$ The intensity of the solar radiation ($I$) is related to the power output ($P$) of the sun by the equation $I=P/4\\pi r^{2}$ where $r$ is the distance between the earth and the sun.\n\nGiven that $r=150\\times10^{6}\\ \\mathrm{km}$, calculate the power output of the sun. [2]\n\n(d) Finally the student researches the use of photovoltaic solar panels to generate electricity for satellites.\n\n(i) Assuming that the electrical solar panels of a satellite in orbit around the Earth are $40\\%$ efficient, calculate the surface area of the solar panels required to produce an electrical output power of $200\\ \\mathrm{W}$. (Recall $I=1.4\\ \\mathrm{kW/m^{2}}$) [1]\n\n(ii) Calculate the surface area of similar solar panels needed to generate $200\\ \\mathrm{W}$ of power for a similar satellite in orbit around Jupiter at a distance of $780\\times10^{6}\\ \\mathrm{km}$ from the sun.\n\n(Hint: Calculate the intensity of solar radiation for $r=780\\times10^{6}\\ \\mathrm{km}$) [2]"
     }
    ]
   },

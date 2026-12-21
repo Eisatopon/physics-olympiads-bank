@@ -98,6 +98,1042 @@
    ]
   },
   {
+   "year": 2003,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Paper 2",
+     "title": "Checking reported measurements",
+     "problem": "Question 1(a)\n\nComment on the following, giving necessary corrections:\n\n(i) The voltage and current across a resistor are $78.46\\ \\mathrm{V}$ and $13.56\\ \\mathrm{mA}$. One student records the power as $1.1\\ \\mathrm{W}$ and another as $1063.9\\ \\mathrm{mW}$.\n\n(ii) The dimensions of a rectangular block, measured in mm, are $52.5\\times35.5\\times95.0$. It has a density of $4.3\\times10^{3}\\ \\mathrm{kg\\,m^{-3}}$. The recorded volume and mass are $0.0001770525\\ \\mathrm{m^3}$ and $0.7665356\\ \\mathrm{kg}$.\n\n(iii) A student calculates that the current $I=8.03\\ \\mathrm{A}$ in the circuit in Figure 1.1. [10]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-1-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Paper 2",
+     "title": "Photons in a laser pulse",
+     "problem": "Question 1(b)\n\nCalculate the number of photons produced during a nanosecond ($10^{-9}\\ \\mathrm{s}$) pulse from a $0.5\\ \\mathrm{mW}$ laser. The wavelength of the radiation is $639\\ \\mathrm{nm}$. [6]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Paper 2",
+     "title": "Rocket fired vertically",
+     "problem": "Question 1(c)\n\nA rocket, of constant mass $2.00\\times10^{3}\\ \\mathrm{kg}$, is fired vertically upwards with constant acceleration. After one minute it reaches a height of $36.0\\ \\mathrm{km}$ and its engine is switched off. Assuming the rocket's mass and $g$ remain constant, calculate:\n\n(i) the initial acceleration of the rocket\n\n(ii) the maximum height reached\n\n(iii) the total time of flight\n\n(iv) the work done by the rocket\n\nWhy is the assumption made unrealistic? [10]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Paper 2",
+     "title": "Binding energy of carbon-12",
+     "problem": "Question 1(d)\n\nThe $^{12}_{6}\\mathrm{C}$ atom has a mass of $12.00000$ amu (atomic mass units), where $1\\ \\mathrm{amu}=1.660566\\times10^{-27}\\ \\mathrm{kg}$ or $9.315088\\times10^{2}\\ \\mathrm{MeV}$. Determine for the $^{12}_{6}\\mathrm{C}$ nucleus:\n\n(i) its mass in atomic mass units\n\n(ii) its mass defect in atomic mass units\n\n(iii) binding energy per nucleon in MeV [10]"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Paper 2",
+     "title": "Square of point charges",
+     "problem": "Question 1(e)\n\nPositive charges of equal magnitude $Q$ are located at three corners of a square, which has sides of length $a$. What is the electric potential, $V$, and the electric vector field-strength, $\\mathbf{E}$, at the fourth corner? [9]"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Paper 2",
+     "title": "Centre of gravity of a measuring cylinder",
+     "problem": "Question 1(f)\n\nA vertical measuring cylinder, of length $l$, has a base of negligible mass. What is the height of its centre of gravity when it is (i) empty and (ii) full of liquid? Sketch a graph of the height of the centre of gravity, $y$, against the height, $h$, of liquid, giving an explanation for the behavior of the graph. [5]"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Paper 2",
+     "title": "Puck on a smooth track",
+     "problem": "Question 1(g)\n\nA puck of mass $m$, velocity $v$, coordinates $(x,y)$, slides under gravity, without friction, on the smooth track shown in Figure 1.2. Determine, or answer, the following:\n\n(i) the acceleration $f$ along the straight portion of the track\n\n(ii) the total energy $E$ of the puck when located at $(x,y)$\n\n(iii) comment on the resultant acceleration at $0$\n\n(iv) if released from rest at $x=a$, determine its velocity at $0$. [5]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-7-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Paper 2",
+     "title": "Signal delay via geostationary satellites",
+     "problem": "Question 1(h)\n\nTwo stations on the equator, diametrically opposite each other, communicate by sending, and receiving, radio signals that are tangential to the Earth via two geostationary satellites in circular orbits at $3.59\\times10^{4}\\ \\mathrm{km}$ above the Earth's surface. Calculate the time delay between sending and receiving a signal. [10]"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Paper 2",
+     "title": "Linearising two theoretical relations",
+     "problem": "Question 1(i)\n\nTwo measured quantities, $x$ and $y$, are thought to satisfy one of the following two theoretical equations, where $a$, $b$, $c$ and $d$ are constants:\n\n(i) $1/y=ax+b$  (ii) $y(x^{2}+d)=cx$\n\nWhat straight line relationships determine the best fit? How could straight line relations be used to evaluate (i) $a$ and $b$, (ii) $c$ and $d$? [10]"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Paper 2",
+     "title": "Uranium consumption of a power station",
+     "problem": "Question 1(j)\n\nOn average $200\\ \\mathrm{MeV}$ of energy is released when a $^{235}_{92}\\mathrm{U}$ nucleus undergoes fission. A power station using $^{235}_{92}\\mathrm{U}$ as fuel can operate up to a power level of $800\\ \\mathrm{MW}$. What is the minimum mass of $^{235}_{92}\\mathrm{U}$ used each day when operating continuously at this power level? [6]"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Paper 2",
+     "title": "Relativistic electron e/m graph",
+     "problem": "Question 1(k)\n\nThe table gives experimental values of $(e/m)$, in units of $10^{11}\\ \\mathrm{C\\,kg^{-1}}$, for a relativistic electron travelling at speed $v$ in terms of the ratio $(v/c)^2$.\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline (v/c)^2 & 0.1007 & 0.1434 & 0.1833 & 0.2656 & 0.4720\\\\ \\hline (e/m) & 1.688 & 1.647 & 1.609 & 1.525 & 1.293\\\\ \\hline\\end{array}$$\n\nShow graphically that these results are in accord with the theory of relativity where $m=m_0(1-v^2/c^2)^{-1/2}$, $m_0$ being the rest mass of the electron. Obtain a value for $(e/m_0)$ and indicate its accuracy. [10]"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Paper 2",
+     "title": "Springs joining two falling bars",
+     "problem": "Question 2\n\nTwo identical horizontal bars $A$ and $B$, each of mass $M$, are situated one above the other, a distance $l$ apart. They are joined by two unstretched springs, each with constant force per unit extension $k$ and natural length $l$. The lower bar $A$ is initially at a height $h$ above the ground. The system is released from rest, Figure 2.1.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-12-fig1.png\n\na) (i) How does the separation of the bars vary during free fall? What are the velocities of the bars immediately before $A$ impacts with the ground? [2]\n\n(ii) $A$ hits the ground and is brought to rest almost instantaneously. Its kinetic energy is completely dissipated; transformed into heat and sound. Obtain an expression for the remaining energy of the system. [2]\n\n(iii) Express the energy, $E$, of the system in terms of the subsequent maximum compression of the springs, $x_c$, which occurs before the spring turns touch each other. [3]\n\n(iv) Deduce an expression for $x_c$. [5]\n\nb) (i) Immediately after impact the springs extend and $A$ rises above the ground. By considering the forces acting on $A$ determine the value of the extension, $x_e$, of the springs the instant $A$ leaves the ground. [3]\n\n(ii) Using considerations of energy, deduce an expression for the condition $h$ must satisfy for $A$ to rise above the ground. [5]\n\n(The thickness of the bars can be neglected)"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Paper 2",
+     "title": "Photo-electric apparatus and electron pulses",
+     "problem": "Question 3\n\na) Figure 3.1 shows a photo-electric apparatus. Photons of wavelength $\\lambda$ enter the evacuated glass tube containing an anode A and a cathode C. The photons striking the cathode release photo-electrons. A voltage, $V_0$, exists across CA so that some photo-electrons just reach A.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-13-fig1.png\n\n(i) Explain the polarity of the cathode.\n\n(ii) Why is the photon theory necessary to explain the photo-electric effect?\n\n(iii) Derive an expression, in terms of $V_0$ and $\\lambda$, for the greatest photon wavelength, $\\lambda_c$, that results in the net emission of photo-electrons. [8]\n\nb) Figure 3.2 shows a modified photo-electric apparatus. Photo-electrons emerge from C with kinetic energy $0.750\\ \\mathrm{eV}$. G1 and G2 are gates, each consisting of two mesh electrodes separated by $5\\ \\mathrm{mm}$. The two earthed electrodes are $500\\ \\mathrm{mm}$ apart and $40\\ \\mathrm{mm}$ from either C or A. A CRO measures and displays voltages. C is earthed and A is at a base potential of $-0.750\\ \\mathrm{V}$. A square wave voltage with a period of $3.00\\ \\mu\\mathrm{s}$, varying between $\\pm1.00\\ \\mathrm{V}$, is applied to an electrode of G1 and G2, Figure 3.3. The resulting trace observed on the CRO is shown in Figure 3.4.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-13-fig2.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-13-fig3.png\n\nThe motion of the photo-electrons between C and the final grid of G2 is determined solely by the potentials on the grids. When G1 and G2 are at $+1.00\\ \\mathrm{V}$:\n\n(i) Draw a graph of the electric potential, $V$, against the distance, $x$, along the tube from C to the final grid of G2.\n\n(ii) Sketch a graph of the kinetic energy, $T$, in eV, of the photo-electrons from C to the final grid of G2.\n\n(iii) Determine the speed of a photo-electrons between G1 and G2.\n\n(iv) Explain the shape of the trace in Figure 3.4.\n\n(v) Estimate, in micro-seconds ($\\mu\\mathrm{s}$), the time width of the pulse of electrons emerging from G2. [12]"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Paper 2",
+     "title": "Star-triangle transformation of resistor networks",
+     "problem": "Question 4\n\na) Determine the currents, $i_1$ and $i_2$, in the circuits in Figure 4.1. The cells have emf $E$, with negligible internal resistance, and resistors each of resistance $R$. [5]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-14-fig1.png\n\nb) Figure 4.2 contains two circuits, each with points labelled 1, 2 and 3, and each containing three resistors:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-14-fig2.png\n\n(i) the star circuit with resistances $R_1$, $R_2$ and $R_3$\n\n(ii) the triangular circuit with resistances $R_{12}$, $R_{23}$ and $R_{31}$ (the subscripts indicate the resistances between the labelled points).\n\nThe two circuits have identical currents $i_1$, $i_2$ and $i_3$ and identical potential differences between sets of points (1,2), (2,3) and (3,1). For $i_1=0$ calculate the potential difference across (2,3) for (i) star and (ii) triangular networks. By equating potential differences in the two circuits, show that\n\n$$(R_2+R_3)(R_{31}+R_{12}+R_{23})=R_{23}(R_{31}+R_{12}).$$ [5]\n\nc) Deduce two further relations by setting (i) $i_2=0$ and (ii) $i_3=0$. [2]\n\nd) Figure 4.3 contains a triangular arrangement of three $1\\ \\Omega$ resistors. Verify that the resistors in the equivalent star circuit are all $\\tfrac13\\ \\Omega$. [3]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-14-fig3.png\n\ne) Hence determine the resistance, $R_{\\mathrm{AB}}$, between AB. [5]"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Paper 2",
+     "title": "Forces between parallel currents",
+     "problem": "Question 5\n\na) The magnitude of the magnetic flux density $\\mathbf{B}$ at a distance $r$ from an infinite straight wire carrying a current $I$ is given by\n\n$$B=\\frac{\\mu_0 I}{2\\pi r},$$\n\nwhere $\\mu_0$ is the permeability of free space.\n\nShow that the force per unit length, $F$, between two infinite parallel wires carrying currents $I_1$ and $I_2$, a distance $r$ apart, is given by\n\n$$F=\\frac{\\mu_0 I_1 I_2}{2\\pi r}.$$\n\nIndicate the direction of $F$ in a diagram. [2]\n\nb) Sketch the field lines due to two parallel wires, each with current $I$ (i) in the same direction and (ii) in opposite directions. Draw a graph of the resultant magnetic flux density, $\\mathbf{B}$, against distance, $x$, along the infinite line through the two wires, in a plane perpendicular to the wires, for cases (i) and (ii). [9]\n\nc) Power line conductors are arranged as a set of three parallel wires, each carrying a current of $200\\ \\mathrm{A}$ in the same direction, and separated from each other by $0.50\\ \\mathrm{m}$, Figure 5.1. Determine the force per metre on each wire. Draw a force diagram. [5]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-15-fig1.png\n\nd) Figures 5.2 shows a cork, with a magnet resting on it, which is floating on water in a constant horizontal magnetic field of flux density $B$. When perturbed from equilibrium it oscillates with angular frequency $f$ given by\n\n$$f^{2}=\\alpha B,$$\n\nwhere $\\alpha$ is a constant.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-15-fig2.png\n\nWhen the magnet is suspended by a thread in the magnetic field\n\n$$f^{2}=\\gamma B+\\lambda,$$\n\nwhere $\\gamma$ and $\\lambda$ are constants.\n\nOn what physical property does $\\lambda$ depend? Describe how to use the latter arrangement to (i) verify that $B$, due to an infinite straight wire, falls off with distance $r$ as $(1/r)$ and (ii) determine $\\lambda$. [4]"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Paper 2",
+     "title": "Eclipses and orbital fall time",
+     "problem": "Question 6\n\na) Explain, with suitable ray diagrams, the eclipses of the Sun and the Moon. Why do these eclipses not occur once a month? [5]\n\nb) Assuming a circular orbit, show that the orbital period $T$ of the Moon around the Earth is related to the radius $R$ by\n\n$$T^{2}=\\frac{4\\pi^{2}}{GM_{\\mathrm{E}}}R^{3},$$ [4]\n\nwhere $M_{\\mathrm{E}}$ is the mass of the Earth and $R=R_{\\mathrm{EM}}$, the distance between the centres of the Earth and the Moon.\n\nc) This relation is valid for any possible elliptical orbit providing $R$ is interpreted as the semi-major axis of the ellipse (half the major axis); a circle is a special case of an ellipse when both foci coincide at the centre of the ellipse.\n\nIn the limiting case of a ``thin narrow'' ellipse the foci are at the extremities of the ellipse. This corresponds to the Moon falling to Earth from an initial stationary position (the major axis being the distance between the centres of the Earth and the Moon); a conceivable possibility in the early formation of the solar system. Neglecting the radii of the Earth and the Moon, calculate:\n\n(i) the time, $\\tau$, taken for the Moon to strike the Earth\n\n(ii) the average speed of the Moon during its fall to Earth\n\n(iii) the Moon's speed, $V_M$, at a distance equal to the radius of the Earth, $R_{\\mathrm{E}}$, from the centre of the Earth\n\n(iv) the time taken for a stationary asteroid, at $2.00\\ \\mathrm{AU}$ from the Sun, to fall into the Sun; the stationary asteroid could result from a collision with another asteroid. [11]"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Paper 2",
+     "title": "Waves, beats and the Doppler effect",
+     "problem": "Question 7\n\na) Explain, with diagrams, the differences between longitudinal and transverse waves. Give an example of a polarized wave. [3]\n\nb) Explain how the following acoustical phenomena arise:\n\n(i) beats due to two sound waves\n\n(ii) Doppler effect. [4]\n\nc) If a source of sound, emitting a note of frequency $f_0$, is moving towards an observer with velocity $v_s$, show that, providing there is no wind, the frequency $f$ detected by the observer is given by\n\n$$f=\\frac{f_0}{(1-v_s/c)},$$\n\nwhere $c$ is the speed of sound in air. [5]\n\nd) How is the result in (c) modified if the source is moving away from the observer? What occurs when the velocity, $v_s$, towards the observer equals $c$? Why are transverse acoustic waves not propagated in air? [3]\n\ne) A twin-engined aeroplane flies low over a stationary observer. The beat frequency from the two engines is observed to change from $8.00\\ \\mathrm{s^{-1}}$ to $2.00\\ \\mathrm{s^{-1}}$ as it passes overhead. If there is no wind, deduce the speed of the aeroplane.\n\n(Speed of sound in air $c=330\\ \\mathrm{m\\,s^{-1}}$.) [5]"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Paper 2",
+     "title": "Interference, radio interferometry and pulsars",
+     "problem": "Question 8\n\na) A frequency band of electromagnetic radiation, such as present in white light, is transmitted through a medium. By observing the transmitted radiation, how can one conclude that the refractive index of the medium varies with wavelength? [2]\n\nb) A laser beam, wavelength $\\lambda$, impinges normally on two slits, a distance $d$ apart, producing a diffracted beam at angle $\\theta$ to the incident beam, Figure 8.1.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-18-fig1.png\n\n(i) What are the conditions for constructive and destructive interference?\n\n(ii) Show that for the first order beam, where $\\theta$ less than $0.1$ radians, constructive interference occurs when $\\theta=\\lambda/d$.\n\n(iii) How does the condition in (ii) alter if the system is in a medium of refractive index $\\mu$? [6]\n\nc) A radio telescope has two aerials $50\\ \\mathrm{m}$ apart on an east-west line around the equator. On March $21^{\\mathrm{st}}$ at noon, when the Sun is directly overhead, it records the radio signals from the Sun at a wavelength of $0.75\\ \\mathrm{m}$. The amplitudes of the signals received by the aerials are fed through equal lengths of cable, added together, and amplified; coherence of the signals being maintained. Figures 8.2 shows the resultant intensity, $I$, as a function of time, $t$, elapsed after 12 noon.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2003-1-18-fig2.png\n\n(i) Determine the time interval between adjacent maxima around noon.\n\n(ii) How would the recording be modified if the observations were performed near Cambridge, England, at latitude $52^\\circ\\mathrm{N}$? [6]\n\nd) A pulsar is a rotating neutron star which emits a band of radio frequencies in short pulses. The frequency of the pulses is equal to the frequency of rotation of the star.\n\n(i) The radius of a neutron star can contract. How could one detect this?\n\n(ii) When a cloud of ionised gas passes in front of the star, the refractive index of the interstellar medium changes. How could an observer detect this cloud? [6]"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Paper 2",
+     "title": "Atomic transitions, annihilation and X-ray scattering",
+     "problem": "Question 9\n\na) An electron in a hydrogen atom makes a transition from its ground state, energy $E_0=-13.60\\ \\mathrm{eV}$, to the first excited state, energy $E_1=-3.40\\ \\mathrm{eV}$.\n\n(i) Deduce that a photon has been emitted or absorbed?\n\n(ii) Determine the wavelength of the photon.\n\n(iii) What is the ionization energy of the atom? [4]\n\nb) How do the energy levels of a bound electron in the hydrogen atom differ from those of a free electron? [2]\n\nc) A stationary positron, with rest energy $m_e c^2$, decays into two photons of equal wavelength $\\lambda$.\n\n(i) Why are the wavelengths equal?\n\n(ii) What differences arise if the positron is not stationary?\n\n(iii) Calculate $\\lambda$. [6]\n\nd) An X-ray of wavelength $\\lambda$ is scattered by a stationary electron producing a directly back scattered X-ray of wavelength $\\lambda_b$. The electron acquires a, non-relativistic, energy of $5.00\\ \\mathrm{keV}$. Determine the wavelength $\\lambda$.\n\n(The momentum of a photon, $p$, is related to its energy, $E$, by $E=pc$.) [8]"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Paper 2",
+     "title": "Heating ice, latent heat and mixing coffee",
+     "problem": "Question 10\n\na) An insulated closed vessel contains a block of ice at $-20^\\circ\\mathrm{C}$. A constant wattage heater and a temperature sensor are embedded in the ice. The heater is switched on and the system slowly heats up so that it is always at a uniform temperature, at all times. Sketch graphs showing the variation, from $-20^\\circ\\mathrm{C}$ to $120^\\circ\\mathrm{C}$, of the following:\n\n(i) temperature, $T$, with time, $t$\n\n(ii) density, $\\rho$, with temperature, $T$\n\nExplain the arrangement and motions of the molecules in the different temperature regions. [9]\n\nb) A Dewar flask contains a liquefied gas into which has been inserted an electrical heater. The heater has a resistance of $2.00\\ \\Omega$ and takes a current of $0.90\\ \\mathrm{A}$. The flask rests on a balance. The balance reading is recorded at two minute intervals, before and after the heater is switched on. The table below gives the recorded results.\n\nDetermine the specific heat of vaporization of the liquid. [5]\n\n$$\\begin{array}{|l|c|c|c|c|c|c|c|c|c|}\\hline \\text{Time}/\\mathrm{minutes} & 0.00 & 2.00 & 4.00 & 6.00 & 8.00 & 10.00 & 12.00 & 14.00 & 16.00\\\\ \\hline \\text{Mass}/\\mathrm{grams} & 73.0 & 72.5 & 72.0 & 71.5 & 70.5 & 68.5 & 66.5 & 64.5 & 62.5\\\\ \\hline\\end{array}$$\n\nc) Black coffee at $70.0^\\circ\\mathrm{C}$, with a mass of $225$ grams and specific heat capacity of $4200\\ \\mathrm{J\\,kg^{-1}\\,^\\circ C^{-1}}$, is poured into a porcelain mug which is at $20.0^\\circ\\mathrm{C}$, with mass $200$ grams and specific heat capacity of $1200\\ \\mathrm{J\\,kg^{-1}\\,^\\circ C^{-1}}$. This is followed by the addition of $15$ grams of cream at $5.0\\,^\\circ\\mathrm{C}$, with specific heat capacity of $4000\\ \\mathrm{J\\,kg^{-1}\\,^\\circ C^{-1}}$. Determine the final equilibrium temperature of the white coffee assuming no heat is lost.\n\nExplain, without any calculation, why more black coffee, at $70^\\circ\\mathrm{C}$, is required to raise the equilibrium temperature of the white coffee by $1^\\circ\\mathrm{C}$ when it is at temperature $T_1^\\circ\\mathrm{C}$ compared with that at temperature $T_2^\\circ\\mathrm{C}$, $T_1$ being greater than $T_2$. [6]"
+    }
+   ]
+  },
+  {
+   "year": 2004,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Paper 2",
+     "title": "Bridge of resistors and unknown resistance",
+     "problem": "Question 1(a)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-1-fig1.png\n\n(i) Determine the p d between P and Q in Figure 1.1.\n\n(ii) If the $10\\ \\Omega$ resistance is replaced by an unknown resistor of $X\\ \\Omega$, how could this circuit, with additional components, be modified to determine $X$? [6]"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Paper 2",
+     "title": "Radiation pressure on disks and vanes",
+     "problem": "Question 1(b)\n\n(i) A red, $100\\ \\mathrm{mW}$, laser beam, wavelength $650\\ \\mathrm{nm}$, is incident normally on a perfectly black disk. Calculate the force on the disk.\n\n(ii) If the disk is replaced by a mirror that reflects $95\\%$ of the incident light, deduce the force exerted on the mirror.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-2-fig1.png\n\n(iii) Two rectangular metal vanes are suspended by a wire, Figure 1.2. One is highly reflecting and the other is black. Both vanes are illuminated by identical, high intensity, laser beams normal to their surface. The system is contained in an evacuated chamber. The results observed, looking down the suspension wire, are:\n\n$$\\begin{array}{|c|c|}\\hline \\text{Good vacuum} & \\text{Anti-clockwise rotation}\\\\ \\hline \\text{Ultra high vacuum} & \\text{Very small clockwise rotation}\\\\ \\hline\\end{array}$$\n\nHow will the velocities of molecules in the chamber be affected by collisions with the vanes? Explain the observations. [10]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Paper 2",
+     "title": "Pendulum in an electric field",
+     "problem": "Question 1(c)\n\nThe period of oscillation, $T$, of a simple pendulum, length $l$, with a bob of mass $m$ oscillating along the $x$-axis with a small amplitude, is given by\n\n$$T=2\\pi\\sqrt{\\frac{l}{g}}$$\n\nAn electric field of constant magnitude $E$ is applied to the bob which has a charge $Q$. Determine $T$ if:\n\n(i) $E$ is vertically downwards\n\n(ii) $E$ is horizontal along the $x$-axis\n\n(iii) $E$ is horizontal, perpendicular to the $x$-axis [6]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Paper 2",
+     "title": "Radio signals reflected from a layer",
+     "problem": "Question 1(d)\n\nTwo stations on the equator communicate by sending, and receiving, radio signals that undergo a single reflection from a layer $10\\ \\mathrm{km}$ above the surface of the Earth. What is their maximum separation in terms of the difference in their degrees of longitude? In practice they can communicate when they are considerably further apart, though there may be certain bands of longitude where reception is poor. Give a plausible explanation for this. [6]"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Paper 2",
+     "title": "Van der Waals gas",
+     "problem": "Question 1(e)\n\nVan der Waals proposed modifications to `$PV=RT$', the equation of state for an ideal gas. The modified equation is\n\n$$\\left(P+\\frac{a}{V^{2}}\\right)(V-b)=RT,$$\n\nwhere $a$ and $b$ are constants.\n\n(i) What are the units, or dimensions, of $a$ and $b$?\n\n(ii) What is the physical meaning of $b$ and $a$?\n\n(iii) Calculate the pressure of $2.00\\ \\mathrm{mol}$ of nitrogen at $200\\ \\mathrm{K}$ contained in a volume of $6.00\\times10^{-3}\\ \\mathrm{m^3}$ if $a=0.140$ SI units and $b=3.90\\times10^{-5}$ SI units.\n\n(iv) What would be the pressure of the gas if it were ideal? [8]"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Paper 2",
+     "title": "Linearising two relations",
+     "problem": "Question 1(f)\n\nThe experimental values of two quantities, $X$ and $Y$, are thought to satisfy one of the following two theoretical equations:\n\n(i) $X=aY^{b}$  (ii) $X^{3}=(cY+d)^{2}$\n\n$a,b,c$ and $d$ are constants. How would you plot each relationship as a straight line graph? Explain how to determine the associated constants $a,b,c$ and $d$. [8]"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Paper 2",
+     "title": "Tides",
+     "problem": "Question 1(g)\n\nFigure 1.3 shows the Moon orbiting the Earth. Why do most sea ports experience two high tides every 24 hours? Explain which sea ports, of those indicated by Q, P, and R, have a high tide and which have a low tide. [6]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-7-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Paper 2",
+     "title": "Mass decrease in uranium fission",
+     "problem": "Question 1(h)\n\nAccording to the special theory of relativity a mass, $m$, with velocity $v$, relative to an observer, is given by:\n\n$$m=m_0\\left(1-\\frac{v^{2}}{c^{2}}\\right)^{-1/2}$$\n\nwhere $m_0$ is the mass measured when $v=0$. $c$ is the speed of light.\n\nA $^{238}_{92}\\mathrm{U}$ nucleus, mass of $2.21\\times10^{5}\\ \\mathrm{MeV}/c^{2}$, stationary with respect to an observer, undergoes fission and breaks into two equal parts with a total kinetic energy of $200\\ \\mathrm{MeV}$ ($1\\ \\mathrm{eV}=1.60\\times10^{-19}\\ \\mathrm{J}$). If the two parts are brought to rest, what is the total decrease in mass in kg? What speed did the two masses have? [8]"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Paper 2",
+     "title": "Ice skater stopping and melting ice",
+     "problem": "Question 1(i)\n\nA lady ice skater, mass $60\\ \\mathrm{kg}$, is moving at $12\\ \\mathrm{m\\,s^{-1}}$ in a straight line. She decelerates by standing on one skate, and comes to rest in $40\\ \\mathrm{m}$. Neglecting air resistance, calculate:\n\n(i) her deceleration\n\n(ii) the coefficient of friction between the skate and the ice\n\n(iii) her loss of kinetic energy\n\n(iv) the maximum mass of ice melted\n\nThe specific latent heat of melting of ice is $330\\ \\mathrm{kJ\\,kg^{-1}}$. [8]"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Paper 2",
+     "title": "Crescent Moon",
+     "problem": "Question 1(k)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-10-fig1.png\n\nFigure 1.4 shows the Moon seen against the dark sky on a clear winter night. A narrow crescent of the Moon shines brightly, the rest of the Moon can just be seen.\n\n(i) Why is the crescent bright?\n\n(ii) How is it that the rest of the Moon can just be seen?\n\n(iii) What factors determine the ratio of the brightness of the crescent to that of the rest of the Moon? [6]"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Paper 2",
+     "title": "Force on a sail",
+     "problem": "Question 1(l)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-11-fig1.png\n\nFigure 1.5 shows a side view of a simple sailing boat. Figure 1.6 is the same boat seen from the rear. The area of the sail is $A$. The wind velocity is $v$.\n\n(i) Show that the force on the sail is $kv^{2}$, where $k$ is a constant.\n\n(ii) What are the dimensions of $k$?\n\n(iii) How does $k$ depend on the density of the air, $\\rho$?\n\n(iv) Explain why doubling the speed of the wind does not quadruple the speed of the boat. [8]"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Paper 2",
+     "title": "Photographing bicycle spokes",
+     "problem": "Question 1(m)\n\nA cyclist is travelling with constant velocity along a straight road. The wheels of the bicycle roll, without slipping, along the road. Why is it easier to photograph, with clarity, those parts of the spokes nearest the ground? [4]"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Paper 2",
+     "title": "Distance of a thunder storm",
+     "problem": "Question 1(n)\n\nDuring a thunder storm a student sets his stopwatch to zero at the time of a lightening strike. He records the time, $t$, of a subsequent lightening strike, from the same direction, and the time interval, $\\Delta t$, between each strike and the following thunder clap. His results are given in the table below.\n\n$$\\begin{array}{|c|c|}\\hline t\\,/\\mathrm{s} & \\Delta t\\,/\\mathrm{s}\\\\ \\hline 0 & 32.5\\\\ \\hline 49.1 & 18.0\\\\ \\hline\\end{array}$$\n\n(i) Why does the lightening strike occur before the thunder clap?\n\n(ii) Determine the speed $u$ at which the storm is approaching.\n\nAssume the speed of sound is $334\\ \\mathrm{m\\,s^{-1}}$. [6]"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Paper 2",
+     "title": "Stone dropped into a canyon",
+     "problem": "Question 2\n\na) A stone is dropped into a deep canyon. After $10.2\\ \\mathrm{s}$ it is heard to strike bottom. Estimate approximately:\n\n(i) the depth of the canyon, $h$, neglecting the time taken by the sound wave to return to the top of the canyon\n\n(ii) the time $t_2$ taken by the returning sound wave to reach the top of the canyon, assuming the speed of sound is $334\\ \\mathrm{m\\,s^{-1}}$\n\n(iii) the accuracy of the result in (i) [6]\n\nb) If $t_1$ is the time taken for the stone to reach the bottom of the canyon and $t_2$ is the time for the sound wave produced to reach the top of the canyon:\n\n(i) write down the equations that determine $t_1$ and $t_2$, neglecting air resistance\n\n(ii) calculate the exact value of $t_1$\n\n(iii) calculate the exact value of $t_2$\n\n(iv) deduce the depth of the canyon [10]\n\nc) If the stone is initially thrown with velocity $u$ horizontally into the canyon, what differences will arise in the answers to question (b)(i)? [2]\n\nd) If the stone is thrown vertically upwards with velocity $u$, how will this alter the answers to question (b)(i)? [2]"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Paper 2",
+     "title": "Rod hung from copper and brass wires",
+     "problem": "Question 3\n\nA $2.00\\ \\mathrm{m}$ light rigid rod is suspended from the ceiling by two vertical wires, A and B, each having a natural length of $\\ell=1.00\\ \\mathrm{m}$, attached to each end of the rod. A is a copper wire with a Young's modulus $Y_A=12.4\\times10^{10}\\ \\mathrm{Pa}$, diameter $1.60\\ \\mathrm{mm}$, and B is a brass wire with a Young's modulus $Y_B=9.00\\times10^{10}\\ \\mathrm{Pa}$, diameter $1.00\\ \\mathrm{mm}$.\n\na) An $80\\ \\mathrm{kg}$ mass is attached to the midpoint of the rod, calculate:\n\n(i) the tension in each wire, assuming the rod is horizontal\n\n(ii) the consequent extension of A\n\n(iii) the consequent extension of B\n\n(iv) the angle the rod makes with the horizontal [8]\n\nb) The attachment of the $80\\ \\mathrm{kg}$ mass is moved to a point D, a distance $x$ from A, along the rod.\n\nCalculate:\n\n(i) the extension of A\n\n(ii) the extension of B\n\n(iii) the distance $x$ for the rod to be horizontal. [12]"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Paper 2",
+     "title": "Solar car",
+     "problem": "Question 4\n\na) Figure 4.1\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-16-fig1.png\n\nFigure 4.1 shows the solar car that won the 2001 World Solar Challenge race. The maximum speed, using solar power only, was $108\\ \\mathrm{km\\,hr^{-1}}$. The electrical power produced by the solar panels, efficiency $25\\%$, was $1.35\\ \\mathrm{kW}$. The efficiency of the motor was $97\\%$. There was no wind.\n\n(i) Calculate the total resistive force, $R$, of the car at maximum speed.\n\n(ii) Why was the tyre pressure much greater than that in conventional vehicles?\n\n(iii) Calculate the incident radiant power, $P$, of the Sun on the panels.\n\n(iv) The car has three wheels. What advantage does this give? [8]\n\nb) A series circuit consits of an electrical cell, of p d $V$ and negligable resistance, and a simple small d c motor consisting of a rotating coil, resistance $r$, and permanent magnets. The motor rotates at angular frequency $\\omega$ when the average current is $I$.\n\n(i) Explain why $I$ decreases as the motor speeds up.\n\n(ii) Derive the equation relating $I$ and $\\omega$, introducing any appropriate constant. [4]\n\nc) Figure 4.2 is a diagram of a brushless d c motor used to propel the solar car. The electrical cells are connected to a ``black box'' A, which supplies currents $I_1$ and $I_2$ to the coils. The rotor R is a magnet connected to the wheels.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-16-fig2.png\n\n(i) What is the purpose of A?\n\n(ii) Sketch, on the same graph, the currents in the coils $\\mathrm{C}_1$ and $\\mathrm{C}_2$ as a function of time $t$. [4]\n\n(d) Why do solar cells overheat if the car is stationary and the batteries are not charging? [4]"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Paper 2",
+     "title": "Measuring the speed of light",
+     "problem": "Question 5\n\na) In $1600$, Galileo attempted to measure the velocity of light, $c$, by sending a light signal from one hill top to another, a distance of $3\\ \\mathrm{km}$. He was only able to measure time intervals to an accuracy of $0.1\\ \\mathrm{s}$. Comment on the likely outcome of his measurement and the likely conclusion he reached. What is the minimum accuracy of the time measurement required to determine an estimate of the velocity of light in this experiment? [4]\n\nb) Roemer, in $1676$, measured the period of rotation of Jupiter's moon Io around the planet, Figure 5.1. This period is much smaller than the period of rotation of the Earth around the Sun.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-17-fig1.png\n\nExplain how the period appears to vary as the Earth moves from:\n\n(i) $\\mathrm{P_1}$ to $\\mathrm{P_2}$, towards Jupiter\n\n(ii) $\\mathrm{Q_1}$ to $\\mathrm{Q_2}$, away from Jupiter\n\nHe found during one series of observations, assuming the period of Io is constant, that the time of appearance of Io, from behind Jupiter, varied by a maximum of $22$ minutes during the course of a year. Explain this result and determine his value of $c$. [8]\n\nc) Fizeau, in $1849$, devised a more accurate method of measuring $c$ using a rotating, square toothed, wheel. Light travelled from a gap between two adjacent teeth to a mirror $8633\\ \\mathrm{m}$ away and was reflected back to the wheel. Meanwhile the adjacent tooth had replaced the gap and blocked out the returning beam. He used a wheel with $720$ teeth and a rotation rate of $12.6$ revolutions per second. Determine the value of $c$ obtained. If the rate of rotation was accurate to $4\\%$, deduce the accuracy of his result. [8]"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Paper 2",
+     "title": "Charges and deflection in crossed fields",
+     "problem": "Question 6\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-18-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-18-fig2.png\n\na) The charges $2q$ and $-2q$ are separated by a distance $d$ and located at points A and B, Figure 6.1. $d=\\mathrm{AB}=\\mathrm{AD}=\\mathrm{DB}=\\mathrm{AO}=\\mathrm{AC}=\\mathrm{CB}$, where O is the mid-point of GE.\n\nDetermine:\n\n(i) the vector forces $\\mathbf{F}_{\\mathrm{c}}$ at C and $\\mathbf{F}_{\\mathrm{o}}$ at O on a unit positive charge\n\n(ii) the potential $V_{\\mathrm{c}}$ at C and $V_{\\mathrm{o}}$ at O\n\n(iii) the work done in taking the charge $2q$ along the path ACGOED to D. [10]\n\nb) Figure 6.2 shows the plates, length $L$, of a CRO with a constant electric field $\\mathbf{E}$ and a constant magnetic field of flux density $\\mathbf{B}$ parallel to the plates and perpendicular to $\\mathbf{E}$. A charge $q$, mass $m$, travelling horizontally with velocity $v$ enters the region between the plates.\n\n(i) If $\\mathbf{B}=0$, show that on emerging it will be deflected vertically by a distance $y_1$ given by\n\n$$y_1=\\frac{qEL^{2}}{2mv^{2}}.$$\n\n(ii) If $\\mathbf{E}=0$ and $\\mathbf{B}$ is finite, show that the charge will emerge with a vertical deflection, $y_2$, in the opposite direction to $y_1$, given by\n\n$$y_2=R-\\sqrt{R^{2}-L^{2}},\\qquad\\text{where } R=\\frac{mv}{Bq}.$$\n\n(iii) Show that if, during the motion through the plates, the fields are adjusted so that the forces on $q$ balance,\n\n$$\\frac{q}{m}=\\frac{2y_1E}{B^{2}L^{2}}.$$ [10]"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Paper 2",
+     "title": "Mirrors and interference",
+     "problem": "Question 7\n\na) A square object is located in front of a plane mirror, in a plane perpendicular to that of the mirror, with one side parallel to the mirror. Draw rays of light reflected by the mirror, from the corners of the square, that enter an observer's eye in the same plane as the square. Indicate the location of the image. [3]\n\nb) A Young's double slit apparatus has a slit separation $d$. The distance between the plane of the slits and that of the screen is $L$, where $L\\gg d$, Figure 7.1.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-19-fig1.png\n\nShow that constructive interference at a point a distance $y$ along the screen, from the plane of symmetry of the apparatus, occurs if\n\n$$y=\\frac{n\\lambda L}{d},$$\n\nwhere $n$ is an integer and $\\lambda$ is the wavelength of the light. [3]\n\nc) The angle $\\mathrm{A\\hat{O}B}$ between two adjacent mirrors, AO and OB, is $135^\\circ$, Figure 7.2. AO is vertical. A shielded source, S, of monochromatic light, wavelength $\\lambda$, a horizontal distance $p$ from O, produces light incident on the two mirrors only.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2004-1-19-fig2.png\n\n(i) Where are the images of S located?\n\n(ii) Why it is possible to produce an interference pattern on a screen?\n\n(iii) In which direction would one place a screen?\n\n(iv) What is the effective ``$d$'' for this system?\n\n(v) What is the effective ``$L$'' if the screen is a distance $D$ from O?\n\n(vi) If $\\mathrm{A\\hat{O}B}$ increases gradually from $135^\\circ$ to $180^\\circ$, how do the fringes change? [14]"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Paper 2",
+     "title": "Neutron moderation and ballistic pendulum",
+     "problem": "Question 8\n\na) Fast neutrons, mass $m_1$, with a speed $v_1=2.0\\times10^{7}\\ \\mathrm{m\\,s^{-1}}$, are slowed down in a nuclear reactor by elastic collisions with the nuclei of a moderator. Calculate the speed $v$ of a neutron after a single, head on, collision with (i) a hydrogen nucleus in water and (ii) a carbon nucleus in graphite by first deriving $v$ in the general case of a collision with a nucleus of mass $m_2$. These nuclei are initially stationary.\n\nAfter many collisions with atoms of a moderator at room temperature, what energy will the neutrons attain? The masses involved are:\n\nneutron $1.0087\\ \\mathrm{u}$; hydrogen nucleus $1.0073\\ \\mathrm{u}$; carbon nucleus $11.9934\\ \\mathrm{u}$ [12]\n\nb) The ballistic pendulum is a device used to measure the speed $v$ of a bullet. It consists of a stationary heavy rectangular wooden block of mass $M$ suspended by vertical strings from the corners of the upper horizontal face. When a bullet of mass $m$ strikes the block horizontally it undergoes an inelastic collision and embeds itself in the block. The block swings upwards. If the block rises a height $h$, obtain an expression for the speed of the bullet assuming $h$ is small and the block moves initially with a horizontal velocity. Comment on the motion of the block during its upward swing. [8]"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Paper 2",
+     "title": "Radioactive decay rates and dating",
+     "problem": "Question 9\n\na) The table shows some measurements of the decay rate of a sample of $^{128}\\mathrm{I}$, a radionuclide often used medically as a trace to measure the rate at which iodine is absorbed by the thyroid gland.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Time (min)} & R\\ \\text{(counts/s)}\\\\ \\hline 4.00 & 392.2\\\\ \\hline 68.00 & 65.5\\\\ \\hline 132.00 & 10.9\\\\ \\hline 196.00 & 1.86\\\\ \\hline\\end{array}$$\n\nDetermine the disintegration constant $\\lambda$ and the half-life $T_{1/2}$ for this radionuclide. [13]\n\nb) Element A is an alpha particle emitter with a half life of $1.0\\times10^{8}$ years. The decay product B has a half life of $60\\ \\mathrm{s}$. It decays by beta decay to element C, which is stable. It is thought that A was formed in the supernova that produced the solar system. A sample of rock on Earth contains all three elements.\n\n(i) What will happen to the proportions of A, B, and C during a year?\n\n(ii) The ratio of the number of atoms of C to those of A is $1.0\\times10^{11}$. When did the supernova occur?\n\n(iii) What assumptions did you make to determine the date of the supernova? [7]"
+    }
+   ]
+  },
+  {
+   "year": 2005,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Paper 2",
+     "title": "Thermometer reading correction",
+     "problem": "Question 1(a)\n\nAn accurate thermometer, of heat capacity $20.0\\ \\mathrm{J\\,K^{-1}}$, reads $18.0\\ ^\\circ\\mathrm{C}$. It is then placed in $0.250\\ \\mathrm{kg}$ of water and both reach the same final temperature of $50.0\\ ^\\circ\\mathrm{C}$. Calculate the temperature of the water before the thermometer was placed in it. The specific heat capacity of water is $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. [4]"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Paper 2",
+     "title": "Resistance of a non-ohmic material",
+     "problem": "Question 1(b)\n\nThe potential in volts, $V$, across a new material varies with the current in amperes, $I$, according to the relation\n\n$$V=(6I-3I^{2}+2I^{3})/6,$$\n\nfrom $I=0$ to $I=5$. Determine the resistance, for (i) $I=2$, and (ii) $I=0$.\n\nFor a light bulb and a LED:\n\n(iii) sketch graphs of voltage $V$ against current $I$\n\n(iv) explain the variation in each case. [6]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Paper 2",
+     "title": "Four short questions on forces, optics and colour",
+     "problem": "Question 1(c)\n\n(i) Why is there a force of net attraction between a charged particle and an uncharged isolated copper sphere some distance away? Why does this force increase if the sphere is earthed?\n\n(ii) Why can a ladder be leaned at an angle on a rough floor against a smooth wall, but not on a smooth floor against a rough wall?\n\n(iii) Why must a hole in a pinhole camera be neither too small nor too large?\n\n(iv) Why does a blue cloth look dark when viewed in sodium light? [7]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Paper 2",
+     "title": "Polarization and wave equation",
+     "problem": "Question 1(d)\n\n(i) Explain why light can be polarized but sound cannot. How would you distinguish, experimentally, between partially and fully polarized light?\n\n(ii) The equation of a wave, with displacement $y$, moving along the $x$-axis at time $t$ is given by\n\n$$y=A\\sin 2\\pi(\\beta t-x/\\gamma),$$\n\nwhere $A,\\pi,\\beta$ and $\\gamma$ are constants. What are the dimensions or units of $A,\\pi,\\beta$, and $\\gamma$? Why does this equation represent a wave moving with constant velocity? [7]"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Paper 2",
+     "title": "Freezing of wet clothing",
+     "problem": "Question 1(e)\n\nWet clothing at $0\\ ^\\circ\\mathrm{C}$ is hung out to dry. The air temperature is $0\\ ^\\circ\\mathrm{C}$ and there is a dry wind blowing. After some time it is found that some of the water has evaporated and the water remaining on the clothes has frozen. The specific heat of fusion of ice is $333\\ \\mathrm{kJ\\,kg^{-1}}$ and the specific latent heat of evaporation of water is $2500\\ \\mathrm{kJ\\,kg^{-1}}$.\n\n(i) What is the source of energy required to evaporate the water? Explain the mechanism for evaporation.\n\n(ii) Estimate the fraction, by mass, of water originally in the clothing that freezes. [5]"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Paper 2",
+     "title": "Bullet in a rifled barrel",
+     "problem": "Question 1(f)\n\nA bullet leaves the $1.20\\ \\mathrm{m}$ barrel of a rifle at a horizontal speed of $310\\ \\mathrm{m\\,s^{-1}}$:\n\n(i) Calculate the acceleration of the bullet in the barrel assuming it to be constant.\n\n(ii) If the bullet emerges from the barrel after two complete rotations, estimate its final rotational speed in radians per second.\n\n(iii) What advantage has a barrel that causes the bullet to rotate?\n\n(iv) In practice the acceleration of the bullet is not constant. Sketch a graph of the expected variation, with distance, and explain the variation. [5]"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Paper 2",
+     "title": "Helium balloon",
+     "problem": "Question 1(g)\n\n(i) A helium balloon has a volume of $512\\ \\mathrm{m^3}$. What is the largest mass that can be raised by the balloon at STP if the balloon has negligible mass?\n\n(ii) A child, restrained by a seat belt, is travelling at constant velocity in a bus and holds a vertical string with a helium balloon at the end. Explain what happens to the balloon when the bus decelerates and finally comes to rest. [5]"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Paper 2",
+     "title": "Sketching motion for three accelerations",
+     "problem": "Question 1(h)\n\nThe acceleration, $a$, of a particle, velocity $v$, along a straight line can have the following forms:\n\n(i) $g$\n\n(ii) $g-kv$\n\n(iii) $-\\omega\\sqrt{b^{2}\\omega^{2}-v^{2}}$,\n\n$g$ is the constant acceleration of free fall, $v$ is the velocity, $k$, $\\omega$ and $b$ are constants. Sketch graphs, for each case, assuming $v=0$ at time $t=0$, of:\n\n(1) $a$ against $v$\n\n(2) $v$ against time, $t$. [8]"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Paper 2",
+     "title": "Thevenin equivalent of a circuit",
+     "problem": "Question 1(j)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2005-1-9-fig1.png\n\nFor the circuit in Figure 1.j determine:\n\n(i) the current $I=I_0$, between A and B, when A and B are short circuited\n\n(ii) the potential difference, $V_{\\mathrm{AB}}$, across AB when A and B are on open circuit.\n\nIf a resistor, resistance $R$, is connected across AB the current $I$ is identical to that in a circuit with voltage source $V_{\\mathrm{AB}}$ in series with $R$ and a further resistance $r=V_{\\mathrm{AB}}/I_0$.\n\nHence solve:\n\n(iii) A lamp, resistance $8.50\\ \\Omega$, is connected across AB. Determine the current through the lamp. [6]"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Paper 2",
+     "title": "Escape velocity from Mars",
+     "problem": "Question 1(k)\n\nThe mass and radius of Mars are $0.1074\\,M_E$ and $0.5326\\,R_E$, where $M_E$ is the mass of the Earth and $R_E$ is its radius. Determine the escape velocity from the surface of Mars in terms of its value on Earth, $v_E$. [3]"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Paper 2",
+     "title": "Symmetric collision of three spheres",
+     "problem": "Question 1(l)\n\nTwo identical elastic spheres, each of mass $m$, are at rest on a smooth table and touch each other. They are struck symmetrically by an identical sphere, but of mass $M$, having a velocity $u$, perpendicular to the line of centres of the two stationary spheres. The mass $M$ comes to rest immediately after the collision. Determine the ratio $M/m$. [4]"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Paper 2",
+     "title": "Torque on a current-carrying rectangle in a magnetic field",
+     "problem": "Question 1(m)\n\nFigure 1.m shows a current-carrying circuit in which the current $I$ splits to pass through two parallel resistors of resistance $R_1$ and $R_2$. The resistors form the vertical arms of the rectangular part of the circuit of length $L$ and width $d$. The rectangular arrangement is in the plane of a uniform horizontal magnetic field of flux density $B$ produced by two pole pieces. What is the torque on the rectangular circuit? [6]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2005-1-12-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Paper 2",
+     "title": "Gravity inside and outside the Earth; satellites",
+     "problem": "Question 2\n\na) (i) Derive an expression for the acceleration due to gravity at a height $h$ above the Earth's surface, $g_h$, in terms of $g_0$, the acceleration due to gravity at the surface, and $R_E$ the radius of the Earth. Assume the Earth is a sphere of uniform density.\n\n(ii) Repeat the above calculation for a point below the Earth's surface at a distance $r$ from the centre of the Earth.\n\n(iii) Sketch a graph of the variation of the acceleration due to gravity with distance from the centre of the Earth.\n\n(iv) Comment on the assumption that the Earth has a uniform density. [9]\n\nb) An Earth satellite, in a circular orbit, has a rotational period of $2.00$ hours. It is in the plane of the Earth's equator, moving in the same rotational direction as the Earth.\n\n(i) How far above the Earth's surface is the satellite?\n\n(ii) Calculate the angular velocity of the satellite relative to that of the Earth.\n\n(iii) Determine the angle, measured about the centre of the Earth, through which the satellite will be visible to an observer at the equator. [9]\n\nc) What limits the largest and smallest possible periods of an Earth satellite? [2]"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Paper 2",
+     "title": "Radioactive chain A to B to C",
+     "problem": "Question 3\n\nAn element A is radioactive, with decay constant $\\lambda_1$, and decays to element B. B decays, with decay constant $\\lambda_2$, where $\\lambda_2\\gg\\lambda_1$, to the stable element C. At time $t$ the number of atoms of A is $N_1(t)$ and the number of atoms of B is $N_2(t)$. $N_0$ is the total number of atoms. The ratio $R=(N_2/N_0)$ can be shown to be given by\n\n$$R=\\frac{\\lambda_1}{(\\lambda_2-\\lambda_1)}\\left[e^{-\\lambda_1 t}-e^{-\\lambda_2 t}\\right].$$\n\na) Sketch a graph of $R$ as a function of $t$. [3]\n\nb) Obtain the approximate variation of $R$ with $t$ for:\n\n(i) $t$ is small\n\n(ii) $t$ large [4]\n\nc) Using extensive experimental data, from measured values of $R$ and $t$, how would you graphically determine:\n\n(i) $\\lambda_1$?\n\n(ii) $\\lambda_2$, knowing $\\lambda_1$? [6]\n\nd) From the equation for $R$ above deduce the approximate relationship\n\n$$N_2\\lambda_2=N_1\\lambda_1.$$\n\nState the conditions under which it is valid. [5]\n\ne) Sketch the behaviour of $N_3(t)$, the number of C atoms, against $t$. [2]\n\nUseful relation for small $x$\n\n$$e^{x}=1+x+\\ldots$$"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Paper 2",
+     "title": "Charged particle in a magnetic field",
+     "problem": "Question 4\n\na) A particle, mass $m$, rotates in a circle of radius $r$ with constant speed $s$.\n\n(i) Determine the work done by the particle in one revolution.\n\n(ii) State the force acting on the particle. How does it vary during the motion? [4]\n\nb) A particle, mass $m$ and charge $Q$, enters a constant magnetic field, $B$. The field is directed in the $z$-direction. It initially has velocity components along the Cartesian $x$-, $y$-, and $z$-axes of $u$, $v$, and $w$ respectively, and is located at the origin.\n\n(i) What is the magnitude of its initial velocity component, $v_{xy}$, in the $x$-$y$ plane?\n\nWrite down:\n\n(ii) its position along the $z$-axis at time $t$\n\n(iii) the radius of curvature, $r$, in any $x$-$y$ plane [5]\n\nc) (i) What is the period, $T$, of the motion?\n\n(ii) Explain how the motion alters if $B$ is increased in magnitude. [4]\n\nd) Sketch graphs giving the variation with time, $t$, of the following:\n\n(i) $x$ and $z$ displacements\n\n(ii) $v_x$ and $v_z$, the Cartesian velocity components\n\n(iii) $a_x$ and $a_z$, the Cartesian acceleration components [5]\n\ne) How will reversing the direction of $B$ affect the motion? [2]"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Paper 2",
+     "title": "Two charged insulating spheres",
+     "problem": "Question 5\n\na) Two identical insulating spheres, A and B radius $a$, have uniform charge density, each with a total negative charge $-Q$. Their centres are $6a$ apart. The origin of coordinates, O, is midway between the centres. The $x$-axis is along the line of centres.\n\n(i) What is the electrostatic potential, $V$, at O?\n\n(ii) At what points along the $x$-axis is the potential equal to that at O?\n\n(iii) Sketch the electrostatic equipotential curve of magnitude $V$ in the $x$-$y$ plane and show the spheres on your diagram. [7]\n\nb) (i) Indicate, in a diagram, the point/s on the surface of B with the highest potential, $V_H$, and calculate its value.\n\n(ii) What is the lowest potential ``barrier'', $V_L$, that has to be surmounted by a positively charged particle launched from B in order to reach A?\n\n(iii) What is the minimum speed with which a positive gas ion, mass $m$, and positive charge $q$, emitted from the surface of B, can be captured by A? [8]\n\nc) Calculate the force acting on a particle with charge $q$, mass $m$, on the $y$-axis. [5]"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Paper 2",
+     "title": "Cubic crystals and X-ray diffraction",
+     "problem": "Question 6\n\nThere are three forms of crystal that have a cubic lattice structure:\n\n(i) simple cubic (SC)\n\n(ii) body centred cubic (BCC)\n\n(iii) face centred cubic (FCC)\n\nThe SC has atoms at the cube corners of each cell. The BCC, in addition, has an atom at the centre of each cubic cell. The FCC is a SC with additional atoms at the centre of each face of every cubic cell. An atom that is shared between a number of cubic cells only makes a fractional contribution to any one cell.\n\na) Determine the number of atoms per cubic cell in cases (i), (ii) and (iii). [4]\n\nb) The length of the sides of the cubic cell is $a$. Determine for each of the three three crystals the distance $D$ between the centres of any two atoms that are nearest neighbours and the number, $N$, of nearest neighbours located around any atom. [8]\n\nc) X-ray diffraction spots are produced by crystal lattices. They are due to interference produced by parallel layers of atoms that reflect the rays. The diagram, Figure 6.1, shows two such layers separated by a distance $d$. The two parallel rays at an angle $\\theta$ to the plane of the atoms are reflected and interfere.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2005-1-17-fig1.png\n\n(i) Determine the path difference between the two rays.\n\n(ii) Deduce the condition for constructive interference for X-rays of wavelength $\\lambda$ [3]\n\nd) X-rays of wavelength $\\lambda=1.24\\times10^{-10}\\ \\mathrm{m}$ are incident on the planes of atoms parallel to a face of the cubic cells of a SC lattice with $a=5.00\\times10^{-10}\\ \\mathrm{m}$. As $\\theta$ increases from $0$, the first diffraction spot appears at $\\theta_o$ and the highest order of spot occurs at $\\theta_H$. Determine $\\theta_o$ and $\\theta_H$. [5]"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Paper 2",
+     "title": "Relativistic energy and Compton scattering",
+     "problem": "Question 7\n\na) The relativistic energy $E$ of an electron with momentum $p$ is given by\n\n$$E^{2}=p^{2}c^{2}+m_e^{2}c^{4}.$$\n\n(i) What is understood by the rest energy of the electron?\n\n(ii) Deduce an expression for the kinetic energy, $T$, of the electron. [4]\n\nb) A photon of frequency $f$ is scattered through an angle of $90^\\circ$ by an initially stationary electron. After the collision the photon has a frequency $f'$. The electron acquires relativistic momentum $p$ directed at an angle $\\theta$ to the incident photon.\n\n(i) Write down the conservation equations for this collision.\n\n(ii) Prove that\n\n$$c^{2}p^{2}=h^{2}(f^{2}+f'^{2})$$\n\nand\n\n$$f'=\\left(1+\\frac{hf}{m_e c^{2}}\\right)^{-1}f.$$ [13]\n\nMomentum of a photon, frequency $f$, is $hf/c$.\n\nc) What can be deduced about $f'$, $\\theta$ and $p$ when $hf\\ll m_e c^{2}$? [3]\n\nUseful relationship: $\\sin^{2}\\theta+\\cos^{2}\\theta=1$."
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Paper 2",
+     "title": "Transit of Venus",
+     "problem": "Question 8\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2005-1-19-fig1.png\n\na) (i) Figure 8.1 is a photograph of the recent transit of Venus. The planet Venus is shown crossing the face of the Sun. Determine, by measurement, the ratio, $\\lambda$, of the photographic area of the full face of the Sun to that produced by Venus. State the accuracy of the result.\n\n(ii) Calculate $\\lambda$, with the associated accuracy, using the data in the Table 8.1.\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{Body} & \\text{Radius/m} & \\text{Orbital period (round the Sun) /s} & \\text{Distance from the Sun/m}\\\\ \\hline \\text{Sun} & 6.96\\times10^{8} & & \\\\ \\hline \\text{Venus} & 6.05\\times10^{6} & 1.94\\times10^{7} & 1.08\\times10^{11}\\\\ \\hline \\text{Earth} & 6.38\\times10^{6} & 3.16\\times10^{7} & 1.50\\times10^{11}\\\\ \\hline\\end{array}$$\n\nTable 8.1 [6]\n\nb) Assume here that the orbits of the Earth and Venus are coplanar.\n\n(i) Determine the interval, in years, between successive transits using data in Table 8.1. Comment on the result in the light of astronomical observations.\n\n(ii) Calculate the transit time for Venus to complete a diameter of the Sun. [7]\n\nc) In the $18^{\\mathrm{th}}$ century the transit of Venus was observed using two telescopes separated roughly by the diameter of the Earth. This enabled the distance between Venus and the Earth to be determined. Figure 8.2 illustrates the simplest placing of the telescopes.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2005-1-19-fig2.png\n\n(i) What is the angle between the telescopes?\n\n(ii) Why was it essential that both telescopes observed the point when the image of Venus touched that of the edge of the Sun?\n\n(iii) What were the difficulties associated with the timing of the measurements? [4]\n\nd) Calculate the smallest velocity component, $v_s$, perpendicular to its orbit, required by Venus so that the next expected transit does not occur. [3]"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Paper 2",
+     "title": "Resistor networks",
+     "problem": "Question 9\n\na) The circuit in Figure 9.1 consists of five resistors, with resistances $R_1$, $R_2$, $R_3$, $R_4$ and $R_5$. The current $I$ enters at A. By choosing appropriate values of $R_2$ and $R_3$, in the range zero to infinity, reduce the circuit to the following, indicating the values of $R_2$ and $R_3$ and giving a circuit diagram:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2005-1-20-fig1.png\n\n(i) three resistors in series\n\n(ii) three resistors in parallel with each other\n\n(iii) two equal resistors in parallel [8]\n\nb) For each network in (a) calculate:\n\n(1) The total resistance across AB\n\n(2) The power dissipated in $R_5$ [6]\n\nc) The network in Figure 9.2 consists of eight resistors each with resistance $r$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2005-1-20-fig2.png\n\n(i) Explain why B and D are at the same potential.\n\n(ii) Determine the total resistance between A and C. [6]"
+    }
+   ]
+  },
+  {
+   "year": 2006,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Paper 2",
+     "title": "Six cubes pushed along a table",
+     "problem": "Question 1(a)\n\nSix identical numbered cubes, each of mass $m$, lie in a straight line on a smooth horizontal table, Figure 1.a, touching adjacent cubes. A constant force $F$ is applied along the line of cubes.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2006-1-1-fig1.png\n\nDetermine:\n\n(i) the acceleration of the system\n\n(ii) the resultant force on each cube.\n\n(iii) the force exerted on the fifth cube by the fourth cube. [4]"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Paper 2",
+     "title": "Resistor network current",
+     "problem": "Question 1(b)\n\nThe circuit in Figure 1.b contains a battery, emf $E$, and resistors all with resistance $r$. Determine the current $I$ through the battery.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2006-1-2-fig1.png\n\n[4]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Paper 2",
+     "title": "Two rods joined at right angles",
+     "problem": "Question 1(c)\n\nTwo identical thin rods are rigidly joined at their ends at right angles. A string is attached to one end and the other end of the string is attached to a support so that the stationary system hangs under gravity.\n\nDetermine, using a scale drawing on graph paper:\n\n(i) the position of the centre of gravity G\n\n(ii) the magnitude of the angle between the vertical and the direction of the upper rod using a ruler and calculator only. [4]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Paper 2",
+     "title": "Stick floating in oil and water",
+     "problem": "Question 1(d)\n\nA pond with water of density $\\rho$ is covered to a depth $b$ by oil of density $2\\rho/3$. A long stick of square cross-section, $4b\\times4b$, with the same density as the oil, floats in the pond. What fraction of the stick is immersed? [5]"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Paper 2",
+     "title": "Order-of-magnitude estimates",
+     "problem": "Question 1(e)\n\nMake the following estimates:\n\n(i) the contribution of the gravitational attraction of the Sun to the acceleration of free fall on Earth.\n\n(ii) the energy required for a man, mass $m$, to jump $1\\ \\mathrm{m}$ on the Earth and the size of the smallest body in the solar system from which a man will be unable to escape by jumping.\n\n(iii) the rate of working of a student's heart if it beats at 72 beats per minute, pumping $7.5\\times10^{-5}\\ \\mathrm{m^3}$ of blood at each beat against a pressure of $19\\ \\mathrm{kPa}$. [12]"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Paper 2",
+     "title": "Copper strip with temperature-dependent resistance",
+     "problem": "Question 1(f)\n\nA long thin copper strip, width $w$, is sandwiched between two insulating sheets, each of thickness $t$ and thermal conductivity $\\kappa$, in an environment at $0^\\circ\\mathrm{C}$. The electrical resistance per unit length of the strip, $R$, at $\\theta^\\circ\\mathrm{C}$ is given by\n\n$$R=a(1+b\\theta),$$\n\nwhere $a$ and $b$ are constants.\n\n(i) What is the rate of heat generation in the copper strip, per unit length, by a current $I$?\n\n(ii) Show that if the current $I$ through the strip is increased, a critical current, $I_c$, is reached at which the temperature increases indefinitely.\n\n(iii) Calculate $I_c$ using the data in Table 1.f.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Quantity} & \\text{Value} & \\text{Quantity} & \\text{Value}\\\\ \\hline w & 5.00\\ \\mathrm{mm} & a & 2.20\\times10^{-2}\\ \\Omega\\,\\mathrm{m^{-1}}\\\\ \\hline t & 1.00\\ \\mathrm{mm} & b & 4.30\\times10^{-3}\\ \\mathrm{K^{-1}}\\\\ \\hline \\kappa & 1.30\\times10^{-1}\\ \\mathrm{W\\,m^{-1}\\,K^{-1}} & & \\\\ \\hline\\end{array}$$\n\nTable 1.f [5]"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Paper 2",
+     "title": "Ray diagrams with plane mirrors",
+     "problem": "Question 1(g)\n\nUse graph paper and a ruler to draw accurate ray diagrams for the following two optical situations:\n\n(i) A point object is reflected in a plane mirror. Draw two rays of light from the object that are reflected in the mirror.\n\n(ii) A point object is situated between two plane mirrors that are joined to form a right angle. Draw a ray of light from the object that is reflected in both mirrors.\n\n(iii) If, in (ii), the ray is incident on the first mirror at an angle of incidence $\\theta$, determine the angle through which the ray has been rotated after two reflections. [7]"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Paper 2",
+     "title": "Sound intensity and superposition of waves",
+     "problem": "Question 1(h)\n\n(i) A sound wave source transmits energy radially in all directions. It can just be detected at $0.50\\ \\mathrm{km}$ from the source, where the intensity is $1.00\\ \\mathrm{pW\\,m^{-2}}$. What is the power of the source?\n\n(ii) What is understood by the superposition principle of two travelling waves? The two wave forms in Figure 1.h are travelling in opposite directions. Draw three diagrams to show the resultant wave forms when point O reaches A, B and C.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2006-1-8-fig1.png\n\n[6]"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Paper 2",
+     "title": "Rain on a car window, bridge, rope on a peg",
+     "problem": "Question 1(j)\n\n(i) Rain is falling vertically at $8.0\\ \\mathrm{m\\,s^{-1}}$. The rain drops make tracks on the side of a car window at an angle of $30^\\circ$ below the horizontal. Calculate the speed of the car, giving a full explanation.\n\n(ii) Calculate the maximum speed at which a car could travel across a hump-backed bridge, having a radius of curvature of $40.0\\ \\mathrm{m}$, without leaving the road at the top of the bridge.\n\n(iii) A $45\\ \\mathrm{m}$ length of rope, mass $15\\ \\mathrm{kg}$, hangs over a smooth horizontal peg. One side of the rope is $5\\ \\mathrm{m}$ longer than the other. It is released from rest. When it is initially no longer in contact with the peg, and has not reached the ground, calculate the change in potential energy and the speed of the chain.\n\nWhat effect does doubling the mass of the rope have on the speed? [10]"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Paper 2",
+     "title": "Energy released in uranium fission",
+     "problem": "Question 1(k)\n\nUsing the data in Table 1.k, calculate the mass change and the energy released when $10.0\\ \\mathrm{kg}$ of $^{235}_{92}\\mathrm{U}$ undergoes the fission reaction ($1\\ \\mathrm{u}=931\\ \\mathrm{MeV}$):\n\n$$^{235}_{92}\\mathrm{U}+{}^{1}_{0}\\mathrm{n}\\to{}^{141}_{56}\\mathrm{Ba}+{}^{92}_{36}\\mathrm{Kr}+3\\,{}^{1}_{0}\\mathrm{n}$$\n\n$$\\begin{array}{|c|c|}\\hline \\text{Nucleus} & \\text{Mass / u}\\\\ \\hline ^{235}_{92}\\mathrm{U} & 235.04\\\\ \\hline ^{141}_{56}\\mathrm{Ba} & 140.91\\\\ \\hline ^{92}_{36}\\mathrm{Kr} & 91.91\\\\ \\hline ^{1}_{0}\\mathrm{n} & 1.01\\\\ \\hline\\end{array}$$\n\nTable 1.k [4]"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Paper 2",
+     "title": "Optical fibre light transmission",
+     "problem": "Question 1(l)\n\nA fibre optic cable, surrounded by air of refractive index $n_a$, consists of a glass core of refractive index $n_g$ enclosed in cladding of refractive index $n_c$.\n\n(i) Explain, with a diagram, how light is transmitted down the cable with little loss of intensity.\n\n(ii) What are the limitations on the light paths? [4]"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Paper 2",
+     "title": "Car motion graphs",
+     "problem": "Question 1(m)\n\nA car starts from rest at time $t=0$ and travels with constant acceleration $a_1$ for time $t_1$. From time $t_1$ to $t_2$ it travels with constant speed $u$. After $t_2$ a retarding acceleration is applied, of initial magnitude $a_2$, which decreases linearly to zero at time $t_3$ when the car comes to rest.\n\nSketch the following graphs:\n\n(i) acceleration -- time\n\n(ii) velocity -- time\n\n(iii) distance -- time [3]"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Paper 2",
+     "title": "Sound transmitters and interference",
+     "problem": "Question 2\n\nA small sound transmitter T radiates uniformly in all directions and at four times the power of each of two similar transmitters, $\\mathrm{S}_1$ and $\\mathrm{S}_2$, which are situated a distance $l=0.25\\ \\mathrm{m}$ on either side of T, along a north-south line. T is wired to be at $180^\\circ$ out of phase with $\\mathrm{S}_1$ and $\\mathrm{S}_2$. All three transmitters emit a $200\\ \\mathrm{kHz}$ signal. A small receiver, R, is placed a distance $d=10.0\\ \\mathrm{m}$ due east of T and slowly moved eastwards; being, in general, a distance $x$ from T, $x\\ge10.0\\ \\mathrm{m}$. The speed of sound is $330\\ \\mathrm{m\\,s^{-1}}$.\n\na) (i) How does the intensity, $I$, of a simple point source of sound vary with distance $r$ from the source?\n\n(ii) Show that the path difference $p=\\mathrm{S}_1\\mathrm{R}-\\mathrm{TR}$ is given approximately by\n\n$$p=\\frac{1}{32\\,x},\\qquad x\\ge10.$$ [3]\n\nb) When all transmitters are on, determine the condition for the intensity of the signal at R to be:\n\n(i) a maximum\n\n(ii) a minimum\n\n(iii) Where do these maxima and minima occur?\n\n(iv) Sketch the variation of the intensity, $I$, against $x$, for $x\\ge10$, when all transmitters are on. [9]\n\nc) At the position/s of maximum signal intensity the following transmitters are switched off:\n\n(i) $\\mathrm{S}_1$ and $\\mathrm{S}_2$\n\n(ii) T.\n\nDetermine, with an explanation, by what factor the power received falls in each case. [4]\n\nd) Indicate graphically how the intensity, $I$, of the signal received at R varies with $x$ when:\n\n(i) T is switched off\n\n(ii) $\\mathrm{S}_2$ is switched off [4]\n\nNote: $(1+y)^{1/2}\\approx1+\\tfrac12 y$ for $y\\ll1$"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Paper 2",
+     "title": "Two-source resistor circuit by superposition",
+     "problem": "Question 3\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2006-1-14-fig1.png\n\na) In the circuit, Figure 3.1, calculate the currents when a conductor replaces:\n\n(i) the $6.0\\ \\mathrm{V}$ source; $i_{16}$ and $i_{26}$ replacing $i_1$ and $i_2$\n\n(ii) the $2.0\\ \\mathrm{V}$ source; $i_{12}$ and $i_{22}$ replacing $i_1$ and $i_2$ [4]\n\nb) It can be shown that the currents in Figure 3.1 are given by $i_1=i_{16}+i_{12}$ and $i_2=i_{26}+i_{22}$.\n\n(i) Determine, using this result, $i_1$ and $i_2$.\n\n(ii) Deduce the current through the $4.0\\ \\Omega$ resistor.\n\n(iii) Verify that $i_1$ and $i_2$ satisfy Kirchhoff's equations for the circuit. [7]\n\nc) (i) Calculate the power dissipated in the $4.0\\ \\Omega$ resistor.\n\n(ii) Determine the rate of energy conversion for the $6.0\\ \\mathrm{V}$ cell. [3]\n\nd) (i) What modifications, if any, are required to the solutions to (b)(i), if the batteries are replaced by a.c. sources with, respectively, amplitudes of $6.0\\ \\mathrm{V}$ and $2.0\\ \\mathrm{V}$ and a common phase and angular frequency $\\omega$?\n\n(ii) Comment on the case in which the a.c. sources of voltage in (i) differ in phase by $\\pi$. [6]"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Paper 2",
+     "title": "Spring-linked balls struck by a third ball",
+     "problem": "Question 4\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2006-1-15-fig1.png\n\nTwo identical balls, A and B, each of mass $m$ are joined by a massless spring, spring constant $k$, Figure 4.1. They are at rest on a smooth horizontal surface. A ball C, mass $M$ and velocity $V_0$, strikes B. All balls are constrained to move along a straight line.\n\na) (i) Write down the energy and momentum equations for the collision in which, immediately after impact, the velocities of the balls are $V_A$, $V_B$ and $V_C$ in the direction of $V_0$.\n\n(ii) Verify, by substituting into the equations, that there are two solutions:\n\n$$V_C=V_0,\\qquad V_B=0,\\qquad V_A=0$$\n\nand\n\n$$V_C=\\frac{M-m}{M+m}V_0,\\qquad V_B=\\frac{2M}{M+m}V_0,\\qquad V_A=0$$\n\n(iii) Why must the first solution be rejected? Explain why $V_A=0$\n\n(iv) Deduce the velocity, after the collision, of the centre of mass of the system consisting of A and B. [10]\n\nb) Consider the subsequent motion of A and B in their centre of mass system. Assume that their displacements, in their centre of mass system, about their initial positions following the impact are given by:\n\n$$x=A\\sin\\omega t,$$\n\nwhere $x$ is measured in the direction of the centre of mass, $A$ is the amplitude, $\\omega$ is the angular frequency and $t$ is the time measured from the instant of collision.\n\nDetermine:\n\n(i) $\\omega$\n\n(ii) $A$\n\n(iii) Write down the position of B, $x_B$, in the laboratory system of coordinates, measured from the instant of collision. [10]"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Paper 2",
+     "title": "Experimental data analysis: thermometer self-heating and fireball",
+     "problem": "Question 5\n\n$$\\begin{array}{|c|c|}\\hline I\\,/\\,\\mathrm{mA} & V\\,/\\,\\mu\\mathrm{V}\\\\ \\hline 2 & 2201\\\\ \\hline 3 & 3302\\\\ \\hline 4 & 4428\\\\ \\hline 5 & 5514\\\\ \\hline 6 & 6624\\\\ \\hline\\end{array}\\qquad\\qquad\\begin{array}{|c|c|}\\hline t\\,/\\,\\mathrm{ms} & R\\,/\\,\\mathrm{m}\\\\ \\hline 0.24 & 19.9\\\\ \\hline 0.66 & 31.9\\\\ \\hline 1.22 & 41.0\\\\ \\hline 4.61 & 67.3\\\\ \\hline 15.00 & 106.5\\\\ \\hline\\end{array}$$\n\nTable 5.1: (a) left, (b) right\n\na) In an experiment to determine the self heating of a platinum resistance thermometer the values of current, $I$, and voltage, $V$, Table 5.1 (a), were transcribed from a laboratory notebook. The uncertainties in $V$ are of the order $1\\ \\mu\\mathrm{V}$ and the values of $I$ were of a much greater accuracy than those of $V$.\n\n(i) Identify and explain any anomalous result/s in Table 5.1 (a)\n\n(ii) What should be done about it/them?\n\n(iii) Show graphically that the resistance, $R$, of the thermometer increases linearly with $I^2$ due to a self heating.\n\n(iv) Determine the parameter/s, and their accuracy, that determine the relation between $R$ and $I^2$. Give explicitly the equation relating $R$ and $I^2$. [11]\n\nb) The explosion of an atomic bomb in the atmosphere produces a spherical fireball of radius $R(t)$ at time $t$ following detonation. The constant energy $E$ released at this instant depends on $R$, $t$ and $\\rho$, where $\\rho$ is the density of the atmosphere. The relation between these parameters is given by\n\n$$E=\\rho R^{\\alpha}t^{-2},$$\n\nwhere $\\alpha$ and $\\rho$ are constants.\n\nExplain how, from a graph, you could:\n\n(i) verify that the data in Table 5.1 (b), taken following an explosion, satisfies this relation.\n\n(ii) deduce the relation between $E$ and $\\rho$.\n\n(iii) obtain the value of $\\alpha$ from the graph.\n\nDetermine the theoretical value of $\\alpha$ obtained by equating units or dimensions in the equation. [9]"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Paper 2",
+     "title": "Alpha particle beam and scattering by a gold nucleus",
+     "problem": "Question 6\n\na)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2006-1-17-fig1.png\n\nA uniform parallel beam, of alpha particles, number per unit volume $\\rho$ and velocity $u$, each consisting of two protons and two neutrons, travels along the $z$-axis. Consider a plane perpendicular to the $z$-axis consisting of concentric circles, centres on the $z$-axis, with radii $nt$, where the constant $t$ is the radial distance between adjacent circles and $n$ is an interger $(0, 1, 2, 3\\ldots)$, Figure 6.1.\n\n(i) Determine the number $N$ of alpha particles per second that pass through an annulus between the $n$th and $(n+1)$th circle.\n\n(ii) Sketch the graph of $N$ against $n$. [3]\n\nb) The beam of alpha particles encounters a fixed gold nucleus, along the $z$-axis, consisting of 79 protons and 118 neutrons, Figure 6.2.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2006-1-17-fig2.png\n\n(i) Sketch the trajectories of the three alpha particles indicated in Figure 6.2.\n\n(ii) Why are relatively few particles scattered through large angles?\n\n(iii) What is the largest angle through which a particle is scattered?\n\n(iv) Why do bound electrons, in orbit around the gold nucleus, have a negligible influence on the alpha particle trajectories? [5]\n\nc) (i) Determine the distance of closest approach, $r_1$, of an alpha particle to the nucleus.\n\n(ii) If the gold nucleus is free to move and initially at rest, what is the velocity of an alpha particle relative to the gold nucleus at the distance of closest approach, $r_2$? Determine $r_2$ in this case.\n\nAssume the masses of the neutron and proton are both equal to $m$. [12]"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Paper 2",
+     "title": "Projectile with a horizontal wind force",
+     "problem": "Question 7\n\na) A projectile, mass $m$, is thrown vertically upwards with velocity $v$. Calculate:\n\n(i) the maximum height, $H$, reached.\n\n(ii) the time taken, $T$, to return to the ground. [2]\n\nb) A horizontal wind exerts a horizontal force on the projectile of $amg$, where $a$ is a constant. The projectile has initial vertical and horizontal components of velocity $v$ and $u$ respectively; $u$ being taken in the same direction as the wind.\n\n(i) What is the resultant force on the mass?\n\n(ii) Determine the horizontal range, $R$, of the projectile.\n\n(iii) Sketch the trajectory, indicating any axis of symmetry and giving its direction.\n\n(iv) Under what initial condition, with the wind present, will the trajectory be a straight line? Give the elevation of this trajectory. [11]\n\nc) Determine the work done on the mass during its motion:\n\n(i) from its initial position to the maximum height in the case of a straight line trajectory.\n\n(ii) for the general trajectory, from launch to its return to the ground. [7]"
+    }
+   ]
+  },
+  {
+   "year": 2007,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Paper 2",
+     "title": "Nuclear changes: alpha, beta and fusion",
+     "problem": "Question 1(a)\n\nHow does the proton number, $Z$, and the nucleon number, $A$, of a nucleus change due to:\n\n(i) the emission of an alpha particle ?\n\n(ii) the emission of a beta particle ?\n\n(iii) the fusion with a deuterium nucleus ? [3]"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Paper 2",
+     "title": "Forces on a lorry and on a jet plane",
+     "problem": "Question 1(b)\n\n(i) A lorry is moving at a constant velocity along a road. It has rear wheel drive. Draw a diagram showing the forces exerted by the road on the wheels of the vehicle.\n\n(ii) A jet plane, in level flight, is flying at constant velocity. Draw a diagram indicating the forces acting on the plane. State the nature of these forces and their relations. [5]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Paper 2",
+     "title": "Electric field at the right angle of a triangle",
+     "problem": "Question 1(c)\n\nIn the right angle triangle ABP, Figure 1.a, there is a charge of $100\\ \\mathrm{nC}$ at A and a charge of $576\\ \\mathrm{nC}$ at B. $\\mathrm{AP}=50\\ \\mathrm{mm}$, $\\mathrm{BP}=120\\ \\mathrm{mm}$ and $\\mathrm{AB}=130\\ \\mathrm{mm}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2007-1-3-fig1.png\n\nWhat is the magnitude and direction of the electric field, $E$, at P ? [5]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Paper 2",
+     "title": "Resistor network current",
+     "problem": "Question 1(d)\n\nThe circuit in Figure 1.d consists of a cell of emf $E$ and resistors, each with resistance $R$. Calculate the current $I$ through the battery.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2007-1-4-fig1.png\n\n[5]"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Paper 2",
+     "title": "X-ray tube",
+     "problem": "Question 1(e)\n\nThe potential difference between the target and the cathode of an X-ray tube is $50.0\\ \\mathrm{kV}$. The current in the tube is $20.0\\ \\mathrm{mA}$. Only $1.00\\%$ of the total energy is emitted as X-rays.\n\n(i) What is the maximum frequency of the emitted radiation ?\n\n(ii) At what rate must the heat be removed from the target in order to keep it at a constant temperature? [3]"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Paper 2",
+     "title": "Lead bullet stopped by steel",
+     "problem": "Question 1(f)\n\nA lead bullet at $320\\ \\mathrm{K}$ is stopped by a sheet of steel so that it reaches its melting point of $600\\ \\mathrm{K}$ and completely melts. If $80\\%$ of the kinetic energy of the bullet is converted into its internal energy, calculate the speed with which the bullet hit the steel sheet. The specific heat capacity of lead is $0.12\\ \\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$ and its specific latent heat of fusion is $21\\ \\mathrm{kJ\\,kg^{-1}}$. [4]"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Paper 2",
+     "title": "Age of a uranium-bearing rock",
+     "problem": "Question 1(g)\n\nA uranium bearing rock contains 9 uranium atoms to every 8 helium atoms. Assuming the decay process, which converts a uranium atom into a lead atom, involves the emission of 8 alpha particles, calculate the age of the rock. The half life of uranium is $4.5\\times10^{9}$ years. [5]"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Paper 2",
+     "title": "Estimates: champagne cork and tyre rubber",
+     "problem": "Question 1(h)\n\nEstimate, making reasonable assumptions where necessary:\n\n(i) the pressure excess in a champagne bottle if the cork can be projected vertically $6\\ \\mathrm{m}$. Assume the cork experiences a constant force for the first $2\\ \\mathrm{cm}$ of its flight.\n\n(ii) the mean thickness of a layer of rubber left on the road by a car tyre which, during $50{,}000\\ \\mathrm{km}$ of travelling, loses $5\\ \\mathrm{mm}$ of tread. [8]"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Paper 2",
+     "title": "Water spurting from a tank",
+     "problem": "Question 1(j)\n\nA large tank contains water to a depth of $1.00\\ \\mathrm{m}$ and stands on the floor. Water spurts from a small hole in the side of the tank $20\\ \\mathrm{cm}$ below the level of the surface. Calculate:\n\n(i) the speed, $v$, with which the water emerges from the hole\n\n(ii) the distance, $d$, measured from the base of the tank at which the water strikes the floor.\n\n(iii) the height, $h$, above the floor at which a second hole should be drilled so that water ejected hits the floor at the same point as in (ii). [10]"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Paper 2",
+     "title": "Electrons moved from Earth to Moon",
+     "problem": "Question 1(k)\n\nCalculate the mass of electrons, $M_e$, in terms of the fraction of the Earth's mass, $M_E$, that is required to be taken from the Earth to the Moon in order to double the force of attraction between these two bodies. Assume $M_e$ is much less than $M_E$. The mass of the Moon is $0.0123\\,M_E$. [4]"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Paper 2",
+     "title": "Interference fringes from two glass plates",
+     "problem": "Question 1(l)\n\nWhen monochromatic light, wavelength $\\lambda$, is reflected almost normally from two glass plates, one on top of the other with a very small angle, $\\theta$, between them, bright and dark interference fringes are observed.\n\n(i) Explain how these fringes arise.\n\n(ii) How does the separation of the fringes depend on $\\theta$ ?\n\n(iii) What is the effect of filling the volume between the plates with water ? [8]"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Paper 2",
+     "title": "Mass on a vertical spring",
+     "problem": "Question 1(m)\n\nA $0.20\\ \\mathrm{kg}$ mass is attached to the lower end of a helical spring which is fixed at its upper end. The vertical spring is extended by $0.16\\ \\mathrm{m}$ when in equilibrium. Determine:\n\n(i) the change in gravitational potential energy of the mass due to the spring's extension\n\n(ii) the elastic energy stored in the spring\n\n(iii) Why do the magnitudes of (i) and (ii) differ ?\n\nThe mass is pulled down a further distance of $0.08\\ \\mathrm{m}$ and released.\n\n(iv) What is its kinetic energy when passing through the equilibrium position ?\n\n(v) What is its period of oscillation ?\n\n(vi) If the upper end of the spring is released, describe the motion of the mass and the spring. [10]"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Paper 2",
+     "title": "Inflating a bicycle tyre",
+     "problem": "Question 1(n)\n\nA bicycle tyre has a volume of $1.2\\times10^{-3}\\ \\mathrm{m^3}$ when fully inflated. The barrel of a bicycle pump has a working volume of $9.0\\times10^{-5}\\ \\mathrm{m^3}$. How many strokes of the pump are needed to inflate the, initially, completely flat tyre to a total pressure of $3.0\\times10^{5}\\ \\mathrm{Pa}$ ? The atmospheric pressure is $1.0\\times10^{5}\\ \\mathrm{Pa}$. Assume the air is pumped slowly so that the temperature does not change.\n\nExplain why, in practice, the barrel of the bicycle pump increases in temperature when the pumping is not slow. [5]"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Paper 2",
+     "title": "Man walking across a plank",
+     "problem": "Question 1(o)\n\nA uniform plank, AB, mass $m$, of length $2l$ is supported at each end by vertical forces, $S_A$ and $S_B$ respectively. A man of mass $M$ walks across the plank. Determine $S_A$ and $S_B$ when the man is a distance $x$ from B. Plot, on a single graph, the variation of $S_A$ and $S_B$ with $x$. [6]"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Paper 2",
+     "title": "Symmetry in a hexagonal resistor network",
+     "problem": "Question 2\n\nThe circuit in Figure 2.1 has currents $i_1$ to $i_{12}$ in the arms indicated due to a potential difference $V$ across AB. Each arm has a resistor of resistance $R$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2007-1-15-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2007-1-15-fig2.png\n\n(a) (i) From the symmetry of the circuit, deduce the relationships between the currents in the lower arms and those in the upper arms.\n\n(ii) If $V$ is reversed, what can be deduced, using symmetry, about:\n\n(x) the directions of the currents ?\n\n(xi) the magnitudes of the currents ?\n\n(iii) How do the currents in the arms change if the connections at O are altered in the way indicated in Figure 2.2 ?\n\n(iv) Deduce the resistance, $R_{AB}$, across AB. [10]\n\n(b) Using the methods applied in (a)(ii) and (a)(iii), determine the resistance across AC when $V$ is applied across AC. [10]"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Paper 2",
+     "title": "Doppler effect for sound",
+     "problem": "Question 3\n\n(a) Derive the frequency, $f$, detected by an observer from a sound source of frequency $f_0$, indicating if it increases or decreases with respect to $f_0$, when:\n\n(i) the source is stationary and the observer is moving with velocity $v$ directly towards it.\n\n(ii) the source is moving with velocity $u$ directly towards the stationary observer.\n\n(iii) the source and observer are moving towards each other, along the same straight line, with speeds, respectively, of $v$ and $u$.\n\nThe speed of sound is $c_S$. [8]\n\n(b) A stationary source emits a note of frequency $f_0$. An observer who is moving with constant velocity $v$, in a straight line, initially towards the source, but not directly towards it, detects a frequency $f$ that varies with time $t$. Table 3.1 gives the measurements of $f$ against $t$. The speed of sound is $330\\ \\mathrm{m\\,s^{-1}}$.\n\n$$\\begin{array}{|c|c|}\\hline f\\,/\\,\\mathrm{Hz} & t\\,/\\,\\mathrm{s}\\\\ \\hline 210.4 & 0\\\\ 210.4 & 30.0\\\\ 210.0 & 60.0\\\\ 208.0 & 70.0\\\\ 199.5 & 75.0\\\\ 185.8 & 80.0\\\\ 182.1 & 90.0\\\\ 181.6 & 120.0\\\\ 181.6 & 150.0\\\\ \\hline\\end{array}$$\n\nTable 3.1\n\n(i) Why does the frequency $f$, in Table 3.1, decrease with $t$ ?\n\n(ii) Using the data at large and small times determine $f_0$ and $v$.\n\n(iii) Determine the time at which the observer is closest to the source. [12]"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Paper 2",
+     "title": "Steel ball bouncing on a soft steel anvil",
+     "problem": "Question 4\n\nA hard steel ball, mass $m$, falls vertically a distance $h_1$ onto the horizontal surface of a soft steel anvil. It rebounds a distance $h_2$ after producing a small circular indentation of diameter $d$. For small $h_1$ theory predicts\n\n$$3mg\\,h_2=P\\,d^3,$$\n\nwhere $P$ is a constant.\n\nExperiments were performed with $m=4.00\\times10^{-3}\\ \\mathrm{kg}$. The data obtained are given in Table 4.1. The accuracy of the measurements is correct to the last significant figure.\n\n$$\\begin{array}{|c|c|c|}\\hline h_1/\\mathrm{mm} & h_2/\\mathrm{mm} & d\\,/\\,\\mathrm{mm}\\\\ \\hline 1000 & 290 & 1.22\\\\ \\hline 500 & 162 & 1.01\\\\ \\hline 100 & 41 & 0.64\\\\ \\hline 2.0 & 1.3 & \\\\ \\hline\\end{array}$$\n\nTable 4.1\n\n(i) Graphically investigate the range of validity of the theory. State your conclusions.\n\n(ii) What is the value and accuracy of $P$ ?\n\n(iii) Plot a graph of the variation of the coefficient of restitution, $\\alpha$, the ratio of the rebound speed, $v_R$, to the impact speed, $v_I$, as a function of $v_I$.\n\n(iv) If a ball is dropped from $900\\ \\mathrm{mm}$, how long will elapse before the second bounce ?\n\n(v) How is the energy dissipated by the ball ? [20]"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Paper 2",
+     "title": "Capacitors in series and rectifier smoothing",
+     "problem": "Question 5\n\n(a) Two uncharged capacitors, $\\mathrm{C}_1$ and $\\mathrm{C}_2$, with capacitances $C_1$ and $C_2$, are connected in series with a battery and a switch S. When the switch is closed there is a charge $Q_1$ on $\\mathrm{C}_1$ and $Q_2$ on $\\mathrm{C}_2$.\n\n(i) What is the relation between $Q_1$ and $Q_2$ ?\n\n(ii) Give an expression for the potential difference across each capacitor.\n\n(iii) Derive an expression for the capacitance, $C$, of a single capacitor equivalent to $\\mathrm{C}_1$ in series with $\\mathrm{C}_2$.\n\n(iv) Calculate the total energy stored in the capacitors. [7]\n\n(b) An a.c. source of voltage $V$ and frequency $f$ is in series with a diode and a resistor, resistance $R$.\n\n(i) Sketch a graph of the p.d., $V_R$, across the resistor as a function of time $t$.\n\n(ii) Capacitors can be used to ‘smooth’ rectified a.c. voltages. A capacitor, capacitance $C$, is connected in parallel with the resistor, Figure 5.1. Explain, with a graph, how the modified p.d., $V_R$, varies with $t$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2007-1-19-fig1.png\n\n(iii) If the input voltage has a peak value of $10.000\\ \\mathrm{V}$, $f=100.000\\ \\mathrm{Hz}$, $C=400.000\\ \\mu\\mathrm{F}$ and $R=100.000\\ \\Omega$, calculate the time $t_S$ for the p.d. across R to fall to its smallest value of $7.99049\\ \\mathrm{V}$.\n\n(iv) Verify that, to four significant figures, the input voltage also has this value at this time.\n\n(v) The voltage across R can be approximated by the sum of a d.c. component, $V_d$, and an a.c. component with amplitude $V_a$ and frequency $f_a$. Estimate the values of $V_d$, $V_a$, and $f_a$. [13]"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Paper 2",
+     "title": "Electromagnetic induction in moving conductors",
+     "problem": "Question 6\n\n(a) Faraday's law of electromagnetic induction can be expressed as\n\n$$E=-\\,\\text{RATE OF INCREASE OF }(\\Phi).$$\n\nExplain the symbols and the significance of the negative sign. [3]\n\n(b) The wing span of a jumbo jet is $80\\ \\mathrm{m}$, its length is $60\\ \\mathrm{m}$ and its depth is $8.0\\ \\mathrm{m}$. Estimate the magnitude of the electric potential differences that exist over the surface of the jet when it flies horizontally at $720\\ \\mathrm{km\\,h^{-1}}$:\n\n(i) over the North Pole\n\n(ii) northwards over the equator\n\n(iii) eastwards along the equator\n\n(iv) northwards over London\n\nThe Earth's magnetic field density is $3\\times10^{-5}\\ \\mathrm{T}$ at the equator, $5\\times10^{-5}\\ \\mathrm{T}$ over London and $6\\times10^{-5}\\ \\mathrm{T}$ at the North Pole. The angle between the horizontal and the Earth's magnetic field at London, the angle of dip, is $66^\\circ$. [11]\n\n(c) A copper rod of length $L$ is pivoted at its mid point and rotates about a horizontal axis perpendicular to its length, in a vertical plane, with a constant angular frequency $\\omega$. A uniform magnetic field flux density $B$ exists parallel to the axis.\n\nWhat is the magnitude of the emf developed between:\n\n(i) the centre and one end of the rod ?\n\n(ii) the ends of the rod ?\n\n(iii) the ends of the rod when the pivot is moved to a point a distance $x$ from one end ? [6]"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Paper 2",
+     "title": "Planetary orbits and the mass of the Sun",
+     "problem": "Question 7\n\n(a) Assuming the planets are in circular motion around the Sun, with radius $R$ and period $T$, use the data in Table 7.1 to test, graphically, the hypothesis that $T$ is proportional to $R^{\\alpha}$, where $\\alpha$ is a constant. Obtain from the graph:\n\n(i) a value for $\\alpha$ and give its accuracy\n\n(ii) the constant of proportionality in SI units [10]\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{PLANET} & R\\,/\\,10^{8}\\ \\mathrm{km} & T\\,/\\,\\mathrm{days}\\\\ \\hline \\text{Earth} & 1.49 & 365\\\\ \\text{Mars} & 2.28 & 687\\\\ \\text{Jupiter} & 7.78 & 4333\\\\ \\text{Uranus} & 28.7 & 30690\\\\ \\hline\\end{array}$$\n\nTable 7.1\n\n(b) (i) Derive, using mechanics, the relation between $T$ and $R$ in terms of the mass of the Sun, $M_S$.\n\n(ii) Determine $M_S$ using the data in (a).\n\n(iii) The distance of the Moon from the Earth is $3.8\\times10^{5}\\ \\mathrm{km}$ and its period is $27.3$ days. Deduce the ratio $(M_S/M_E)$, where $M_E$ is the mass of the Earth. [10]"
+    }
+   ]
+  },
+  {
+   "year": 2008,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Paper 2",
+     "title": "Cricket ball energy loss",
+     "problem": "Question 1(a)\n\nA cricket ball of mass $0.167\\ \\mathrm{kg}$ is thrown vertically upwards with an initial speed of $25.0\\ \\mathrm{m\\,s^{-1}}$. If the ball reaches a maximum height of $20.0\\ \\mathrm{m}$, determine the percentage loss of energy caused by air resistance. [3]"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Paper 2",
+     "title": "Earthquake P and S waves and a tsunami",
+     "problem": "Question 1(b)\n\nAn earthquake off the coast of Sumatra, Indonesia, at A produces mechanical P and S waves that travel through the mantle of the Earth at speeds, respectively, of $5.50\\ \\mathrm{km\\,s^{-1}}$ and $3.00\\ \\mathrm{km\\,s^{-1}}$. If the S wave arrives at the coastal station B, across the Indian ocean near Mombasa, Kenya, $15\\ \\mathrm{mins}\\ 17\\ \\mathrm{s}$ after the P wave, determine:\n\n(i) the distance, $D$, of B from A\n\n(ii) the time, $T$, taken by a tsunami, produced by the earthquake, to arrive at B if it travels at $800\\ \\mathrm{km\\,h^{-1}}$.\n\n(iii) On what principle could a tsunami warning system be established ? [6]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Paper 2",
+     "title": "Pendulum measurements of g",
+     "problem": "Question 1(c)\n\nA class of 11 students each determined a value for $g$ using a simple pendulum. The following values were obtained:\n\n$$9.80,\\ 9.84,\\ 9.72,\\ 9.74,\\ 9.87,\\ 9.75,\\ 9.28,\\ 9.86,\\ 9.81,\\ 9.79,\\ 9.82$$\n\n(i) What is your best estimate for $g$ ?\n\n(ii) Estimate the accuracy, based on the deviation from the best value of $g$ in (i). [4]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Paper 2",
+     "title": "Boat, boulder and timber block in a pond",
+     "problem": "Question 1(d)\n\nA man in a boat, floating on a pond of area $A$, has with him a stone bolder, of mass $M_B$ and density $\\rho_B$, and a timber block, of mass $M_T$ and density $\\rho_T$. The water has density $\\rho_W$. By how much does the level of the water in the pond change if he throws into the pond:\n\n(i) the bolder ?\n\n(ii) the timber block ?\n\nGive a full explanation in each case. [6]"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Paper 2",
+     "title": "Draining container hanging on a spring",
+     "problem": "Question 1(e)\n\nAn open cylindrical container, radius $18\\ \\mathrm{cm}$, contains water of density $1000\\ \\mathrm{kg\\,m^{-3}}$. It has a hole in the base connected to a horizontal exit tube, Figure 1.e. The container is suspended by a spring, spring constant $k$, from a support, a vertical distance, $H$, from the water surface. As the water drains out of the container, what value of $k$ is required to maintain the surface of the water at its initial distance $H$ below the support ? [4]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-5-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Paper 2",
+     "title": "Velocities on a rolling wheel rim",
+     "problem": "Question 1(f)\n\nA vehicle is travelling at $60\\ \\mathrm{mph}$ along a straight road, without slipping. What are the velocities at the ‘compass points’, N, S, E, and W, of the rim of the wheel ? [7]"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Paper 2",
+     "title": "Pulsed microwave source",
+     "problem": "Question 1(g)\n\nA pulsed source of microwaves produces bursts of $20\\ \\mathrm{GHz}$ ($20\\times10^{9}\\ \\mathrm{Hz}$) radiation. Each burst has a duration of $1.0\\ \\mathrm{ns}$. A parabolic reflector, radius $6.0\\ \\mathrm{cm}$, is used to produce a parallel beam of radiation. The average power output of each pulse is $25\\ \\mathrm{kW}$. Determine:\n\n(i) the wavelength, $\\lambda$, of the radiation\n\n(ii) the total energy, $E$, of each pulse\n\n(iii) the energy density, $U$, propagated by the reflector\n\n(iv) the momentum density, $P$, propagated by the reflector [6]"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Paper 2",
+     "title": "Box accelerated, then loaded with sand",
+     "problem": "Question 1(h)\n\nA constant horizontal acceleration is applied to a box, initially at rest, of mass $1.2\\ \\mathrm{kg}$ for $10.0\\ \\mathrm{s}$. Its final speed is $0.40\\ \\mathrm{m\\,s^{-1}}$. What is the force, $F$, required ?\n\nThe box is maintained at this constant velocity on a frictionless track whilst a continuous vertical stream of sand is deposited on it at the rate of $5.0\\ \\mathrm{g\\,s^{-1}}$, impacting at $10\\ \\mathrm{m\\,s^{-1}}$. Determine the vertical force, $F_V$, on the box due to the falling sand and the horizontal force, $F_H$, required to maintain the constant velocity of the box. [7]"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Paper 2",
+     "title": "Circuit with two cells and five resistors",
+     "problem": "Question 1(j)\n\nIn the circuit in Figure 1.j all the resistors have resistance $r$ and the cells have emfs $E$. Calculate the current, $I$, flowing through each cell. [5]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-9-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Paper 2",
+     "title": "Deuterium-tritium fusion energy",
+     "problem": "Question 1(k)\n\nDetermine the energy released when a deuterium, D, and a tritium, T, nucleus are fused together to yield a neutron, n, and a helium, He, nucleus. The masses of these particles are given in Table 1.j.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Particle} & \\text{Mass}\\\\ \\hline \\mathrm{D} & 2.01410\\,\\mathrm{u}\\\\ \\mathrm{T} & 3.01605\\,\\mathrm{u}\\\\ \\mathrm{n} & 1.00867\\,\\mathrm{u}\\\\ \\mathrm{He} & 4.00260\\,\\mathrm{u}\\\\ \\hline\\end{array}$$\n\nTable 1.k\n\n$\\mathrm{u}=1.66050\\times10^{-27}\\ \\mathrm{kg}$. [4]"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Paper 2",
+     "title": "Rod sliding down an inverted U in a magnetic field",
+     "problem": "Question 1(l)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-11-fig1.png\n\nAn inverted U-shaped metal rod, with negligible electrical resistance, is erected in a vertical plane on a bench, Figure 1.1. A horizontal rod XY, length $L$, equal to the distance between the arms of the U, mass $m$ and electrical resistance $R$, can slide freely down the arms of the U. A homogeneous magnetic field of flux density $B$ is perpendicular to the plane of the U.\n\n(i) If the horizontal rod falls from rest, under gravity, it will reach a terminal velocity. Explain why this occurs.\n\n(ii) Calculate the magnitude and direction of the current, $I$, produced after the terminal velocity, $v$, of the rod is attained.\n\n(iii) By considering the terminal motion during a small time interval, $\\Delta t$, show that the loss in gravitational potential energy is equal to the heat dissipated. [10]"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Paper 2",
+     "title": "Doppler effect and beats from a wall",
+     "problem": "Question 1(m)\n\nA source of sound, emitting a note of frequency $500\\ \\mathrm{Hz}$, starts from a stationary observer and travels directly towards a wall at speed $v$. The speed of sound is $c_s=340\\ \\mathrm{m\\,s^{-1}}$. $v$ is much less than $c_s$. Derive an expression for the frequency received by the stationary observer:\n\n(i) directly from the source\n\n(ii) after reflection from the wall\n\n(iii) Determine the value of $v$, which is small compared with $c_s$, if the observer detects a beat frequency of $30\\ \\mathrm{Hz}$. [10]"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Paper 2",
+     "title": "Age of the Earth from uranium isotopes",
+     "problem": "Question 1(n)\n\nThe present day abundances of the isotopes $\\mathrm{U}^{238}$ and $\\mathrm{U}^{235}$ are in the ratio $140:1$. They have half lives, respectively, of $4.5\\times10^{9}$ and $7.1\\times10^{8}$ years. Estimate the age of the Earth assuming that equal amounts of each isotope existed at the formation of the Earth. [7]"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Paper 2",
+     "title": "Six-resistor star-delta network",
+     "problem": "Question 2\n\nSix resistors with resistances, in ohms, of $r_1$, $r_2$, $r_3$, $r_4$, $r_5$, and $r_6$ are connected as indicated in Figure 2.1.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-14-fig1.png\n\n(a) If all the resistances have the value $r$ determine the resistance:\n\n(i) $R_1$ across AB\n\n(ii) $R_2$ across AB when $r_2$ is short circuited\n\n(iii) $R_3$ across AB when AC is short circuited [5]\n\n(b) The resistors in Figure 2.1 have resistances, of $1,2,3,4,5$ and $6$ ohms, with no two resistors having the same value. Initially all resistors are unspecified.\n\n(i) Obtain an algebraic expression for the resistance, $R_{AB}$, across AB. Express it as a rational fraction i.e. in terms of an algebraic numerator and denominator.\n\n(ii) If $13R_{AB}=94$, deduce the value of $(r_1+r_2+r_3)$.\n\n(iii) Show that $R_{AB}$ can be expressed as\n\n$$R_{AB}=n_1+n_2+p,$$\n\nwhere $p=n_3(13-n_3)/13$\n\nand $n_1$, $n_2$, and $n_3$ are integers.\n\n(iv) Evaluate $p$ for all six possible values of $n_3$ and deduce the value of $r_3$. Similarly deduce the values of $r_2$ and $r_1$ if $13R_{\\mathrm{AC}}=87$ and $13R_{\\mathrm{BC}}=131$.\n\n(v) Determine the possible values of $n_1$ and $n_2$, hence $r_4$ and $r_5$, for $R_{AB}$.\n\n(vi) Similarly obtain the possible values of $n_1$ and $n_2$ for $R_{\\mathrm{AC}}$ and $R_{\\mathrm{BC}}$. and deduce the values of $r_4$, $r_5$, and $r_6$. [15]"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Paper 2",
+     "title": "Double star, gravitational redshift and g",
+     "problem": "Question 3\n\n(a) A double star consists of two stars, each with the same mass as our Sun, $M_S$, separated by a distance $d$. They are observed to complete a full rotation about their centre of mass in one week. Determine, to two significant figures, the ratio $(d/R_{SE})$, where $R_{SE}$ is the Sun-Earth distance, without assuming the numerical value of $M_S$. [6]\n\n(b) In this calculation light may be considered as a stream of particles, photons, each having a mass $(h/\\lambda c)$ and energy $(hc/\\lambda)$, where $\\lambda$ is the wavelength of the light. Light with $\\lambda=500\\ \\mathrm{nm}$ is emitted from the surface of the Sun, radius $R_S$, and received on Earth, radius $R_E$, slightly shifted in wavelength by $\\Delta\\lambda$ after travelling a distance $R_{SE}$.\n\n(i) Give an algebraic expression for the change in the gravitational potential energy of the photon, $\\Delta U$.\n\n(ii) Estimate the relative order of magnitude of each term in the expression for $\\Delta U$ in (i). Indicate which term/s can be neglected for the result to be correct to 2 significant figures.\n\n(iii) Calculate $(\\Delta\\lambda/\\lambda)$ to 2 significant figures. [11]\n\nThese calculations give identical results to those involving a more rigorous calculation.\n\n(c) Explain why the value of $g$ at the Earth's equator differs from its value at the poles. Which has the greater value? [3]"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Paper 2",
+     "title": "Hinged beam and a bullet fired at a falling pigeon",
+     "problem": "Question 4\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-16-fig1.png\n\n(a) A mass $M=100\\ \\mathrm{kg}$ hangs from one end of a uniform beam of length $3.00\\ \\mathrm{m}$ and mass $m=2.00\\ \\mathrm{kg}$. The other end is hinged to a vertical wall at P. A horizontal cable, of negligible mass, is attached to the beam at a point $2.00\\ \\mathrm{m}$ from P to hold the beam in equilibrium at an angle of $30^\\circ$ to the horizontal, Figure 4.a.\n\nDetermine:\n\n(i) the tension $T$ in the cable\n\n(ii) the horizontal and vertical components of the forces of the hinge on the beam, $F_H$ and $F_V$ respectively. [8]\n\n(b)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-16-fig2.png\n\nA marksman on the ground at A fires his rifle in the direction of a stationary clay pigeon located in a tower at B, height $H$, at a horizontal distance $L$ from A, Figure 4b. At this instant the pigeon is released and falls vertically, under gravity. Verify that the bullet strikes the pigeon during its fall. [12]"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Paper 2",
+     "title": "Collision of spheres and gas driven between cylinders",
+     "problem": "Question 5\n\n(a)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-17-fig1.png\n\nA sphere A travelling horizontally on a smooth table, with speed $u$, collides symmetrically, and elastically, with two stationary spheres, B and C, that are touching. All the spheres are identical and of mass $m$, Figure 5a. Determine the velocities of all the spheres after the collision.\n\nC has a further collision with an identical sphere D, initially at rest and touching it. The centres of B,C and D lie on a straight line. Determine the outcome of this collision. [12]\n\n(b) Two identical cylindrical containers, A and B, Figure 5.b, both of volume $V$ and negligible thermal capacity, are connected by a valve C, which is initially closed. Cylinder A contains $n$ mols of a monatomic gas, at temperature $T$ and with specific heat capacity per mol of $\\tfrac32 R$. It is fitted with a piston P which is initially fully withdrawn. B is a closed evacuated cylinder. The valve C is opened and the gas is driven into B by pushing home the piston at such a rate that the pressure, $p$, in A remains constant. It comes to rest after being displaced through a volume $yV$. The final temperature of the gas is $T_f$.\n\n(i) Write down the initial and final gas equations for the system.\n\n(ii) Determine the work done by the piston, $W$, and the internal energy gained by the gas, $U$.\n\n(iii) Deduce the numerical value of the ratio $(T/T_f)$. [8]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-17-fig2.png"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Paper 2",
+     "title": "Photoelectric effect experiment",
+     "problem": "Question 6\n\nIn an experiment to investigate the photoelectric effect, light of wavelength $\\lambda$ is incident on a metal surface and a current is produced. The current is suppressed by supplying a potential difference $V$ between the metal surface and the collecting plate.\n\n(a) (i) Derive, with a full explanation, an equation relating $\\lambda$, $V$ and the work function, $W$, of the metal.\n\n(ii) Why does the classical explanation of the photoelectric effect fail to explain the experimental results ? [6]\n\n(b) The results obtained in the experiment are given in Table 6.b.\n\n$$\\begin{array}{|c|c|}\\hline V/\\mathrm{V} & \\lambda\\,/10^{-9}\\,\\mathrm{m}\\\\ \\hline 1.0 & 200\\\\ 2.0 & 196\\\\ 3.0 & 158\\\\ 4.0 & 144\\\\ \\hline\\end{array}$$\n\nTable 6.b\n\n(i) Verify graphically that the results follow the relationship derived in (a) (i).\n\n(ii) Determine $h$ and $W$ from the graph, specifying their accuracy.\n\n(iii) Obtain the threashold frequency, $\\nu_0$, for photoelectric emission.\n\n(iv) What is the effect of doubling the incident light intensity ? [14]"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Paper 2",
+     "title": "Counting a mixture of two radioactive substances",
+     "problem": "Question 7\n\nA radioactive source contains a mixture of two unrelated radioactive substances, A and B, with decay constants, $\\lambda_A$ and $\\lambda_B$; A has the larger decay constant. A counter which is $60\\%$ efficient at detecting all the decays of nuclei A, but only $11\\%$ efficient for those of substance B. At time $t=0$, A and B produce $N_A$ and $N_B$ counts per minute, respectively. The results of the experimental measurements for the total counts are given in Table 7.1.\n\n$$\\begin{array}{|c|c|}\\hline t\\ \\text{Time / days} & N\\ \\text{Counts / min.}\\\\ \\hline 0.5 & 7000\\\\ 2.0 & 620\\\\ 5.0 & 142\\\\ 9.0 & 76\\\\ 15.0 & 28\\\\ \\hline\\end{array}$$\n\nTable 7.1\n\n(a) (i) Write down the equation for $N$, the number of counts per minute detected by the counter.\n\n(ii) Deduce the behaviour of $N$ for large $t$.\n\n(iii) Using (ii) plot a suitable graph in order to determine $N_B$ and $\\lambda_B$.\n\n(iv) What is the initial number of B atoms present ? [15]\n\n(b) (i) Extrapolate the graph to obtain a value of $N$ at time $t=0$ and hence determine $N_A$.\n\n(ii) Using the first experimental result in Table 7.1, determine $\\lambda_A$. [5]"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Paper 2",
+     "title": "Beta particles between plates in a magnetic field",
+     "problem": "Question 8\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-20-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2008-1-20-fig2.png\n\nTwo parallel circular conducting plates, $1.00\\ \\mathrm{mm}$ apart, are in an evacuated vessel. The plates are at a potential difference of $100\\ \\mathrm{V}$ and situated in a constant magnetic field of flux density $B=0.010\\ \\mathrm{T}$ parallel to the surface of the plates, Figures 8.1 and 8.2.\n\nA radioactive source of beta particles, with maximum energy of $15.0\\ \\mathrm{keV}$, is located, symmetrically, at the centre, O, of the gap between the plates.\n\n(a) Determine using classical physics:\n\n(i) the electric force on a beta particle\n\n(ii) the order of magnitude of the ratio of the gravitational to the electric force on a beta particle\n\n(iii) the maximum speed of the beta particle at O\n\n(iv) the condition for beta particles, travelling in the horizontal plane through O, to emerge from the plates\n\n(v) the range of speeds of the emerging beta particles from the plates\n\n(vi) the angular range of $\\theta$, Figure 8.2, of the beta particles in (v) [15]\n\n(b) (i) The calculations in (a) assume that the beta particles are not travelling with relativistic speeds. Is this assumption justified ? Give a quantitative answer.\n\nThe relativistic mass $m$ of the electrons is given by\n\n$$m=m_0\\,(1-v^2/c^2)^{-1/2},$$\n\nwhere $m_0=m_e$, the rest mass of the electron, and $v$ is the speed of the electron.\n\n(ii) How does the kinetic energy of a relativistic electron differ from that of a non-relativistic particle ? [5]"
+    }
+   ]
+  },
+  {
+   "year": 2009,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Paper 2",
+     "title": "Specific heat capacity from cooling rate",
+     "problem": "Question 1(a)\n\nA $10\\ \\mathrm{W}$ immersion heater is placed in $0.25\\ \\mathrm{kg}$ of a liquid which is contained in a calorimeter of heat capacity $50\\ \\mathrm{J\\,K^{-1}}$. It is switched on, and after a time the temperature of the liquid reaches a constant value. The heater is now switched off and the rate of fall of temperature is $15\\ \\mathrm{mK\\,s^{-1}}$. What is the specific heat capacity of the liquid ? [3]"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Paper 2",
+     "title": "Comment on six physics statements",
+     "problem": "Question 1(b)\n\nComment on the following :\n\n(i) The planets move with constant velocity in circles around the Sun.\n\n(ii) The horizontal component of the energy of a tennis ball remains constant after being hit by a racket.\n\n(iii) The speed of a light spot produced on a distant wall, by a rotating laser, can be greater than $c$, the speed of light.\n\n(iv) The north magnetic pole is near the geographic north pole and the north pointing end of the needle of a compass always points to the north magnetic pole.\n\n(v) The specific heat capacity of a gas at constant volume differs from that at constant pressure.\n\n(vi) When gases expand rapidly they are cooled. [6]"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Paper 2",
+     "title": "Viola string tuning",
+     "problem": "Question 1(c)\n\nA viola string $0.50\\ \\mathrm{m}$ long is tuned to A ; a frequency of $440.0\\ \\mathrm{Hz}$.\n\n(i) What change in length will raise its frequency to $550.0\\ \\mathrm{Hz}$ ?\n\n(ii) If it goes out of tune and vibrates at $435.6\\ \\mathrm{Hz}$, by what fraction, and in what sense, must the tension in the string be changed to retune it ? [5]"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Paper 2",
+     "title": "Average speed cycling with and against the wind",
+     "problem": "Question 1(d)\n\nA man cycles to work, with the wind behind him, at $8.0\\ \\mathrm{m\\,s^{-1}}$ and returns home, Against the wind, at $4.0\\ \\mathrm{m\\,s^{-1}}$. What is his average speed ? [3]"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Paper 2",
+     "title": "Machine gun recoil",
+     "problem": "Question 1(e)\n\nA machine gun fires bullets of mass $10\\ \\mathrm{g}$ at a speed of $12\\ \\mathrm{km\\,s^{-1}}$. If the gunner can exert an average force of up to $80\\ \\mathrm{N}$ against the gun, calculate the maximum number of bullets that he can fire per minute.\n\nSketch a force -- time graph of the recoil force of the gun on the shoulder of the gunner, and show, graphically, what is understood by the average force. [5]"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Paper 2",
+     "title": "Oil drop between capacitor plates",
+     "problem": "Question 1(f)\n\nAn oil drop is observed between the plates of a capacitor.\n\n(i) In an electric field of $0.30\\ \\mathrm{MV\\,m^{-1}}$ a stationary drop, with one excess electron, is observed. What is the weight of the drop ?\n\n(ii) This drop is later observed to fall with a terminal speed of $0.20\\ \\mathrm{mm\\,s^{-1}}$, which is independent of the pd between the plates. Explain this observation. [4]"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Paper 2",
+     "title": "Newton's interference rings",
+     "problem": "Question 1(g)\n\nExplain qualitatively how Newton's interference rings are formed using an optical plate and a convex lens. [4]"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Paper 2",
+     "title": "Mass on an oscillating scale pan",
+     "problem": "Question 1(h)\n\nA body, mass $m$, rests on a scale pan which is supported by a spring. The period of oscillation of the scale pan is $0.50\\ \\mathrm{s}$. It is observed that when the amplitude of the oscillations is increased, and exceeds a certain value, the mass leaves the pan. Explain.\n\nAt what point in the motion does the mass initially leave the pan ? [6]"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Paper 2",
+     "title": "Atmospheric pressure from trapped air column",
+     "problem": "Question 1(i)\n\nA uniform capillary tube, closed at one end, contains air trapped by a thread of mercury $85\\ \\mathrm{mm}$ long. When the tube is held horizontally, the length of the air column is $50\\ \\mathrm{mm}$. When it is held vertically, with the closed end downwards, the length is $45\\ \\mathrm{mm}$. Determine the atmospheric pressure. [4]"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Paper 2",
+     "title": "Oscilloscope trace and radar pulse",
+     "problem": "Question 1(j)\n\nA sine-form voltage of frequency $1250\\ \\mathrm{Hz}$ is applied to the Y-plates of a cathode ray oscilloscope. The trace obtained is displayed in Figure 1.j. If a radar transmitter sends out short pulses, and at the same time one applies a voltage to the Y-plates of the oscilloscope, with the time base setting unchanged, the deflection A is produced, which is shown in Figure 1.j. An object reflects the radar pulse which when received at the transmitter and amplified gives deflection B. What is the distance of the object from the transmitter ? [3]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2009-1-10-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Paper 2",
+     "title": "Questions on acceleration and velocity",
+     "problem": "Question 1(k)\n\nAnswer the following questions with an example where possible:\n\n(i) Can a body to be accelerating while travelling at constant speed ?\n\n(ii) Can a body have a constant velocity and a varying speed ?\n\n(iii) If a body has zero velocity, can it be accelerating ?\n\n(iv) Can a body be accelerating in a direction opposite to its velocity ? [6]"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Paper 2",
+     "title": "Plane wave equation",
+     "problem": "Question 1(l)\n\nThe equation\n\n$$y=A\\sin(\\omega t-kx)$$\n\nrepresents a plane wave travelling along the $x$-direction in a medium, $y$ is the displacement of a point at position $x$ at time $t$. $A$, $k$ and $\\omega$ are constants. Deduce the direction and speed of the wave.\n\nIf $A=1.0\\times10^{-7}\\ \\mathrm{m}$, $\\omega=6.6\\times10^{3}\\ \\mathrm{s^{-1}}$ and $k=20\\ \\mathrm{m^{-1}}$, calculate:\n\n(i) the speed of the wave\n\n(ii) the maximum speed of a particle of the medium due to the wave. [5]"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Paper 2",
+     "title": "Twenty lamps in series",
+     "problem": "Question 1(m)\n\n20 identical electric lamps, each of $12\\ \\mathrm{V}$, are connected in series to a $240\\ \\mathrm{V}$ mains supply. The total power consumed is $24\\ \\mathrm{W}$.\n\n(i) What is the resistance of each lamp ?\n\n(ii) If one lamp is short circuited, what is the power consumed ?\n\n(iii) When one of the lamps is tested by applying a pd of $0.10\\ \\mathrm{V}$, a $10\\ \\mathrm{mA}$ current is measured. Explain. [6]"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Paper 2",
+     "title": "Work function of tungsten",
+     "problem": "Question 1(n)\n\nThe maximum kinetic energy of photoelectrons ejected from a tungsten surface, by light of wavelength $248\\ \\mathrm{nm}$, is $8.6\\times10^{-20}\\ \\mathrm{J}$. What is the work function, in eV, of tungsten ? [5]"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Paper 2",
+     "title": "Electron-positron annihilation",
+     "problem": "Question 1(o)\n\nAn electron and a positron annihilate each other to produce two $\\gamma$-rays. Calculate the minimum energy of the photons ? [3]"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Paper 2",
+     "title": "Doppler effect, beats and stationary waves",
+     "problem": "Question 1(p)\n\nExplain qualitatively using sound waves as an example, what is understood by:\n\n(i) the Doppler effect\n\n(ii) the phenomenon of beats\n\n(iii) stationary waves [6]"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Paper 2",
+     "title": "Magnetic field lines",
+     "problem": "Question 1(q)\n\nWhat is a magnetic field line ?\n\nDraw the magnetic field lines in a plane perpendicular to: (i) a current $I$ in an infinite straight wire and (ii) the axis of a bar magnet at one end. [6]"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Paper 2",
+     "title": "Two stones, one dropped and one thrown up",
+     "problem": "Question 2\n\nA spherical stone is dropped from the top of a cliff of height $h$ at time $t=0$. At the same moment another identical stone is thrown vertically upwards from the bottom of the cliff with a positive velocity $u$ in the same vertical line as the first stone.\n\n(a) (i) After what time, $T_c$, will the stones collide ?\n\n(ii) If the stones have equal speeds on collision, what is the value of $u$, and $T_c$ ?\n\n(iii) If the collision in (ii) is elastic, determine the time interval between the impacts of the stones on the ground. [9]\n\n(b) (i) Sketch a fully labelled velocity -- time graph for the motion of the two stones, on the same graph, using a full curve for the stone dropped from the cliff top and a dotted curve for the stone projected vertically upwards from the bottom of the cliff.\n\n(ii) Sketch a fully labelled height -- time graph for the two stones using the notation specified in (i). [11]"
+    },
+    {
+     "day": 1,
+     "number": 19,
+     "paper_label": "Paper 2",
+     "title": "Bungee jump",
+     "problem": "Question 3\n\n(a) A man of height $h_0=2.00\\ \\mathrm{m}$ and mass $m$ is to bungee jump from a platform situated at a height $h=25.0\\ \\mathrm{m}$ above a lake. One end of an elastic rope is attached to his foot and the other end is fixed to the platform. He falls vertically.\n\nThe unstretched length of rope is $l_0$ and its force constant is $k$. The rope is chosen so that his speed will be reduced to zero the instant his head reaches the water surface.\n\nWhen he is at rest, in equilibrium, at the end of the rope, his head is $8.00\\ \\mathrm{m}$ above the water. Assume the centre of gravity of the man is half way up his body.\n\nWrite down an algebraic expression for :\n\n(i) the energy equation at his lowest point\n\n(ii) the force equation at equlibrium\n\n(iii) Determine $l_0$ numerically. [10]\n\n(b) Determine the man's maximum:\n\n(i) speed\n\n(ii) acceleration [10]"
+    },
+    {
+     "day": 1,
+     "number": 20,
+     "paper_label": "Paper 2",
+     "title": "Radioactive decay: half life, tracer and count rate",
+     "problem": "Question 4\n\n(a) (i) Determine the relationship between the decay constant $\\lambda$ and the half life $\\tau$ of a radioactive source ?\n\n(ii) How long would it take for $87.5\\%$ of the atoms in $\\mathrm{Pb}^{209}$, with a half life of $3.3$ hours, to decay ? [8]\n\n(b) A small volume of solution, containing a radioactive isotope of sodium, has an activity of $1200$ disintegrations per minute when injected the blood stream of a patient. After 30 hours the activity of a $1.00\\ \\mathrm{cc}$ sample of the blood is $0.50$ disintegrations per minute. If the half life of the sodium isotope is 15 hours, determine the volume of blood in the patient's body. [5]\n\n(c) A point source of $\\gamma$-rays has a half life of 30 minutes. The initial count rate, determined by a Geiger counter placed $2.0\\ \\mathrm{m}$ from the source, is $360\\ \\mathrm{s^{-1}}$. The distance between the counter and the source is changed. After 90 minutes the count rate is $5.0\\ \\mathrm{s^{-1}}$. What is distance between the source and the counter ? [7]"
+    },
+    {
+     "day": 1,
+     "number": 21,
+     "paper_label": "Paper 2",
+     "title": "Disk with holes and a plank against a wall",
+     "problem": "Question 5\n\n(a) A uniform disk, of radius $R$ and surface density $\\rho$, has its centre, O, at the origin of a Cartesian coordinate system. A disk of radius $R/2$, and centre $(R/2,\\,0)$, together with two disks of radius $R/4$ with centres at $(0,\\,+5R/8)$ and $(0,\\,-5R/8)$, are removed.\n\n(i) Confirm that the three circular holes do not overlap.\n\n(ii) Determine the centre of gravity of the remaining object. [8]\n\n(b) A uniform plank OP of length $l$ and mass $M$ rests with P against a vertical wall. O is on the horizontal floor which has a coefficient of friction $\\mu=0.35$, such that OP makes an angle $\\theta$ with the floor.\n\n(i) Draw a diagram inserting all the forces, including the horizontal component forces, $F_{HO}$ and $F_{HP}$, at O and P respectively. The vertical component at O is $F_{VO}$ and that at P is $F_{VP}$.\n\n(ii) Write down the conditions for the forces on the plank to be in equilibrium.\n\n(iii) Obtain an expression for $(F_{OV}/F_{OH})$ in terms of $\\theta$ in (ii) if the wall is smooth.\n\n(iv) Deduce the smallest value of $\\theta$. [12]"
+    },
+    {
+     "day": 1,
+     "number": 22,
+     "paper_label": "Paper 2",
+     "title": "Lloyd's mirror interference",
+     "problem": "Question 6\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2009-1-22-fig1.png\n\nIn an interference experiment a monochromatic point source of light, S, wavelength $\\lambda$, produces interference fringes on a distant vertical screen, Figure 6.1. At point P on the screen the direct ray SP and the reflected ray, SAP, produced by a horizontal mirror that meets the screen at O, interfere. The distance $\\mathrm{OP}=y$ and the source of light is a distance $D$ from the screen. S is a vertical distance $a$ from the horizontal line of the mirror. $D$ is much larger than $a$.\n\n(a) (i) Explain why the reflected ray can be considered to come from the reflected image of S in the mirror.\n\n(ii) Why is the interference pattern similar to that produced in a Young's double slit experiment ?\n\n(iii) Explain the nature of the zero order fringe. [6]\n\n(b) (i) Using Pythagoras's theorem, determine the length of the two rays reaching P in terms of $y$, $a$ and $D$. Deduce their path difference, $p$.\n\n(ii) Using the approximation below, obtain a simplified expression for $p$.\n\n(iii) Write down the conditions for constructive and destructive interference at P using the result obtained in (ii).\n\n(iv) If one replaces the monochromatic source with a white light source, what is observed ? [14]\n\n$$[D^2+x^2]^{1/2}=D\\left[1+(x/D)^2/2+\\ldots\\right]\\qquad\\text{if }x\\text{ is much smaller than }D.$$"
+    },
+    {
+     "day": 1,
+     "number": 23,
+     "paper_label": "Paper 2",
+     "title": "Potential divider and resistor-network symmetry",
+     "problem": "Question 7\n\n(a)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2009-1-23-fig1.png\n\nWhat is the final potential difference between A and B:\n\n(i) in Figure 6.a ? What applications does this circuit have ?\n\n(ii) if, in addition, a $500$ ohm resistor is connected from A to B ?\n\n(iii) if the 500 ohm resistor in (ii) were replaced by a $2.0\\ \\mu\\mathrm{F}$ capacitor ? [5]\n\n(b)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2009-1-23-fig2.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2009-1-23-fig3.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2009-1-23-fig4.png\n\nThe above electrical configurations all have resistors with resistance $R$. In Figure 7.b2 the batteries have total emf $E$. Determine the current $I$ in Figure 7.b1 between G and C if :\n\n(i) A, Figure 7.b2, is joined to C, Figure 7.b1, and B is joined to D\n\n(ii) A is joined to C and B to K\n\n(iii) in (ii) C is joined to J, Figure 7.b3, H to G and L to K\n\nTo simplify this calculation it may be helpful to consider the symmetry and compare the potentials at P and S. [15]"
+    },
+    {
+     "day": 1,
+     "number": 24,
+     "paper_label": "Paper 2",
+     "title": "Elliptical orbits and Kepler's laws",
+     "problem": "Question 8\n\n(a)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2009-1-24-fig1.png\n\nPlanet X, mass $m$, is in an elliptical orbit, centre O, Figure 8.a, around a star S, mass $M$. It has a speed $v$ when at a distance $r$ from the centre of S. The lengths of the major and minor axes are $2a$ and $2b$.\n\n(i) Write down an algebraic expression for the total energy $E$ of the planet.\n\n(ii) Deduce from (i) the point/s in the orbit where $v$ is a maximum and a minimum.\n\n(iii) Comment on the time to travel, clockwise, from C to D and D to C.\n\nKepler's Third Law states that the period $T$ for elliptical motion is related to $a$ by $T^2=ka^3$, where $k$ is a constant, for a planet, or smaller body, about a star.\n\n(iv) Determine, in the most convenient units, $k$ for the circular motion of the Earth about the Sun using the known values of $T$ and $a$; here $a=b$ and S is at O.\n\n(v) Halley's comet orbits the Sun about every 76 years. Calculate the length of its major axis. [10]\n\n(b) Kepler's Second Law states that for a body in elliptical motion about a more massive body, as in Figure 8.a, the radius vector sweeps out an area proportional to the time taken by the body to travel from one point to another in the orbit.\n\nA space capsule is launched from a spherical planet, radius $R$, with no atmosphere, at L and returns to the planet at T. The angular separation between the launch point L and the termination point T, with respect to the centre of the planet O, is $2\\theta$. The minor axis of this elliptical path is along TL, and the major axis has length $2R$, Figure 8.b.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/bphor1-2009-1-24-fig2.png\n\n(i) How long does the flight of the capsule take if the period for the ‘complete’ elliptical path is $T_0$ ?\n\n(ii) Does the result in (i) apply to the limiting case of $\\theta=0$ ? Explain.\n\nThe area of an ellipse with major and minor axes of lengths $2a$ and $2b$, respectively, is $\\pi ab$. $\\sin(2\\theta)=2\\sin\\theta\\cos\\theta$. [10]"
+    }
+   ]
+  },
+  {
    "year": 2010,
    "problems": [
     {

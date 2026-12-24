@@ -632,7 +632,7 @@
      "number": 17,
      "paper_label": "B Tech, 2 April 2025, Shift 2",
      "title": "Question 42",
-     "problem": "Question 42\n\nTwo large plane parallel conducting plates are kept $10\\ \\mathrm{cm}$ apart as shown in figure. The potential difference between them is $V$. The potential difference between the points A and B (shown in the figure) is :\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/jeemain-2025-4-17-fig1.png\n\n(A) $\\dfrac{1}{4}\\ \\mathrm{V}$\n\n(B) $\\dfrac{2}{5}\\ \\mathrm{V}$\n\n(C) $\\dfrac{3}{4}\\ \\mathrm{V}$\n\n(D) $1\\ \\mathrm{V}$"
+     "problem": "Question 42\n\nTwo large plane parallel conducting plates are kept $10\\ \\mathrm{cm}$ apart as shown in figure. The potential difference between them is $V$. The potential difference between the points A and B (shown in the figure) is :\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/jeemain-2025-4-17-fig1.png\n\n(A) $\\dfrac{1}{4}V$\n\n(B) $\\dfrac{2}{5}V$\n\n(C) $\\dfrac{3}{4}V$\n\n(D) $1\\,V$"
     },
     {
      "day": 4,
@@ -2366,7 +2366,7 @@
      "number": 8,
      "paper_label": "B Tech, 4 April 2026, Shift 2",
      "title": "Question 33",
-     "problem": "Question 33\n\nGiven below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Assertion A:** If the average kinetic energy of $\\mathrm{H_2}$ and $\\mathrm{O_2}$ molecules, kept in two different sized containers are same, then their temperatures will be same.\n\n**Reason R:** The r.m.s. speed of $\\mathrm{H_2}$ and $\\mathrm{O_2}$ molecules are same at same temperature.\n\nChoose the correct answer from the options given below\n\n(A) Both A and R are true and R is the correct explanation of A\n\n(B) Both A and R are true but R is NOT the correct explanation of A\n\n(C) A is true but R is false\n\n(D) A is false but R is true"
+     "problem": "Question 33\n\nGiven below are two statements: one is labelled as Assertion A and the other is labelled as Reason R\n\nAssertion A: If the average kinetic energy of $\\mathrm{H_2}$ and $\\mathrm{O_2}$ molecules, kept in two different sized containers are same, then their temperatures will be same.\n\nReason R: The r.m.s. speed of $\\mathrm{H_2}$ and $\\mathrm{O_2}$ molecules are same at same temperature.\n\nChoose the correct answer from the options given below\n\n(A) Both A and R are true and R is the correct explanation of A\n\n(B) Both A and R are true but R is NOT the correct explanation of A\n\n(C) A is true but R is false\n\n(D) A is false but R is true"
     },
     {
      "day": 4,
@@ -2401,7 +2401,7 @@
      "number": 13,
      "paper_label": "B Tech, 4 April 2026, Shift 2",
      "title": "Question 38",
-     "problem": "Question 38\n\nGiven below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Assertion A:** In electrostatics, a conductor does not store any net charge inside.\n\n**Reason R:** Inside the capacitor (with no dielectric medium), the free charge carriers, if placed between the plates of capacitor, experience force and drift.\n\nChoose the correct answer from the options given below\n\n(A) Both A and R are true and R is the correct explanation of A\n\n(B) Both A and R are true but R is NOT the correct explanation of A\n\n(C) A is true but R is false\n\n(D) A is false but R is true"
+     "problem": "Question 38\n\nGiven below are two statements: one is labelled as Assertion A and the other is labelled as Reason R\n\nAssertion A: In electrostatics, a conductor does not store any net charge inside.\n\nReason R: Inside the capacitor (with no dielectric medium), the free charge carriers, if placed between the plates of capacitor, experience force and drift.\n\nChoose the correct answer from the options given below\n\n(A) Both A and R are true and R is the correct explanation of A\n\n(B) Both A and R are true but R is NOT the correct explanation of A\n\n(C) A is true but R is false\n\n(D) A is false but R is true"
     },
     {
      "day": 4,
@@ -2450,7 +2450,7 @@
      "number": 20,
      "paper_label": "B Tech, 4 April 2026, Shift 2",
      "title": "Question 45",
-     "problem": "Question 45\n\nGiven below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Assertion A:** A diode under reverse-biased condition provides very small current which is nearly independent of voltage until a critical limit at which the current increases drastically.\n\n**Reason R:** Below the critical voltage limit, only majority charge carriers flow which increases drastically above critical voltage.\n\nchoose the correct answer from the options given below\n\n(A) Both A and R are true and R is the correct explanation of A\n\n(B) Both A and R are true but R is NOT the correct explanation of A\n\n(C) A is true but R is false\n\n(D) A is false but R is true"
+     "problem": "Question 45\n\nGiven below are two statements: one is labelled as Assertion A and the other is labelled as Reason R\n\nAssertion A: A diode under reverse-biased condition provides very small current which is nearly independent of voltage until a critical limit at which the current increases drastically.\n\nReason R: Below the critical voltage limit, only majority charge carriers flow which increases drastically above critical voltage.\n\nchoose the correct answer from the options given below\n\n(A) Both A and R are true and R is the correct explanation of A\n\n(B) Both A and R are true but R is NOT the correct explanation of A\n\n(C) A is true but R is false\n\n(D) A is false but R is true"
     },
     {
      "day": 4,
@@ -2534,7 +2534,7 @@
      "number": 7,
      "paper_label": "B Tech, 5 April 2026, Shift 1",
      "title": "Question 32",
-     "problem": "Question 32\n\nGiven below are two statements: one is labelled as **Assertion A** and the other is labelled as **Reason R**\n\n**Statement I:** Change in internal energy of a system containing $n$ mole of ideal gas can be written as $\\Delta U=nC_v\\left(T_f-T_i\\right)=\\dfrac{nR}{\\gamma-1}\\left(T_f-T_i\\right)$, where $\\gamma=\\dfrac{C_p}{C_v}$, $T_i=$ initial temperature, $T_f=$ final temperature.\n\n**Statement II:** Relation between degree of freedom $f$ and $\\gamma\\ (=C_p/C_v)$ is $\\left(\\gamma=1+\\dfrac{2}{f}\\right)$\n\nChoose the correct answer from the options given below\n\n(A) Both A and R are true and R is the correct explanation of A\n\n(B) Both A and R are true but R is NOT the correct explanation of A\n\n(C) A is true but R is false\n\n(D) A is false but R is true"
+     "problem": "Question 32\n\nGiven below are two statements: one is labelled as Assertion A and the other is labelled as Reason R\n\nStatement I: Change in internal energy of a system containing $n$ mole of ideal gas can be written as $\\Delta U=nC_v\\left(T_f-T_i\\right)=\\dfrac{nR}{\\gamma-1}\\left(T_f-T_i\\right)$, where $\\gamma=\\dfrac{C_p}{C_v}$, $T_i=$ initial temperature, $T_f=$ final temperature.\n\nStatement II: Relation between degree of freedom $f$ and $\\gamma\\ (=C_p/C_v)$ is $\\left(\\gamma=1+\\dfrac{2}{f}\\right)$\n\nChoose the correct answer from the options given below\n\n(A) Both A and R are true and R is the correct explanation of A\n\n(B) Both A and R are true but R is NOT the correct explanation of A\n\n(C) A is true but R is false\n\n(D) A is false but R is true"
     },
     {
      "day": 5,
@@ -2758,7 +2758,7 @@
      "number": 14,
      "paper_label": "B Tech, 5 April 2026, Shift 2",
      "title": "Question 39",
-     "problem": "Question 39\n\nGiven below are two statements : one is labelled as **Assertion (A)** and the other is labelled as **Reason (R)**.\n\n**Assertion (A) :** The electromagnetic wave exerts pressure on the surface on which they are allowed to fall.\n\n**Reason (R) :** There is no mass associated with the electromagnetic waves.\n\nIn the light of the above statements, choose the correct answer from the options given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\n(B) Both (A) and (R) are true but (R) is **not** the correct explanation of (A)\n\n(C) (A) is true but (R) is false\n\n(D) (A) is false but (R) is true"
+     "problem": "Question 39\n\nGiven below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).\n\nAssertion (A) : The electromagnetic wave exerts pressure on the surface on which they are allowed to fall.\n\nReason (R) : There is no mass associated with the electromagnetic waves.\n\nIn the light of the above statements, choose the correct answer from the options given below :\n\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\n(B) Both (A) and (R) are true but (R) is not the correct explanation of (A)\n\n(C) (A) is true but (R) is false\n\n(D) (A) is false but (R) is true"
     },
     {
      "day": 6,
@@ -2863,7 +2863,7 @@
      "number": 4,
      "paper_label": "B Tech, 6 April 2026, Shift 1",
      "title": "Question 29",
-     "problem": "Question 29\n\nTwo blocks ($P$ and $Q$) with respectively masses $2\\ \\mathrm{kg}$ and $1.5\\ \\mathrm{kg}$ are joined by a massless thread. These blocks are mounted on a frictionless pulley which is fixed on the edge of a cube ($S$), as shown in the figure below. Block $P$ is positioned on the top surface which has no friction and block $Q$ is in contact with side-surface, having coefficient friction $\\mu$. The cube ($S$) moves towards the right with acceleration of $\\dfrac{g}{2}$, where $g$ is gravitational acceleration. During this movement the block $P$ and $Q$ remain stationary. The value of $\\mu$ is ________.\n(take $g=10\\ \\mathrm{m/s^2}$)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/jeemain-2026-7-4-fig1.png\n\n(A) $0.33$\n\n(B) $0.67$\n\n(C) $1$\n\n(D) $0.5$"
+     "problem": "Question 29\n\nTwo blocks ($P$ and $Q$) with respectively masses $2\\ \\mathrm{kg}$ and $1.5\\ \\mathrm{kg}$ are joined by a massless thread. These blocks are mounted on a frictionless pully which is fixed on the edge of a cube ($S$), as shown in the figure below. Block $P$ is positioned on the top surface which has no friction and block $Q$ is in contact with side-surface, having coefficient friction $\\mu$. The cube ($S$) moves towards the right with acceleration of $\\dfrac{g}{2}$, where $g$ is gravitational acceleration. During this movement the block $P$ and $Q$ remain stationary. The value of $\\mu$ is ________.\n(take $g=10\\ \\mathrm{m/s^2}$)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/jeemain-2026-7-4-fig1.png\n\n(A) $0.33$\n\n(B) $0.67$\n\n(C) $1$\n\n(D) $0.5$"
     },
     {
      "day": 7,

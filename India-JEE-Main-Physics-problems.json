@@ -828,7 +828,7 @@
      "number": 20,
      "paper_label": "B Tech, 3 April 2025, Shift 1",
      "title": "Question 45",
-     "problem": "Question 45\n\nChoose the correct logic circuit for the given truth table having inputs A and B.\n\n$$\\begin{array}{|c|c|c|}\n\\hline\n\\multicolumn{2}{|c|}{\\text{Inputs}} & \\text{Output}\\\\\n\\hline\nA & B & Y\\\\\n\\hline\n0 & 0 & 0\\\\\n0 & 1 & 0\\\\\n1 & 0 & 1\\\\\n1 & 1 & 1\\\\\n\\hline\n\\end{array}$$\n\nOptions (A)–(D) are shown below, in printed order (A)–(D) from top to bottom:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/jeemain-2025-5-20-fig1.png"
+     "problem": "Question 45\n\nChoose the correct logic circuit for the given truth table having inputs A and B.\n\n$$\\begin{array}{|c|c|c|}\n\\hline\n\\text{Inputs} & & \\text{Output}\\\\\n\\hline\nA & B & Y\\\\\n\\hline\n0 & 0 & 0\\\\\n0 & 1 & 0\\\\\n1 & 0 & 1\\\\\n1 & 1 & 1\\\\\n\\hline\n\\end{array}$$\n\nOptions (A)–(D) are shown below, in printed order (A)–(D) from top to bottom:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/jeemain-2025-5-20-fig1.png"
     },
     {
      "day": 5,

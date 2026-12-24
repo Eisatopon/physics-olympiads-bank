@@ -5319,7 +5319,7 @@
      "number": 10,
      "paper_label": "Paper 2",
      "title": "Question 10",
-     "problem": "Two thin wires, Wire-1 of diameter $0.650\\,\\mathrm{mm}$ and Wire-2 of unknown diameter $d$ are given. To obtain the value of $d$, the diameters of the two wires are measured with a screw gauge. The screw gauge has a pitch of $0.5\\,\\mathrm{mm}$ and there are $100$ divisions on the circular scale (CS). The smallest division on the linear scale (LS) is $0.5\\,\\mathrm{mm}$. The table shows the readings of LS and CS for the measurements. The value of $d$ (in $\\mu\\mathrm{m}$) is ____\n\n$$\\begin{array}{|l|c|c|}\\hline & \\multicolumn{2}{c|}{\\text{Readings}}\\\\\\hline & \\text{LS (mm)} & \\text{CS}\\\\\\hline \\text{Wire-1} & 0.5 & 42\\\\\\hline \\text{Wire-2} & 1.5 & 95\\\\\\hline\\end{array}$$"
+     "problem": "Two thin wires, Wire-1 of diameter $0.650\\,\\mathrm{mm}$ and Wire-2 of unknown diameter $d$ are given. To obtain the value of $d$, the diameters of the two wires are measured with a screw gauge. The screw gauge has a pitch of $0.5\\,\\mathrm{mm}$ and there are $100$ divisions on the circular scale (CS). The smallest division on the linear scale (LS) is $0.5\\,\\mathrm{mm}$. The table shows the readings of LS and CS for the measurements. The value of $d$ (in $\\mu\\mathrm{m}$) is ____\n\n$$\\begin{array}{|l|c|c|}\\hline & \\text{Readings} & \\\\\\hline & \\text{LS (mm)} & \\text{CS}\\\\\\hline \\text{Wire-1} & 0.5 & 42\\\\\\hline \\text{Wire-2} & 1.5 & 95\\\\\\hline\\end{array}$$"
     },
     {
      "day": 2,

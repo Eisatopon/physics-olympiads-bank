@@ -2402,7 +2402,7 @@
      "number": 60,
      "paper_label": "Part A1 (one correct alternative)",
      "title": "Change of angular momentum on photon emission",
-     "problem": "Question 60\n\nA stationary hydrogen atom emits a photon of wavelength $1025\\ \\mathrm{\\AA}$. Its angular momentum changes by\n\n(a) $\\dfrac{h}{\\pi}$\n\n(b) $\\dfrac{2h}{\\pi}$\n\n(c) $\\dfrac{h}{2\\pi}$\n\n(d) $\\dfrac{3h}{2\\pi}$"
+     "problem": "Question 60\n\nA stationary hydrogen atom emits a photon of wavelength $1025\\ \\mathrm{Å}$. Its angular momentum changes by\n\n(a) $\\dfrac{h}{\\pi}$\n\n(b) $\\dfrac{2h}{\\pi}$\n\n(c) $\\dfrac{h}{2\\pi}$\n\n(d) $\\dfrac{3h}{2\\pi}$"
     },
     {
      "day": 2,
@@ -3056,7 +3056,7 @@
      "number": 2,
      "paper_label": "Part A2 (one or more correct alternatives)",
      "title": "Photoelectric emission from an isolated metal sphere",
-     "problem": "Question 50\n\nIn an experimental set up to study the photoelectric effect a point source of light of power $3.2\\ \\mathrm{mW}$ is used. The source emits mono energetic photons of energy $5\\ eV$ and is located at a distance $d = 0.8\\ \\mathrm{m}$ from centre of a stationary metallic sphere of work function $W = 3.0\\ eV$. The radius of the sphere is $R = 8\\ \\mathrm{mm}$. Assume that the sphere is isolated and photo electrons are instantly swept away after emission. Also assume that the efficiency of photoelectric emission is one for every $10^6$ photons. In the present set up\n\n(a) The de Broglie wave length of fastest moving photoelectron is nearly $8.7\\ \\mathrm{\\AA}$\n\n(b) It is observed that after some time emission of photoelectrons from the surface of metal sphere is stopped, the charge on sphere just when the emission stops is $64\\pi\\epsilon_0\\times10^{-3}\\ \\mathrm{C}$\n\n(c) Time after which photo electric emission stops is nearly $111\\ \\mathrm{s}$\n\n(d) The light source emits $4\\times10^{15}$ photons per sec"
+     "problem": "Question 50\n\nIn an experimental set up to study the photoelectric effect a point source of light of power $3.2\\ \\mathrm{mW}$ is used. The source emits mono energetic photons of energy $5\\ eV$ and is located at a distance $d = 0.8\\ \\mathrm{m}$ from centre of a stationary metallic sphere of work function $W = 3.0\\ eV$. The radius of the sphere is $R = 8\\ \\mathrm{mm}$. Assume that the sphere is isolated and photo electrons are instantly swept away after emission. Also assume that the efficiency of photoelectric emission is one for every $10^6$ photons. In the present set up\n\n(a) The de Broglie wave length of fastest moving photoelectron is nearly $8.7\\ \\mathrm{Å}$\n\n(b) It is observed that after some time emission of photoelectrons from the surface of metal sphere is stopped, the charge on sphere just when the emission stops is $64\\pi\\epsilon_0\\times10^{-3}\\ \\mathrm{C}$\n\n(c) Time after which photo electric emission stops is nearly $111\\ \\mathrm{s}$\n\n(d) The light source emits $4\\times10^{15}$ photons per sec"
     },
     {
      "day": 2,

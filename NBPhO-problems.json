@@ -1,5 +1,5 @@
 {
- "competition": "Nordic-Baltic Physics Olympiad (NBPhO) — theoretical and experimental problems",
+ "competition": "Nordic-Baltic Physics Olympiad (NBPhO) — theoretical problems",
  "years": [
   {
    "year": 2003,
@@ -52,13 +52,6 @@
      "paper_label": "Theory",
      "title": "Telescope",
      "problem": "Telescope (12 points)\n\nAs it is well known, a telescope makes it possible to see the stars in daylight. Let us study the problem in more details. Consider a simplified model of the eye: a single lens with focal length $f = 4\\,\\mathrm{cm}$ and diameter $d = 3\\,\\mathrm{mm}$ creating an image on screen (retina). The model of a telescope is similar: a lens of focal length $F = 2\\,\\mathrm{m}$ and diameter $D = 20\\,\\mathrm{cm}$ creating an image in focal plane (where eg. a film can be put). In your calculations, the following quantities can be used: the density of the light energy radiated from a unit Solar surface in unit time $w_0$ (the light power surface density); the ratio of the star and Sun distances $q = 4 \\cdot 10^5$ (we assume that the star is identical to the Sun); Solar angular diameter $\\phi \\approx 9\\,\\mathrm{mrad}$. Remark: If the answer contains $w_0$ then numerical answer is not required.\n\n1) Consider a sheet of paper, the normal of which is directed towards the Sun. What is the surface density of the light power $w_1$ arriving to the sheet from the Sun?\n\n2) Find the net power $P_2$ of the light, which is focused by the telescope into the image of the star.\n\n3) Assume that blue sky is as bright as a sheet of gray paper illuminated by Sun. You may assume that in the direction, perpendicular to the sheet, the ratio of the light power scattered by the paper into a 1-steradian space angle, to the net light power arriving to the sheet, is $\\alpha \\approx 0{,}1$ (this corresponds to the dissipation of ca 70 % light energy in the gray paper). What is the surface density of the light power in the focal plane of the telescope $w_3$, due to the blue sky?\n\n4) While studying the star image, let us ignore all the effects other than diffraction. Estimate the surface density of the light power in the center of the star image $w_2$ (in the focal plane of the telescope), due to the light arriving from the star.\n\n5) Provide an expression for the ratio of the surface densities of the light powers $k$ in the middle of the star image, and in a point farther away from it.\n\n6) Is it possible to see a star in daylight using a telescope? Plain eye? Motivate yourself."
-    },
-    {
-     "day": 1,
-     "number": 8,
-     "paper_label": "Theory",
-     "title": "Experiment",
-     "problem": "Experiment (12 points)\n\nDetermination of attraction force between iron plate and a permanent magnet as a function of distance. Tools: iron plate, wooden brick, ruler, dynamometer, paper stripes.\n\nAttention! the permanent magnets are very strong, keep them far from credit cards etc. Avoid also hitting them against each other and against the iron plate, because they are fragile and can be broken.\n\n1) Determine the static and dynamic coefficients of friction between the iron plate and a paper stripe. Draw the scheme of your set-up.\n\n2) (4 points) Determine the attraction force between the iron plate and a magnet for those distances which allow direct usage of dynamometer. Draw the scheme of your set-up.\n\n3) (4 points) Determine the attraction force between the iron plate and a magnet for smaller distances. For that purpose, you can use the wooden brick sliding down an inclined plate and hitting the magnet. You do not need to study the zero-distance (direct contact of magnet and iron plate) case. Draw the scheme of your set-up. Depict all the measurement result graphically.\n\n4) Join two permanent magnets by a bridge made of a piece of iron ($a$) as shown in figure. Put a stripe of paper ($b$) on the iron plate ($c$) and put the system of magnets upon it. Determine the attraction force between the system of magnets and iron plate.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2003-8-fig1.png"
     }
    ]
   },
@@ -120,13 +113,6 @@
      "paper_label": "Theory",
      "title": "Loop of wire",
      "problem": "Loop of wire (7 pts)\n\nConsider a rectangular loop of wire with dimensions $a = 0.03\\,\\mathrm{m}$ and $b = 1.0\\,\\mathrm{m}$, one side of which is parallel to another long straight wire carrying current $I_0 = 1000\\,\\mathrm{A}$, at distance $l = 0{,}01\\,\\mathrm{m}$, see figure. The magnetic inductance of such current is plotted as a function of the distance from the wire in attached graph. The Ohmic resistance of the loop is $R = 1{,}0\\,\\Omega$, the inductance is negligible.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2004-8-fig1.png\n\n1) Calculate the magnetic flux $\\Phi$ through the loop (2 pts).\n\n2) At a certain moment of time, the current in the long wire is switched off. What is the net charge $Q$ flowing through a fixed cross-section of the wire of the loop (3 pts)?\n\n3) What is the net momentum $p$ given to the loop during the switch-off of the current (express it in terms of $Q$ and the given quantities, if you were unable to calculate $Q$) (2 pts)?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2004-8-fig2.png"
-    },
-    {
-     "day": 1,
-     "number": 9,
-     "paper_label": "Theory",
-     "title": "Experiment",
-     "problem": "Experiment (15 pts)\n\nThe black box contains a nonlinear element (active resistance) and a capacitor, connected sequentially. Find the capacitance $C$ of the capacitor (5 pts) and the $V-I$ characteristic of the nonlinear element (6 pts). Note that (a) the electrolytic capacitor accepts only one polarity of charge (indicated by the colors of the output wires of the black box); (b) the $V-I$ characteristic cannot be expected to be symmetric with respect to $I = 0$. However, you are requested to study the range $I > 0$ corresponding to the discharge of the capacitor. Tabulate your measurement data and draw appropriate graphs (4 pts). Experimental equipment: batteries, wires, multimeter, stopwatch, graphic paper."
     }
    ]
   },
@@ -181,20 +167,6 @@
      "paper_label": "Theory",
      "title": "Heat exchange",
      "problem": "Heat exchange (8 points)\n\n1) Consider a simplified model of the air ventilation system of a house using a passive heat exchanger. The exchanger consists of a metal plate of length $x$ and width $y$ and thickness $d$ dividing the air channel into two halves, one for incoming cold air, and another for outgoing warm air. Both channels have constant thickness $h$, air flow velocity is $v$ see Figure. Thermal conductance of the metal is $\\sigma$ (the heat flux through a unit area of the plate per unit time, assuming that the temperature drops by one degree per unit thickness of the plate). Specific heat capacity of the air by constant pressure is $c_p$, air density is $\\rho$ (neglect its temperature dependance). You may assume that the air is turbulently mixed in the channel, so that the incoming and outgoing air temperatures $T_{\\mathrm{in}}$ and $T_{\\mathrm{out}}$ depend only on the coordinate $x$ (the $x$-axes is taken parallel to the flow velocity), i.e. $T_{\\mathrm{in}} \\equiv T_{\\mathrm{in}}(x)$ and $T_{\\mathrm{out}} \\equiv T_{\\mathrm{out}}(x)$. Assuming that the inside and outside temperatures are $T_0$ and $T_1$, respectively, what is the temperature $T_2$ of the incoming air at the entrance to the room (4 pts)?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2005-7-fig1.png\n\n2) Attached is a plot of the heat exchange rate $P$ of the wire of an electric heater as a function of temperature (assuming the room temperature is $T_0 = 20^\\circ\\mathrm{C}$). The operating temperature of the wire is $T_1 = 800^\\circ\\mathrm{C}$. The heater is switched off; find the time after which the temperature of the wire will drop down to $T_2 = 100^\\circ\\mathrm{C}$. The heat capacitance of the wire is $C = 10\\,\\mathrm{J/K}$ (4 pts).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2005-7-fig2.png"
-    },
-    {
-     "day": 1,
-     "number": 8,
-     "paper_label": "Theory",
-     "title": "Balloon",
-     "problem": "Balloon (8 points)\n\nFind the mass of the balloon (including the gas inside it). Equipment: balloon (floats in air), digital scales, rope, measuring tape, rope fasteners, dynamometer, paper sheets for folding and rough angle measurements, $100$-g weight, thread.\n\nRemark: You may find it useful to know that if a rope is tied around a balloon so that the tension of the rope is $T$, the excess pressure inside the balloon is $\\Delta p$, the angle between the tangents of the balloon envelope near the rope is $2\\alpha$ (average over the perimeter; see Figure), and the radius of the circular loop formed by the rope is $R$, then $\\Delta p = T\\tan\\alpha/R^2$. The universal gas constant $R = 8.31\\,\\mathrm{J/K{\\cdot}mol}$, the molar mass of air $\\mu = 29\\,\\mathrm{g/mol}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2005-8-fig1.png"
-    },
-    {
-     "day": 1,
-     "number": 9,
-     "paper_label": "Theory",
-     "title": "Mechanical black box",
-     "problem": "Mechanical black box (7 points)\n\nThere is something small inside the cylindrical “black box”. Find the mass of it, as well as the friction coefficient between it and the inner surface of the box. Equipment: black box, ruler, a wooden plank, timer, scales."
     }
    ]
   },
@@ -224,13 +196,6 @@
     },
     {
      "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Electric experiment",
-     "problem": "Electric experiment (12 p)\n\nFind the capacitance of an unknown capacitor and estimate the experimental uncertainty. Equipment: red light emitting diode (LED), three resistors one of resistance $R_1 = 1.5\\,\\mathrm{k\\Omega}$ one of resistance $R_2 = 6.2\\,\\mathrm{k\\Omega}$, and one of unknown resistance; a battery of unknown electromotive force (internal resistance is smaller than $500\\,\\Omega$), wires, timer, unknown capacitor.\n\nRemarks: below is provided a typical $V-I$ curve of a LED; during this experiment, the $V-I$ curve of the LED can be approximated with that of an ideal diode, cf. graph. The value of the opening voltage $U_c$ of the LED is not known. When there is a non-zero current through the LED, it emits light.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2006-4-fig1.png\n\nIf a capacitor of capacitance $C$ and resistor of resistance $R$ are connected in series to an electromotive force $E$ then the capacitors voltage will approach exponentially its asymptotic value: $U = E \\pm U_0 e^{-t/RC}$."
-    },
-    {
-     "day": 1,
      "number": 5,
      "paper_label": "Theory",
      "title": "Empty bag",
@@ -249,13 +214,6 @@
      "paper_label": "Theory",
      "title": "Mass-spectrometer",
      "problem": "Mass-spectrometer(9 p)\n\nIn the figure below, a simplified scheme of a mass-spectrometer is given. It is a device for measuring the masses of molecules. The substance under investigation is ionised by heating up to a temperature $T$ on a hot filament (molecules undergo a single-electron ionisation). The ions are accelerated using voltage $U$. At first, let us neglect the thermal energy of the ions ($eU \\gg kT$, where $e$ is elementary charge and $k$— the Boltzmann's constant). A narrow beam of accelerated ions enters a region with magnetic field. For the sake of simplicity, let us assume that the region has a rectangular shape, and the magnetic field is homogeneous inside it. The magnetic fields deflects the ions and depending on their mass, they may hit the detector. Let us assume that those ions which hit the centre of the detector enter and exit the region with magnetic field perpendicularly with its boundary, and the distance between the entry and exit points is $l$ (see figure)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2006-7-fig1.png\n\n1) Express the mass $M$ of those ions which hit the centre of the detector via the quantities $B$, $l$, $U$ and $e$.\n\n2) The entrance to the detector is a circle with radius $r$ ($r \\ll l$). Because of the finite size of the detector entrance, ions within a mass range from $M - \\Delta M$ to $M + \\Delta M$ will enter the detector; find the range width $\\Delta M$.\n\n3) Under the assumptions of the previous question, what is the width of the range of the exit angles $\\Delta\\varphi$ of those ions which can still hit the detector?\n\n4) Now let us assume that $r$ is negligibly small, but we cannot neglect the thermal effects (still $eU \\gg kT$). Due to difference in energies, the detector can be hit by ions of different masses, within the range from $M - \\delta M$ to $M + \\delta M$. What is the resolving power $\\delta M$ of the mass-spectrometer?"
-    },
-    {
-     "day": 1,
-     "number": 8,
-     "paper_label": "Theory",
-     "title": "Optics experiment",
-     "problem": "Optics experiment (10 p)\n\nEquipment: a cylindrical bottle filled with water and having a millimetre scale across half of its perimeter (seen when looking through the bottle); measuring tape.\n\n1) Determine, how long arc of the bottle's measuring scale could be seen simultaneously if looking at it through the bottle from a very distant point (much larger than the bottle's diameter), assuming that the observation point lies at the height of the millimetre scale.\n\n2) Using the results of the previous experiment determine the angular radius of a rainbow (the angle between a ray coming to the observer's eye from a rainbow, and the axis of the cone formed by other such rays).\n\nRemark: Rainbow is formed due to those rays which enter a spherical water droplet, reflect once from its surface internally, and exit the droplet after second refraction. Note that the internal reflection is only partial, and not total, see figure. The exit angle $\\alpha$ has a maximum as a function of the impact parameter $b$; the angular radius of the rainbow equals to the maximal exit angle [indeed, if light of intensity $I_0$ falls onto the droplet with all possible impact parameters $b < r$, the light energy per impact parameter range $\\Delta b$ is $2I_0\\pi b\\Delta b$; hence, the energy per exit angle interval $\\Delta\\alpha$ is $\\Delta I/\\Delta\\alpha = 2I_0\\pi b\\Delta b//\\Delta\\alpha = 2I_0\\pi b(d\\alpha/db)^{-1}$, which diverges near the maximum of the function $\\alpha(b)$.]\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2006-8-fig1.png"
     }
    ]
   },
@@ -285,13 +243,6 @@
     },
     {
      "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Coefficient of friction",
-     "problem": "Coefficient of friction (12 pts)\n\nEquipment: a wooden brick, a spherical ball, board and ruler (the mass ration of the brick and ball is provided).\n\n1) Determine the static coefficient of friction between the board and the brick.\n\n2) Determine the static coefficient of friction between the ball and the brick."
-    },
-    {
-     "day": 1,
      "number": 5,
      "paper_label": "Theory",
      "title": "Rotating disk",
@@ -310,13 +261,6 @@
      "paper_label": "Theory",
      "title": "To the Mars",
      "problem": "To the Mars (10 pts)\n\nIn this problem, we study a project for flying to Mars. At the first stage, the space ship switches on the rocket engines and obtains an initial velocity $v_0$. You may assume that during the first stage, the height of the space ship (from the surface of the Earth) remains much smaller than the radius of the Earth $R_0 = 6400\\,\\mathrm{km}$. At the second stage, the space ship performs a ballistic motion in the gravity field of the Earth: upon achieving a height, which is much larger than the radius of the Earth $R_0$, but much smaller than the orbital radius of the Earth, $R_e = 1.5\\cdot10^{8}\\,\\mathrm{km}$.\n\n1) Find the relationship between the residual velocity $v_1$ (with respect to the Earth) at the end of the second stage, and the quantities $v_0$, $R_0$, and the free fall acceleration at the surface of the Earth $g$ (for the subsequent questions you may use the numeric value $g \\approx 9.8\\,\\mathrm{m/s^2}$).\n\nAt the third stage, the space ship performs a ballistic motion in the gravity field of the Sun, up to reaching an immediate neighborhood of the Mars. The trajectory is chosen by minimizing the residual launch velocity $v_1$ (required for achieving the Mars).\n\n2) Sketch the trajectory.\n\n3) Find the flight time $T$. You may use the following numeric data: the orbital velocity of the Earth $v_e = 30\\,\\mathrm{km/s}$, orbital radius of the Mars $R_m = 2.3\\cdot10^{8}\\,\\mathrm{km}$.\n\n4) Find the previously considered launch velocity $v_0$ and the terminal (i.e. at the end of the third stage) velocity $v_t$ of the space ship with respect to the Mars.\n\n5) The required mass of the fuel $M$ can be found from the formula $v = u\\ln[(M + m)/m]$, where $u$ is the speed of the gas at the outlet of the engine (with respect to the space ship), and $m$ is the useful mass of the ship (when all the fuel is exhausted). You may assume $m \\ll M$ and use the numerical value $u = 1\\,\\mathrm{km/s}$. Find, how much more fuel is needed for the Mars flight, as compared to simply escaping the Earth gravity field, if the useful space ship mass is equal in both cases."
-    },
-    {
-     "day": 1,
-     "number": 8,
-     "paper_label": "Theory",
-     "title": "Laser",
-     "problem": "Laser (12 pts)\n\nApparatus: Laser (wavelength $\\lambda = 650\\,\\mathrm{nm}$), ruler, stand, a strip of reflecting material, a sheet of paper with a circular hole (in your pack of paper sheets), pencil. Note that the reflecting material provided to you is coated with a layer of densely packed tiny glass spheres of equal diameter.\n\n1) Describe the position and geometry of the diffraction pattern, which can be observed, when the laser beam falls onto the strip; use different incidence angles.\n\n2) Provide a qualitative (approximate) explanation for the observed phenomenon.\n\n3) Estimate the diameter of these glass spheres."
     }
    ]
   },
@@ -353,13 +297,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Ball",
-     "problem": "Ball (9 points)\n\nEquipment: ruler, a glass ball, sheet of paper, marker. Find the coefficient of friction between the glass ball and the ruler. Estimate the uncertainty of you result."
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Rectifier",
@@ -385,13 +322,6 @@
      "paper_label": "Theory",
      "title": "Asteroid",
      "problem": "Asteroid (7 points)\n\nIt is believed that the impacts of the Earth with asteroids have played an important role in the history of Earth. In this problem, you are required to study such an impact. As an example, let us use the orbital data of the Apollo asteroid. Its perihelion is $0.65\\ \\mathrm{AU}$, i.e. its closest distance from the Sun is $r_1 = \\beta R$, where $\\beta = 0.65$ and $R$ denotes the radius of the Earth's orbit; its aphelion is $2.3\\ \\mathrm{AU}$, i.e. its farthest distance from the Sun is $r_2 = \\alpha R$, where $\\alpha = 2.3$. In your calculations, you may use the orbital velocity of Earth, $v_0 = 30\\,\\mathrm{km/h}$, Earth radius $R_0 = 6400\\,\\mathrm{km}$, and the free fall acceleration at the Earth's surface, $g = 9.8\\,\\mathrm{m/s^2}$. You may also use the formula $E = -GmM/2a$, expressing the total energy of a body of mass $m$, which moves along an elliptic orbit of longer semiaxis $a$, in the gravity field of a much heavier body of mass $M$. You may assume that the orbital planes of the Earth and of the asteroid coincide, and that they rotate in the same direction around the Sun.\n\n1) Find the velocity $v$ of the asteroid in the vicinity of the Earth, in the Sun's system of reference, neglecting the effect of Earth's attraction.\n\n2) Find the radial and tangential components $v_r$ and $v_t$ of that velocity (i.e. the components, respectively parallel and perpendicular to the vector, drawn from the centre of the Sun to current position of the asteroid).\n\n3) Find the same velocity components $u_r$ and $u_t$ in the Earth's system of reference.\n\n4) Find the velocity of the asteroid $w$, immediately before entering the Earth's atmosphere (at the height $h = 100\\,\\mathrm{km}$ from the Earth's surface)."
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Glass plate",
-     "problem": "Glass plate (10 points)\n\nEquipment: Laser ($\\lambda = 650\\,\\mathrm{nm}$), thin glass plate, lens, ruler. NB! glass plate is fixed to a stand; avoid touching the glass itself (because its edges are sharp, and because it can break easily).\n\nFind the thickness of the plate and estimate the uncertainty of the result. Draw the scheme of your experimental setup."
     }
    ]
   },
@@ -418,27 +348,6 @@
      "paper_label": "Theory",
      "title": "Ball",
      "problem": "Ball (8 points)\n\nA homogeneous ball of radius $R$ and mass $m$ is thrown horizontally onto a table at the moment of time $t = 0$. Its initial velocity before contact is purely horizontal and equal to $v$; it is non-rotating. Coefficient of kinetic friction between the table and the ball is $\\mu$.\n\ni) Find the moment of time $t$, when the ball stops sliding, i.e. starts rolling without sliding.\n\nii) Calculate the angular velocity of the ball $\\omega_*$ and its total mechanical energy $E_*$ at the moment when it stops sliding. In the case of a hollow sphere, would the energy $E_*$ be larger or smaller than in the case of a homogeneous ball?\n\niii) Now, assume that the horizontal surface is treated so that the coefficient of kinetic friction depends on the horizontal coordinate $x$ as $\\mu = a + b\\cos x$ (with $a > b$). Find the expression for the terminal mechanical energy $E'_*$ in this new case.\n\niv) Now, let us return to the case of constant kinetic friction coefficient $\\mu$. However, let us assume that the surface is not perfectly rigid (e.g. covered by a felt cloth). This gives rise to a second friction force — the rolling friction force $F_r = \\mu_r mg$. Unlike the kinetic friction force, it is not tangential to the touching point of the ball and the surface. Instead, it can be interpreted as the horizontal component of the surface reaction force (the entire reaction force is, of course, normal to the surface), see Fig. Find the expression for the terminal mechanical energy $E''_*$ in this case. What is the most important (qualitative) difference between the expressions for $E_*$ and $E''_*$?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2009-3-fig1.png\n\nHint: The moment of inertia of a ball is $I = \\frac{2}{5}MR^2$."
-    },
-    {
-     "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (9 points)\n\nEquipment: electrical black box with three outlets, battery, voltmeter.\n\nIt is known that inside the black box, there are three resistors (connected with wires in an unknown manner), the smallest of which is $R_1 = 100\\,\\Omega$. Find the value of the largest resistor $R_3$. What can be said about the middle-valued resistor $R_2$? Estimate the uncertainties of your results."
-    },
-    {
-     "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Pencil",
-     "problem": "Pencil (6 points)\n\nEquipment: pencil, paper, ruler.\n\nDetermine the coefficient of friction of the pencil's graphite core against the paper. Estimate the uncertainty."
-    },
-    {
-     "day": 1,
-     "number": 6,
-     "paper_label": "Theory",
-     "title": "Spring",
-     "problem": "Spring (7 points)\n\nEquipment: helical spring of known mass $m = 19 \\pm 0.5\\,\\mathrm{g}$, measuring tape, a load of unknown mass.\n\nDetermine the mass of the load. Estimate the uncertainty."
     },
     {
      "day": 1,
@@ -503,13 +412,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Elastic thread",
-     "problem": "Elastic thread (10 points)\n\nEquipment: ruler, tape, an elastic thread, a wooden rod, marker, a known weight.\n\nThe purpose of this problem is to study the elastic properties of an elastic thread for large relative deformations $\\varepsilon = (l - l_0)/l_0$, where $l_0$ and $l$ are the lengths in initial and stretched states, respectively. If the Hook's law were valid, the ratio $F/\\varepsilon$ of the elastic force $F$ and $\\varepsilon$ would be constant: $F/\\varepsilon = SE$, where $S$ is the cross-section area of the thread and $E$ — the Young modulus of the thread material.\n\ni) Collect the data needed to plot the ratio $F/\\varepsilon$ as a function $\\varepsilon$, up to $\\varepsilon \\approx 4$. Plot the appropriate graph, and indicate the uncertainties.\n\nii) By making assumption that the Young modulus $E = F/S\\varepsilon$ remains constant, study, how does the volume of the thread depend on $\\varepsilon$. Plot the appropriate graph."
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Charges in B",
@@ -542,13 +444,6 @@
      "paper_label": "Theory",
      "title": "Ice-rally",
      "problem": "Ice-rally (7 points)\n\nThe car accelerates on a slippery ground so that the wheels are always at the limit of slipping (e.g. via using an electronic traction control). Such an acceleration would result in the velocity vs time graph as given in the Figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2010-10-fig1.png\n\ni) (2 pt) What is the coefficient of friction, assuming a four-wheel drive?\n\nBecause of a manual gear change, there is time period of $\\tau_1 = 0.5\\,\\mathrm{s}$, during which there is no driving force (so that the car decelerates due to air friction). Except for that period, the acceleration follows the law given by the graph. As a result, the terminal velocity $v_t = 40\\,\\mathrm{m/s}$ is reached $\\tau_2 = 1.0\\,\\mathrm{s}$ later than it would have been reached, if there were no delay caused by the gear change. Upon reaching the terminal velocity, the car continues moving at constant speed. In your calculations, you can assume that the air friction was constant during the gear change period.\n\nii) (2,5 pt) At which speed the gear was changed?\n\niii) (2,5 pt) How many meters shorter distance will be covered during the first 100 seconds, as compared to ideal acceleration (i.e. without the delay due to the gear change)?"
-    },
-    {
-     "day": 1,
-     "number": 11,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (10 points)\n\nEquipment: a black box, multimeter, battery, timer (on the screen).\n\nDetermine the electrical scheme inside the black box, and the values of all the resistors inside it. Estimate the characteristics of other electrical components. It is known that apart from the wires, the total number of components is three."
     }
    ]
   },
@@ -578,13 +473,6 @@
     },
     {
      "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (10 points)\n\nEquipment: a black box with three terminals, voltmeter, timer. Inside the black box, there are two capacitors and a battery, connected as shown in Figure. The capacitance $C_1 = (3400 \\pm 400)\\,\\mathrm{\\mu F}$; you are asked to determine the capacitance $C_2$ and estimate the ucertainty. Remark: the terminal “+” is a wire, long enough to be conected to either terminal “A” or terminal “B”.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2011-4-fig1.png"
-    },
-    {
-     "day": 1,
      "number": 5,
      "paper_label": "Theory",
      "title": "Plutonium decay",
@@ -610,13 +498,6 @@
      "paper_label": "Theory",
      "title": "Heat sink",
      "problem": "Heat sink (6 points)\n\nConsider a heat sink in the form of a copper plate of a constant thickness (much smaller than the diameter $d$ of the plate). An electronic component is fixed to the plate, and a temperature sensor is fixed to the plate at some distance from that compnent. You may assume that the heat flux (i.e. power per unit area) from the plate to the surrounding air is proportional to the difference of the plate temperature at the given point (the coefficient of proportionality is constant over the entire plate, including the site of the electronic component).\n\ni) (2 pts) The electronic component has been dissipating energy with a constant power of $P = 35\\,\\mathrm{W}$ for a long time, and the average plate temperature has stabilized at the value $T_0 = 49\\,^\\circ\\mathrm{C}$. Now, the component is switched off, and the average plate temperature starts dropping; it takes $\\tau = 10\\,\\mathrm{s}$ to reach the value $T_1 = 48\\,^\\circ\\mathrm{C}$. Determine the heat capacity $C$ (units $\\mathrm{J/^\\circ C}$) of the plate. The capacities of the electronic component and the temperature sensor are negligible.\n\nii) (4 pts) Now, the electronic component has been switched off for a long time; at the moment $t = 0$, a certain amount of heat $Q$ is dissipated at it during a very short time. In the Figure and Table, the temperature is given as a function of time, as recorded by the sensor. Determine the dissipated heat amount $Q$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2011-8-fig1.png\n\n$$\\begin{array}{c||c|c|c|c|c|c} t\\ (\\mathrm{s}) & 0 & 20 & 30 & 100 & 200 & 300 \\\\ \\hline T\\ (^\\circ\\mathrm{C}) & 20.0 & 20.0 & 20.4 & 32.9 & 41.6 & 42.2 \\\\ \\hline t\\ (\\mathrm{s}) & 400 & 600 & 800 & 1000 & 1200 & 1400 \\\\ \\hline T\\ (^\\circ\\mathrm{C}) & 39.9 & 33.4 & 27.9 & 24.4 & 22.3 & 21.2 \\end{array}$$"
-    },
-    {
-     "day": 1,
-     "number": 9,
-     "paper_label": "Theory",
-     "title": "Coefficient of refraction",
-     "problem": "Coefficient of refraction (10 points)\n\nEquipment: A thick glass plate having the shape of a half-cylinder, a glass prism, a container with an unknown liquid, a laser pointer, graph paper, ruler.\n\ni) (5 pts) Determine the coefficient of refraction of the half-cylindrical glass plate and estimate the uncertainty of the result.\n\nii) (5 pts) Determine the coefficient of refraction of the liquid and estimate the uncertainty of the result."
     }
    ]
   },
@@ -653,13 +534,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Diffraction grating",
-     "problem": "Diffraction grating (7 points)\n\nDetermine the pitch (the distance between the neighbouring lines) of the reflecting diffraction grating; estimate the uncertainty of the result. Equipment: a reflecting diffraction grating, green laser ($\\lambda = 532\\,\\mathrm{nm}$), ruler, a stand for holding the laser."
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Uranium decay",
@@ -685,13 +559,6 @@
      "paper_label": "Theory",
      "title": "Power lines",
      "problem": "Power lines (7 points)\n\ni. (2 pts) Consider a rope of linear density $\\sigma$ (mass per unit length), which is stretched so as to maintain a mechanical tension $T$ in the rope. Show that along such a rope, perturbations (eg. waves) will travel with the speed $k\\sqrt{T/\\sigma}$, and find the coefficient $k$.\n\nii. (2 pts) Now, consider a power line between two poles, the distance between of which is $L$; the linear density of the wire is $\\sigma$, and the middle point of the wire hangs below the horizontal level at which the wire is fixed to the poles by a distance $d$. Find the tension $T$ in the wires assuming that $d \\ll L$. Hint: make use of the torque balance for a half of the wire.\n\niii. (3 pts) Find the lowest frequency $f_0$ of free oscillations of such a power line (the amplitude of the oscillations is so small that the tension in the wire remains essentially constant)."
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (8 points)\n\nDetermine the electric circuit inside the black box. It is known that apart from the wires and two resistors, the electric circuit includes four components. Equipment: black box with four output leads, a piece of wire."
     }
    ]
   },
@@ -728,13 +595,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Friction of a String",
-     "problem": "Friction of a String (8 points)\n\nMeasure the dynamic coefficient of friction $\\mu_1$ between the ballpoint pen and the string. Estimate the uncertainty. It might help that the dynamic coefficient of friction between the pencil and the same string was measured beforehand and $\\mu_2 = 0.20 \\pm 0.01$ was obtained.\n\nEquipment: dynamometer, string, ballpoint pen, pencil and weight."
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Sphere and Cylinder",
@@ -760,13 +620,6 @@
      "paper_label": "Theory",
      "title": "Glass Cylinder",
      "problem": "Glass Cylinder (7 points)\n\nIn the following figure, there is a half-cylinder, made of glass and put on a paper with stripes (the inter-stripe distance is everywhere the same). Find the coefficient of refraction of the glass.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2013-9-fig1.jpg"
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Resistive Heating",
-     "problem": "Resistive Heating (8 points)\n\nMeasure the resistor. You are not asked to estimate the uncertainty.\n\nEquipment: resistor, voltage source (batteries), ammeter, calorimeter, thermometer, stopwatch.\n\nThe calorimeter has $V = 0.80\\,\\mathrm{dl}$ of water and $m_a = 27\\,\\mathrm{g}$ of aluminum, specific heat capacity of water $c_w = 4.2\\,\\mathrm{J/(K\\cdot g)}$ and of aluminum $c_a = 0.90\\,\\mathrm{J/(K\\cdot g)}$. Internal resistance of the batteries will vary. Your set of batteries may become depleted, spares are available."
     }
    ]
   },
@@ -803,13 +656,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Planck's Constant",
-     "problem": "Planck's Constant (8 points)\n\nIn a simplistic model, light emitting diodes can be considered to only pass current when lit, and then they have a constant voltage drop $V_t = \\frac{E}{e}$ across them. $E = hf$ is the energy of the light quanta emitted and $e = 1.60 \\times 10^{-19}\\,\\mathrm{C}$ is the elementary charge. Speed of light in vacuum $c = 3.00 \\times 10^{8}\\,\\mathrm{m/s}$.\n\nYou have a assorted light emitting diodes numbered 1–6, each with a $R = 680\\,\\Omega$ series resistor. From the datasheets it is known for the peak wavelengths of the diodes to be $940\\,\\mathrm{nm}$, $620\\,\\mathrm{nm}$, $590\\,\\mathrm{nm}$, $525\\,\\mathrm{nm}$, $470\\,\\mathrm{nm}$, and $450\\,\\mathrm{nm}$.\n\ni) (2 points) Find out which wavelength corresponds to which diode.\n\nii) (4 points) Measure the Planck's constant $h$ that corresponds to our simplistic model. This does not have to correspond to real Planck's constant.\n\niii) (2 points) Estimate the uncertainty.\n\nEquipment: voltage source (batteries) with an unknown voltage, ammeter, assorted light emitting diodes with series resistor. Take care not to short the battery with the ammeter. You may ignore the internal resistances of the batteries and the ammeter."
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Running on Ice",
@@ -835,13 +681,6 @@
      "paper_label": "Theory",
      "title": "Thermal Acceleration",
      "problem": "Thermal Acceleration (9 points)\n\nConsider a cube of side length $a = 1\\,\\mathrm{cm}$, made of aluminium (density $\\rho = 2.7\\,\\mathrm{g/cm^3}$, molar mass $M_A = 23\\,\\mathrm{g/mol}$). The heat capacitance of one mole of aluminium is given as a function of temperature in the graph below. The speed of light $c = 3\\times10^{8}\\,\\mathrm{m/s}$, universal gas constant $R = 8.31\\,\\mathrm{J/(kg\\cdot K)}$. The initial temperature of the cube is $T_0 = 300\\,\\mathrm{K}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2014-9-fig1.png\n\ni) (1 point) What is the total heat energy of such a cube at the initial temperature $T_0$?\n\nii) (3 points) Now, the cube has 5 faces painted in white (reflects all relevant wavelengths) and one face painted in black (absorbs all these waves). The cube is surrounded by vacuum at a very low temperature (near absolute zero); there is no gravity field. Initially, the cube is at rest; as it cools down due to heat radiation, it starts slowly moving. Estimate its terminal speed $v_1$.\n\niii) (2 points) At very low temperatures, the heat capacitance of aluminium is proportional to $T^3$, where $T$ is its temperature. Which functional dependance $f(t)$ describes the temperature as a function of time [$T = A\\cdot f(Bt)$, where $A$ and $B$ are constants] for such very low temperatures under the assumptions of the previous question?\n\niv) (3 points) Now, the cube has 5 faces covered with a thermal insulation layer (you may neglect heat transfer through these faces). One face is left uncovered. The cube is surrounded by hydrogen atmosphere at a very low temperature (molar mass of hydrogen molecules $M_H = 2\\,\\mathrm{g/mol}$). The cube starts cooling down due to heat transfer to the surrounding gas; you may neglect the heat radiation. Initially, the cube is at rest; as it cools down, it starts slowly moving. Estimate the order of magnitude of its terminal speed $v_2$. Assume that the surrounding gas is sparse, so that the mean free path of the molecules is much larger than $a$. Assume that $v_2 \\ll c_s$ where $c_s$ is the speed sound in the atmosphere surrounding the cube."
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Young's Modulus of Rubber",
-     "problem": "Young's Modulus of Rubber (12 points)\n\nThe linear Hooke's law for a rope made from an elastic material is supposed to held for small relative deformations $\\varepsilon = x/L$ (which is also called “strain”), where $L$ is the undeformed length of the rope, and $x$ is the deformation. Once $\\varepsilon$ becomes too large, the force-deformation relationship $F = kx$ is no longer linear; what is “too large” depends on the material. For very elastic materials which can reach relative deformations considerably large than one, it may happen that the linear Hooke's law with a constant stiffness $k$ fails, but if we take into account the change of the cross-sectional area $S$ of the rope with $k = ES/L$, where $E$ is the Young's modulus of the elastic material, such a non-linear Hooke's law remains valid. In that case we can say that there is still a linear stress-strain relationship $\\sigma = E \\cdot \\varepsilon$, where the stress $\\sigma = F/S$.\n\ni) (7 points) Measure the relationship between the stress $\\sigma$ and strain $\\varepsilon$ in a rubber string and plot it.\n\nii) (5 points) From your plot determine the Young's modulus $E$ with its uncertainty, and the maximum strain $\\varepsilon_m$ until which it applies.\n\nNote: the diameter of the thread is to be measured using the diffraction of laser light.\n\nEquipment: rubber thread, stand, measuring tape, 15 hex nuts with a known mass, a plastic bag for hanging a set of nuts to the thread, a green laser ($\\lambda = 532\\,\\mathrm{nm}$), a screen.\n\nWARNING: AVOID LOOKING INTO A LASER BEAM, THIS MAY DAMAGE YOUR EYES!"
     }
    ]
   },
@@ -878,13 +717,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Radiator",
-     "problem": "Radiator (8 points) — M. Heidelberg\n\nMeasure the heat transfer coefficient $h$ between the environment and an aluminium profile. $h = \\frac{p}{T-T_0}$, where $p$ is the heat flux from the aluminium profile to air per unit of length; $T$ and $T_0$ are the temperatures of aluminium and the environment, respectively. For measurements, keep the aluminium profile flat on your table surface, to limit nonlinear effects from turbulence. Thermal conductivity of aluminium is $k = 205\\,\\mathrm{W/(K{\\cdot}m)}$ and the cross-section of the profile is $A = 36\\,\\mathrm{mm^2}$.\n\nHint: to describe the stationary temperature distribution along the profile we can derive a one-dimensional Helmholtz equation $T''(x) = \\frac{h(T(x)-T_0)}{kA}$, the general solution of which is\n\n$$T(x) = T_0 + C_1 e^{x\\sqrt{\\frac{h}{kA}}} + C_2 e^{-x\\sqrt{\\frac{h}{kA}}},$$\n\nwhere $C_1$ and $C_2$ are integration constants.\n\nEquipment: Aluminium profile, wire (for heating), DC power source, infrared thermometer, ruler.\n\nKeep the temperature of the wire below $150\\,^\\circ\\mathrm{C}$ as both the wire insulation and the table surface will start to emit smoke after that point!"
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Two balls",
@@ -910,13 +742,6 @@
      "paper_label": "Theory",
      "title": "Solenoids",
      "problem": "Solenoids (8 points) — S. Ainsaar\n\nA tightly-wound rigid solenoid coil has been partly inserted into another. They are connected to a constant current source so that the same current $I$ flows through them; both generate a magnetic field in the same direction. The solenoids have $N$ turns both, their length is $l$, their cross-sectional areas are $A_1$ and $A_2$. It may be assumed that $A_1, A_2 \\ll l^2$. You may find it useful to know that the magnetic field at the centre of one solenoid taken separately is $B = \\mu_0 IN/l$, where $\\mu_0$ is the permeability of vacuum.\n\ni) (2 points) The centres of the coils are at a distance $x < l$ along their common axis $[A_1, A_2 \\ll (x-l)^2, x^2]$. Find the total energy $E_m$ of the magnetic field in the system.\n\nii) (4 points) Find the electromotive forces $\\mathcal{E}_1$ and $\\mathcal{E}_2$ generated on the coils when one is pulled out with a speed $v$.\n\niii) (2 points) Find the force $F$ needed to pull one coil outwards."
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Vapour pressure",
-     "problem": "Vapour pressure (8 points) — J. Kalda, M. Heidelberg, E. Uustalu\n\nMeasure the room temperature saturated vapour pressure of the unknown fluid in the syringe. The volume of the bottle is $V = 0.50\\,\\ell$, the inner diameter of the pipe is $d = 6.0\\,\\mathrm{mm}$. Current air pressure $p_0$ and room temperature $T_0$ are written on the blackboard. There is no need to repeat the measurement after a successful attempt as getting the bottle free from vapours is time consuming. Estimate the uncertainty of the result.\n\nEquipment: syringe with an unknown fluid, syringe with water, bottle, flexible pipe, ruler, plug, stand, tape."
     }
    ]
   },
@@ -953,13 +778,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Candy wrapper",
-     "problem": "Candy wrapper (6 points) — Eero Uustalu\n\nMeasure the thickness $d$ of the candy wrapper, estimate the uncertainty.\n\nEquipment: Candy, two hexagonal pencils, rubber bands, green $\\lambda = 532\\,\\mathrm{nm}$ laser, measuring tape, screen, stand.\n\nWarning: do not look into the laser beam and do not direct it to the eyes of others!"
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Charge on a ring",
@@ -985,13 +803,6 @@
      "paper_label": "Theory",
      "title": "Deflection on falling",
      "problem": "Deflection on falling (8 points) — Mihkel Kree\n\nImagine a vertical mine shaft of height $h = 100\\,\\mathrm{m}$ at the equator. Consider a free falling steel ball, released from the top of the shaft, and let us neglect the air drag (friction). Not surprisingly, due to the rotation of the Earth, the ball will reach the bottom of the shaft at a point which is slightly different from the point of the vertical projection of the release location. Let us denote the distance between these points by $\\Delta x$. (Historical note: the correct expression for $\\Delta x$ was first calculated independently by Laplace and Gauss in 1803.)\n\ni) (1 point) Calculate the velocity difference $\\Delta v$ of the top of the shaft and the bottom of the shaft as seen in an absolute, non-rotating frame of reference.\n\nii) (1 point) Neglecting the rotation of the Earth, but assuming that the steel ball is released with an initial horizontal velocity $\\Delta v$ as seen from the bottom of the shaft, calculate the horizontal displacement $\\Delta x_0$ of the steel ball by the time it reaches the bottom.\n\nObviously, the answer found in ii) is not physically correct, because we neglected the rotation of the Earth and, correspondingly, the Coriolis force. Luckily, the correct expression can still be found without integrating the Coriolis force (although Laplace and Gauss did it).\n\niii) (6 points) Considering the falling steel ball being on a Keplerian orbit and taking into account the curvature of the Earth, find the true value of the horizontal displacement $\\Delta x$. Hint: use appropriate approximations for small values and note that the small segment of ellipse corresponding to the fall of the steel ball can still be approximated as a parabola."
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (10 points) — Mihkel Heidelberg and Jaan Kalda\n\nThe black box has three terminal wires: “blue”, “black” and “white”, and contains two resistors with resistances $R_1 < R_2 < 1\\,\\mathrm{k\\Omega}$ and a single Zener diode in some arrangement. In the voltage ranges we are using, the Zener diode behaves as a regular diode — conducts current well when voltage is applied in the forward direction, and conducts little when voltage is applied in the reverse direction. We are using a Zener diode, because it has a higher leakage current of up to $1\\,\\mathrm{mA}$ when voltage is applied in reverse direction. You may neglect the internal resistance of the voltmeter in all ranges and of the ammeter in the $40\\,\\mathrm{mA}$ and $400\\,\\mathrm{mA}$ ranges. The internal resistance of the ammeter in the $400\\,\\mathrm{\\mu A}$ and $4000\\,\\mathrm{\\mu A}$ ranges is $R_A = 100\\,\\Omega$.\n\ni) (2 points) Draw the electrical circuit that is inside the black box. Motivate your solution with measurements.\n\nii) (4 points) Measure the resistances $R_1$ and $R_2$, estimate the uncertainties.\n\niii) (4 points) Measure and draw the current-voltage curve of the Zener diode in the black box, use as many different datapoints as possible.\n\nEquipment: Black box, DC voltage source, multimeter.\n\nDo not anger Eero by shorting the voltage source with the ammeter, you will blow the fuse."
     }
    ]
   },
@@ -1028,13 +839,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Virtual mass",
-     "problem": "Virtual mass (10 points) — Jaan Kalda\n\nWhen a body moves in a fluid, the effective inertial mass appears to be larger than the mass of the body itself, because to accelerate the body some of the fluid needs to be accelerated as well. This increase is called added mass or virtual mass. Measure the amount of virtual mass $m_v$ that is added to the ball as it moves through water. The diameter of the ball is $d = 72.0\\,\\mathrm{mm}$. You don’t have to calculate the uncertainty of your results, however the accuracy of your methods and results is important and will be graded.\n\nEquipment: Ball fixed to a spring, stand, stopwatch, ruler, container with water."
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Loop",
@@ -1060,13 +864,6 @@
      "paper_label": "Theory",
      "title": "Spacecraft pressure",
      "problem": "Spacecraft pressure (6 points) — Johan Runeson\n\nConsider a spacecraft shaped as a homogeneous pipe, which is closed at both ends. The spacecraft is rotating around its center of mass with angular velocity $\\omega$, around an axis perpendicular to the pipe, in order to simulate gravity. The spacecraft is filled with air of molar mass $\\mu$, which has pressure $p_0$ at the rotation axis. The diameter of the spacecraft is much smaller than its length. Added during the competition: the temperature is $T$.\n\ni) (4 points) Calculate the pressure $p$ as a function of the distance $r$ from the rotation axis.\n\nii) (2 points) As a comparison, consider a (non-rotating) tower in a constant gravitational field of strength $g$, filled with the same gas. If the ground level pressure is $p_0$, what is the pressure $p$ as a function of height $h$ above the ground in such a tower?"
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (10 points) — Jaan Kalda, Siim Ainsaar\n\nIn a black box with three terminals (A, B and C) there is a resistor (resistance $R_1$), a capacitor (capacitance $C$), and a series connection of a battery (electromotive force $\\mathcal{E}$) with another resistor ($R_2$).\n\ni) (3 points) Determine the circuit diagram of the black box.\n\nii) (7 points) Measure the electromotive force of the battery, the resistances of the resistors, and the capacitance of the capacitor. Estimate the uncertainties. Always indicate the circuit diagram and the multimeter settings you used for the measurements!\n\nEquipment: black box, multimeter, stopwatch, wires, graph paper."
     }
    ]
   },
@@ -1096,13 +893,6 @@
     },
     {
      "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Fresnel prism",
-     "problem": "Fresnel prism (12 points) — Eero Uustalu and Jaan Kalda\n\nEquipment: a sheet of Fresnel prism, a sheet with purple and magenta stripes (see separate sheet), a piece of cardboard paper (can be used as a screen), ruler, measuring tape, stand, green laser ($\\lambda_0 = 532\\,\\mathrm{nm}$). NB! Avoid looking into direct or reflected laser light, it my damage your eyes! The intensity maximum for the scattered light from magenta stripes is $\\lambda_m = 630\\,\\mathrm{nm}$, and from cyan stripes — $\\lambda_c = 495\\,\\mathrm{nm}$.\n\nFresnel prism is a transparent sheet with a periodic array of stripes; cross-section of such a sheet is shown in figure. The refraction index of the material from which the sheet is made $n = 1.47$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2018-4-fig1.png\n\ni) (4 points) Determine the pitch $d$ of the Fresnel prism (see figure for the definition of the pitch).\n\nii) (4 points) Determine the angle $\\alpha$ of the prism.\n\niii) (4 points) Assuming that in the range of visible light, the refraction index $n = n(\\lambda)$ of the Fresnel prism material is a linear function of wavelength $\\lambda$, determine the chromatic dispersion $\\frac{dn}{d\\lambda}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2018-4-fig2.png"
-    },
-    {
-     "day": 1,
      "number": 5,
      "paper_label": "Theory",
      "title": "Magnetic billiard",
@@ -1128,13 +918,6 @@
      "paper_label": "Theory",
      "title": "Air in a submarine",
      "problem": "Air in a submarine (6 points) — Johan Runeson, Jaan Kalda\n\nA submarine of unknown nationality is travelling near the bottom of the Baltic sea, at the depth of $h = 300\\,\\mathrm{m}$. Its interior is one big room of volume $V = 10\\,\\mathrm{m^3}$ filled with air ($M = 29\\,\\mathrm{g/mol}$) at pressure $p_0 = 100\\,\\mathrm{kPa}$ and temperature $t_0 = 20\\,^\\circ\\mathrm{C}$. Suddenly it hits a rock and a large hole of area $A = 20\\,\\mathrm{cm^2}$ is formed at the bottom of the submarine. As a result, the submarine sinks to the bottom and most of it is filled fast with water, leaving a bubble of air at increased pressure (no air escapes the submarine). The density of water $\\rho = 1000\\,\\mathrm{kg/m^3}$ and free fall acceleration $g = 9.81\\,\\mathrm{m/s^2}$. Molar heat capacitance of air by constant volume $c_V = \\frac{5}{2}R$, where $R = 8.31\\,\\mathrm{J/K\\,mol}$ is the gas constant.\n\ni) (2 points) What is the volume rate ($\\mathrm{m^3/s}$) at which the water flows into the submarine immediately after the formation of the hole?\n\nii) (2 points) The flow rate is so large that the submarine is filled with water so fast that the heat exchange between the gas and the water can be neglected (this applies also to the next question). What is the volume of the air bubble once water flow has stopped?\n\niii) (2 points) The water stream rushing into the submarine creates turbulent water inside the submarine; what is the total kinetic energy of this water turbulence (which later ends up being dissipated as heat), once the inflow has stopped due to equalized pressures?"
-    },
-    {
-     "day": 1,
-     "number": 9,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (?? 1point) — Jaan Kalda, Mihkel Heidelberg\n\nThe black box has three terminal wires: “blue”, “black” and “white”, and contains in a star configuration: a battery, a capacitor, an inductor in series with a diode. You may consider the diode to be ”ideal” — it conducts current perfectly one way and not at all the other way. You may neglect internal resistance of the battery and capacitor, but the inductor has considerable internal resistance. The multimeter’s internal resistance when measuring voltages is $R_m = 10\\,\\mathrm{M\\Omega}$ and it displays a new reading every $t = 0.4\\,\\mathrm{s}$.\n\ni) (3 points) Draw the electrical circuit that is inside the black box. Motivate your solution with measurements.\n\nii) (1 point) Determine the electromotive force of the battery.\n\niii) (1 point) Determine the internal resistance of the inductor.\n\niv) (3 points) Estimate the value of the capacitance $C$.\n\nv) (3 points) Estimate the value of the inductance $L$.\n\nEquipment: Black box, multimeter, stopwatch."
     }
    ]
   },
@@ -1164,13 +947,6 @@
     },
     {
      "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Retroreflective film",
-     "problem": "Retroreflective film (12 points) — Eero Uustalu and Jaan Kalda\n\nYou are given the following tools: a retroreflective film an enlarged bottom view of which is shown in the first figure; stand, ruler, laser pointer, screen, graph paper, protractor.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2019-4-fig1.png\n\nWhile the top surface of the film is flat, the bottom surface is a periodic array of slanted triangular faces. Six such faces are shown enlarged in the seond figure; the faces 1, 3 and 5 are perpendicular to each other and form a corner of a cube, and the faces 2, 4 and 6 are also perpendicular to each other. On the right of the second figure, a cross-section of the film is shown. The film’s material between the slanted faces and the flat surface form microprisms. The refracting angles of these microprisms are denoted by $\\alpha_i$, $i = 1,2,\\ldots 6$ (the index numbers correspond to those of the faces). Among the anlges $\\alpha_i$, some may be equal to each other.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2019-4-fig2.png\n\nWhen light falls onto the flat surface close to perpendicular incidence, it undergoes total internal reflections on the slanted faces, and as a result, its direction of propagation is rotated by $180^\\circ$. However, the microprisms can also serve as prisms diverting a light beam by an angle $\\beta$. The angle $\\beta$ depends on the angle of incidence, and on the prism angle $\\alpha = \\alpha_i$. Let $\\beta_i$ denote the minimal deflection angle for a fixed prism angle $\\alpha_i$.\n\ni) (2 points) Perform experiment to relate the prism angles $\\alpha_i$ (with $i = 1,2,\\ldots 6$ relating to the face number as shown in the figure) with equalities and inequalities. You may use the deduced equalities throughout this problem (reducing thereby the number of unknown angles). Note that the face corresponding to the index “1” can be chosen arbitrarily.\n\nii) (2 points) Determine the minimal deflection angles $\\beta_i$, $i = 1,2,\\ldots 6$.\n\niii) (4 points) Determine the prism angles $\\alpha_i$, $i = 1,2,\\ldots 6$.\n\niv) (1 point) Due to the fact that the faces 1, 3 and 5 are perpendicular to each other, the following equality holds:\n\n$$\\cos^2\\alpha_1 + \\cos^2\\alpha_3 + \\cos^2\\alpha_5 = 1.$$\n\nSimilarly, $\\cos^2\\alpha_2 + \\cos^2\\alpha_4 + \\cos^2\\alpha_6 = 1$. Use these equalities to adjust the result for the prism angles by adding and/or subtracting the same small value from your previously obtained angles’ values.\n\nv) (3 points) Determine the refraction coefficient of the film’s material."
-    },
-    {
-     "day": 1,
      "number": 5,
      "paper_label": "Theory",
      "title": "Brachistochrone",
@@ -1189,13 +965,6 @@
      "paper_label": "Theory",
      "title": "Dominoes",
      "problem": "Dominoes (6 points) — Kaarel Hänni\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2019-7-fig1.png\n\nDavid stands at the bottom of an infinite staircase with both step width and height being equal to $d$. The corner of each step is slightly rounded. In the middle of each step, there is initially an upright domino of length $\\sqrt{5}d$ and negligible thickness. Behind the base of each domino, there is a small ridge that prevents it from sliding backward. David gives the first domino some initial angular velocity, and the dominoes start falling into each other. All collisions are perfectly inelastic, and there is no friction between two dominoes. David notices that after a while, all dominoes have equal initial angular velocity $\\omega$. Find $\\omega$."
-    },
-    {
-     "day": 1,
-     "number": 8,
-     "paper_label": "Theory",
-     "title": "Four resistors",
-     "problem": "Four resistors (10 points) — Jaan Kalda and Eero Uustalu\n\nTools: four almost identical resistors (of resistance slightly more than $4\\,\\mathrm{k}$) labelled with letters A–D and the set number, multimeter, voltage source with adjustable output voltage, wires. Do not use the ammeter function of the multimeter; if you still do use, and burn the multimeter, you will not be given another multimeter. The multimeter has a four-digit display, but the first digit can be only 0, 1, 2 or 3. When the multimeter is used as ohmmeter, the uncertainty is 1.0% of the reading plus 4 times the smallest digit value. When the multimeter is used as voltmeter, the uncertainty is 0.6% of the reading plus 4 times the smallest digit value.\n\ni) (2 points) Write down your set number. Determine the average resistance $\\bar r$ of the four resistors as precisely as possible and state the uncertainty. Draw the circuit you used.\n\nii) (2 points) Determine the harmonic average resistance $\\langle r\\rangle$ of the four resistors as precisely as possible (harmonic average is the reciprocal of the average of reciprocals) and state the uncertainty. Draw the circuit you used.\n\niii) (1 point) Arrange the resistors A, B, C and D in increasing order of resistances. Draw the circuit you used.\n\niv) (5 points) Determine $r_A - \\bar r$, $r_B - \\bar r$, $r_C - \\bar r$, and $r_D - \\bar r$ as precisely as possible and state the uncertainty ($r_A$, $r_B$, $r_C$, and $r_D$ denote the resistances of the respective resistors). Draw the circuit you used."
     }
    ]
   },
@@ -1229,13 +998,6 @@
      "paper_label": "Theory",
      "title": "Drone",
      "problem": "Drone (9 points) — Lasse Franti and Jaan Kalda\n\nA drone is pulling a cuboid with a rope as shown in the sketch; the cuboid is sliding slowly, with a constant speed, on the horizontal floor. The cuboid is made from an homogeneous material. You may take measurements from the sketch (on a separate page) assuming that the dimensions and distances on it are correct within an unknown scale factor. In order to help you in case you don't have access to a printer, and need to read the problem texts directly from the computer screen, some auxiliary dashed lines are shown in the diagram (which might or might not be useful).\n\ni) (2 points) Find the coefficient of friction between the cuboid and the floor.\n\nii) (2 points) Find the mass of the cuboid if the mass of the drone is $m = 1\\,\\mathrm{kg}$.\n\niii) (2 points) Next we will be studying the flight of a drone in adiabatic atmosphere. In adiabatic atmosphere, air parcels are moving continuously up or down, and while doing so, expand or contract adiabatically. It can be shown that in adiabatic atmosphere, the temperature is a linear function of the height $z$: $T = T_0 - zg/c_p$, where $T_0 = 293\\,\\mathrm{K}$ is the temperature on the ground, $c_p = 1.00\\,\\mathrm{J\\,g^{-1}\\,K^{-1}}$ is the specific heat of air at constant pressure, and $g = 9.81\\,\\mathrm{m/s^2}$. Find the dependence of air density $\\rho$ as a function of height, in terms of the density $\\rho_0$ at the ground level ($z = 0$), specific heat of air at constant volume $c_v = 0.718\\,\\mathrm{J\\,g^{-1}\\,K^{-1}}$, and other previously defined quantities.\n\niv) (3 points) Assuming that the maximal flight height $z_{\\max}$ of a drone with no load is limited by the power of its motor, find $z_{\\max}$ if it is known that the power is just enough for the drone to lift a load equal to $50\\%$ of its mass off the ground. You may neglect the effect of turbulence on drone's thrust.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2020-4-fig1.png"
-    },
-    {
-     "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Bottle’s sound",
-     "problem": "Bottle’s sound (8 points) — Jaan Kalda and Eero Uustalu\n\nTools: an empty 1-litre bottle, a small (about 100 ml) cup of known volume (or other tool for measuring water volumes), a smartphone with installed “Physics Toolbox Sensor Suite” or “Physics Toolbox Pro” (mark on your paper, which version did you use).\n\nIf you blow near the bottle’s mouth, a whistling sound can be generated: a gentle (to moderately strong) air flow needs to pass the bottle’s mouth perpendicularly to the bottle’s axis. Your task is to study the dependence of the frequency $f$ of the generated sound as a function of the volume $V$ occupied by water inside the bottle.\n\ni) (4 points) While blowing near the bottle’s mouth, measure the sound frequency using either the “tone detector” or “spectrum analyzer” of the “Physics Toolbox” (once the app is launched, the menu can be pulled from the left top corner of the screen). If you manage to obtain a nice distinct sound, use the “tone detector”; otherwise use the “spectrum analyzer” to determine the frequency of the spectrum’s peak. Tabulate your measurement data.\n\nii) (1 point) Either based on theoretical consideration or on the data analysis, suggest a functional dependence of $f$ on $V$.\n\niii) (3 points) Test the validity of your suggestion for this dependence graphically, and determine the parameters of it. Error analysis is not required."
     }
    ]
   },
@@ -1262,13 +1024,6 @@
      "paper_label": "Theory",
      "title": "Rotating space station",
      "problem": "3. Rotating space station (13 points) — Jaan Kalda, Kaarel Hänni.\n\nA space station at a geostationary orbit has a form of a cylinder of length $L = 100\\,\\mathrm{km}$ and radius $R = 1\\,\\mathrm{km}$ is filled with air (molar mass $M = 29\\,\\mathrm{g/mol}$) at the atmospheric pressure and temperature $T = 295\\,\\mathrm{K}$ and the cylindrical walls serve as a ground for the people living inside. It rotates around its axis so as to create normal gravity $g = 9.81\\,\\mathrm{m/s^2}$ at the “ground”.\n\ni) (0.5 points) What is the rotation period $\\tau$?\n\nii) (2 points) A ball is thrown from a certain point on the “ground”, and caught $t = \\tau/2$ later at the very same point. What was the throwing speed of the ball? Neglect air drag.\n\niii) (2 points) A spherical balloon of radius $r = 3\\,\\mathrm{m}$ is filled with helium (molar mass $M' = 4\\,\\mathrm{g/mol}$), and is used to lift a weight of unknown mass $m$. The weight is fixed to the ball with a light rope of length $L = 20\\,\\mathrm{m}$, and the system rises until coming to a stop at the height $H = 500\\,\\mathrm{m}$ from the “ground”. Determine the value of the mass $m$.\n\nA rope of linear mass density $\\lambda = 1\\,\\mathrm{kg/m}$ is fixed to the “ground” at two diametrically opposite points of the cylinder (so that the distance between the endpoints of the rope is $2R$). Let $A$, $B$, and $C$ denote the two endpoints and the middle point of the rope, respectively.\n\niv) (1.5 points) Assuming that the height of the point $C$ above the “ground” is $h$, determine $T_A - T_C$, the difference of the tension forces in the rope at the points $A$ and $C$.\n\nv) (1.5 points) Assuming that at the point $A$, the rope meets the “ground” at an angle $\\alpha$, determine the ratio of the tension forces $T_A/T_C$.\n\nvi) (1.5 points) Find $T_C$ if $h = 495\\,\\mathrm{m}$ by approximating the shape of the rope with a parabola.\n\nvii) (2 points) The metallic walls of the space station carry a total charge $Q$. Inside the space station, a charged ball hovers above the “ground” motionlessly. Find the charge-to-mass ratio $q/m$ of the ball. Ignore the effect of charges induced by the charged ball on the “ground”.\n\nviii) (2 points) Gauss theorem states that $\\oint \\vec{E} \\cdot \\mathrm{d}\\vec{A} = 0$, where integral is taken over a closed surface embracing a volume $V$ with no charges inside. How should this equality be modified by an observer on board of the space station if there are no other charges than the total charge $Q$ distributed over the perimeter of the station?"
-    },
-    {
-     "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Stretching gloves",
-     "problem": "Stretching gloves (8 points) — Eero Uustalu\n\nTools: At least three pairs of large colorless medical semi-transparent latex rubber gloves; a roll of transparent and strong office tape; a pair of sharp scissors; at least four sheets of A4 or larger size graphing paper; three rulers; a flexible measuring tape with a length of at least one meter; extra-fine point universal surface marker. Rubber gloves can be cut as needed into pieces. The pieces of gloves can be fixed to your working table either directly using the tape and/or with the help of a ruler (to achieve a firmer fixing).\n\nLatex is a highly stretchable elastic material for which it can be assumed that its volume remains constant during stretching, up to the breaking point.\n\nFor each of the tasks, sketch your experimental setup and explain the steps you made to obtain the best possible precision, and tabulate the directly measured data.\n\ni) (1 point) Determine the maximal strain $\\varepsilon_m$ of the latex film band (i.e. the strain by which the band breaks). Strain is defined as the relative change in length, $\\varepsilon = (l - l_0)/l_0$, where $l$ and $l_0$ are the stretched and unstretched lengths of the band.\n\nii) (7 points) Determine and plot the stress-strain relationship for latex bands. Stress is defined as the tension force per cross-sectional area. Express the stress $\\sigma$ in relative units, normalised to the maximal stress at the breaking point."
     }
    ]
   },
@@ -1305,13 +1060,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Ferromagnetic stripe",
-     "problem": "Ferromagnetic stripe (12 points) — Jaan Kalda, Eero Uustalu\n\nTools: A caliper, a ruler, graph papers, a resistive magnetic field sensor connected to batteries in a battery holder, a multimeter with two wires, a magnet a stripe made from soft ferromagnetic material of thickness $0.25\\,\\mathrm{mm}$ — do not bend excessively to avoid damaging.\n\ni) (0.5 points) Connect the banana ends of the wires to the COM port and to the $\\mathrm{V\\Omega mA}$-port of the multimeter. Switch on the multimeter in 20 volt (DC) range, and touch the two metallic leads of the battery holder (which are next to the points were the red and black wires come out from the holder) with the crocodile ends of the wires. Record the voltage $\\mathcal{E}$ on the output leads of the battery holder. If the voltage is below $3.0\\,\\mathrm{V}$, you may ask for replacement batteries.\n\nFor all your magnetic field measurements, keep in mind that if the battery voltage were to be exactly $3\\,\\mathrm{V}$, each millivolt in the reading would correspond to 10 microteslas of the magnetic field strength. However, the reading in millivolts is proportional to both the magnetic field and to the battery voltage.\n\nConnect the crocodiles to the yellow and red wires of the magnetic sensor. Keep in mind that (a) the sensor may have a non-zero offset: even if there is no magnetic field, the multimeter reading $V_0$ might be non-zero; (b) there is always the magnetic field of Earth. In what follows, avoid measuring magnetic fields which correspond to voltage readings bigger than $500\\,\\mathrm{mV}$ — such strong fields may cause changes in the offset value $V_0$. If you accidentally expose sensor to such fields, determine and use the new value of $V_0$.\n\nThe magnetic sensor has a small white dot marked on one of its edges. This points to the direction of that magnetic field component which is being measured.\n\nii) (1.5 points) Determine the offset voltage $V_0$ and the magnitude of the Earth’s magnetic field $B_E \\equiv |\\vec B_E|$, and the angle between the vertical direction and the direction of $\\vec B_E$.\n\nNow, attach the magnet to the ferromagnetic stripe so that its circular face is touching the stripe’s surface near one of its ends. Let us use a perpendicular system of coordinates where $x - y$-plane is the plane of the stripe, with the longest symmetry axis of the stripe serving as the $x$-axis, and $x = 0$ being at the position of the centre of the magnet.\n\nThe total magnetic field is the superposition of the field of the permanent magnet $\\vec B_m$, the field of the magnetised ferromagnetic stripe $\\vec B$, and the Earth’s magnetic field $\\vec B_E$. Below we are interested only in $\\vec B$. Assume that $\\vec B_m$ depends only on the distance from the magnet and remains unchanged when the magnet is detached from the stripe.\n\niii) (2.5 points) Measure the vertical field $B_z = B_z(L/2,y)$ caused by the stripe with the magnet, as a function of $y$, for $-w/2 \\le y \\le w/2$, at $x = L/2$, where $w$ denotes the width and $L$ — the length of the stripe. Find the ratio $\\kappa = \\langle B_z\\rangle$ to $B_z(L/2,0)$, where the average magnetic field\n\n$$\\langle B_z\\rangle \\equiv \\int_{-w/2}^{w/2} B_z(L/2,y)\\,\\mathrm{d}y.$$\n\nAssume that $\\kappa$ remains constant along the stripe.\n\niv) (3.5 points) Measure $B_z(x,0)$ near the surface of the stripe, as a function of $x$, and plot the measurement results.\n\nv) (2.5 points) Let $J_s$ denote the saturation magnetisation of the stripe material; estimate the value of $J_s\\mu_0$ (this is, roughly speaking, the strongest magnetic B-field which the ferromagnet is able to carry).\n\nvi) (1.5 points) Prove experimentally that by small values of $x$, the magnetisation inside the stripe has reached saturation."
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Life hacks",
@@ -1330,13 +1078,6 @@
      "paper_label": "Theory",
      "title": "Brightness of planets",
      "problem": "8. Brightness of planets (9 points) — Topi Löytäinen, Jaan Kalda.\n\nIn this problem, the time periods are measured in years (y), and the distances are measured in astronomical units (au); the distance of Earth from Sun is $R_\\oplus = 1\\,\\mathrm{au}$. The planets and Moon are assumed to move in the same plane, the ecliptic, around circular orbits in the same direction. Distance of Venus from Sun is $R_{\\text{♀}} = 0.72\\,\\mathrm{au}$, and distance of Mars from Sun is $R_{\\text{♂}} = 1.5\\,\\mathrm{au}$. In some parts below, you will need to assume that the planets are so-called Lambertian scatterers, i.e. when you can see the full disc of a planet illuminated by sunlight, middle parts of the disc seem exactly as bright as the parts at the edge of the disc. Throughout the problem, assume that the observer is situated in Tallinn, at the geographical coordinates $59.5^\\circ$N and $24.7^\\circ$E. The axis of Earth is tilted by $23.5^\\circ$ with respect to the normal of the ecliptic plane.\n\ni) (0.7 points) When can you see a waxing crescent moon? Select one or more options (A, B and/or C), and motivate your answer with a diagram depicting Sun, Moon and Earth. Select from the options\n\nA: immediately after sunset;\nB: during midnight;\nC: immediately before sunrise.\n\nii) (1.2 points) What is the culmination angle (i.e. the maximal angle above the horizon) of a full moon during winter solstice in Tallinn?\n\niii) (1.2 points) The apparent brightness (illuminance at Earth, i.e. luminous flux density) of planets may vary over a wide range of values. By how many times does the apparent brightness of Mars vary between when it's closest and farthest away from Earth?\n\niv) (1.2 points) What is the time period on Earth between the moments when Mars is the closest to Earth and farthest?\n\nv) (1.2 points) From autumn to spring, Venus can never be seen at midnight. For how long maximally it can be seen after the sunset?\n\nvi) (2.5 points) Express the normalised apparent brightness $I/I_0$ as a function of $R_\\oplus$, $R_{\\text{♀}}$, and the distance $L$ from Earth to Venus. Here, the normalisation constant $I_0$ can be chosen arbitrarily. Hint: $I/I_0$ should be a polynomial of $L^{-1}$.\n\nvii) (1 point) Find the distance $L = L_0$ when the apparent brightness of Venus is the highest, and the angular distance between Venus and Sun at that moment."
-    },
-    {
-     "day": 1,
-     "number": 9,
-     "paper_label": "Theory",
-     "title": "Magnet in glass",
-     "problem": "Magnet in glass (12 points) — Jaan Kalda, Eero Uustalu\n\nTools: A transparent cylinder with a cylindrical permanent magnet inside and with foil caps covering its top and bottom; a solid cylinder made from a homogeneous material; a caliper; two boards (for building a slope on which the cylinders can roll down); two bricks (for fixing and adjusting the slope angles); a box for catching rolling cylinders; a ruler — can be also used to release the cylinders; a permanent marker — only for marking on the cylinders, ask an organizer if you need to clean the markings; a pencil — for marking on the boards. NB! the glass cylinder with the magnet is brittle and expensive, handle it with care and avoid dropping it to the floor.\n\nIn all the tasks, aim to obtain the best possible precision. You will get points both for the steps you take to improve the precision and for the accuracy of your results.\n\ni) (1 point) Determine the height of the magnet as accurately as possible and estimate the uncertainty of your result.\n\nii) (3 points) The acceleration with which a cylinder rolls down a slope depends on the slope angle, and on the ratio $\\kappa = I_0/MR^2$, where $I_0$ is its moment of inertia relative to the axis, $M$ — its mass, and $R$ — its radius. Determine the ratio $\\kappa$ for the glass cylinder with a magnet inside.\n\niii) (2.5 points) Determine the diameter of the magnet. Hint: find a way to determine it without knowing the coefficient of refraction of the glass.\n\niv) (2.5 points) Notice that the transparent part of the cylinder is actually made of two different materials: the coefficient of refraction of the central part $n_c$ is slightly different from the coefficient of refraction of the outer part of the cylinder $n_o$ (the central part has the same diameter as the permanent magnet). Determine the coefficient of refraction $n_o$ and estimate the uncertainty of the result.\n\nv) (3 points) Determine the coefficient of refraction $n_c$."
     }
    ]
   },
@@ -1366,13 +1107,6 @@
     },
     {
      "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (12 points) — Jaan Kalda, Eero Uustalu\n\nTools: a black box with two output terminals, a multimeter, a stopwatch, wires.\n\nThe resistance of the multimeter is as follows: when used as microammeter — $103.2\\,\\Omega$; when used as a milliammeter — $4.2\\,\\Omega$; when used as a voltmeter — more than $10\\,\\mathrm{M\\Omega}$. When used as a voltmeter, the multimeter will automatically determine the optimum range, but this will slow it down; to make it faster, press the “Range” button to fix it to the current range.\n\nWhich four components (apart from the wires; there can be more than one of the same type) are in the black box? What are the values of the quantities that characterise these components and how could they be connected? Document and tabulate all your measurements and plot them graphically where appropriate."
-    },
-    {
-     "day": 1,
      "number": 5,
      "paper_label": "Theory",
      "title": "Force sensor",
@@ -1398,13 +1132,6 @@
      "paper_label": "Theory",
      "title": "Connected charges",
      "problem": "8. Connected charges (8 points) — Jaan Kalda.\n\nIn the region $0 < x < L$, there is an electric field $\\vec{E} = E_0\\hat{x}$, where $\\hat{x}$ denotes the unit vector parallel to the $x$-axis. Two small balls, each of mass $m$ and carrying charge $q$ ($qE_0 > 0$) are connected with a weightless non-stretchable string of length $l$. Initially, at the moment of time $t = 0$, the string is taut, the velocity of the both balls is $\\vec{v} = v_0\\hat{x}$, one of the balls, the ball $A$, is at $x = 0$ while the other ball, the ball $B$ is at $x < 0$. The electric field created by the balls can be neglected, and it can be assumed that $v_0$ is very small (much smaller than $\\sqrt{ELq/m}$).\n\ni) (2 points) Consider the case when the string is parallel to the $x$-axis, and $l = L$ Sketch the dependence of the velocity of the both balls as a function of time. Will the balls collide? If yes then when?\n\nii) (2 points) Now, at $t = 0$, the string forms an angle of $45^\\circ$ with the $x$-axis, $l = 1.2291L$. By this string length, at the moment $t = T$ when the ball $A$ reaches $x = L$, the string is parallel to the $x$-axis. Find $T$.\n\niii) (2 points) Under the assumptions of the previous task, what is the speed of the ball $A$ at the moment $t = T$?\n\niv) (2 points) Now, at $t = 0$, the string forms a very small angle $\\phi$ with the $x$-axis. Similarly to the previous two tasks, at the moment $t = T'$ when the ball $A$ reaches $x = L$, the string is parallel to the $x$-axis. Find the string length $l$ assuming that $l > L$. The answer to this point should contain only $L$ and numerical constants."
-    },
-    {
-     "day": 1,
-     "number": 9,
-     "paper_label": "Theory",
-     "title": "Surface tension",
-     "problem": "Surface tension (10 points) — Jaan Kalda, Eero Uustalu\n\nTools: a syringe, a small glass plate, a support for holding the glass plate horizontally at an adjustable height, a cup with water (coefficient of refraction of water $n_w = 1.33$), a caliper, a sheet of graph paper. Your working room has ceiling lights at an approximate height of $3\\,\\mathrm{m}$. The glass plate holder is a short piece of plastic pipe with a nut; put the glass plate on top of the nut and turn the nut to adjust the height. By turning the nut, one can change the holder height only by the thickness of the nut; there are also spare nuts that can be stacked to increase the total height of the pipe-nuts system, and a cap that fits into the pipe — use it if there is a need to make the distance between the glass plate and the surface beneath it smaller than the height of the pipe. NB! Hold the glass plate only from its matte part and do not touch the glossy (transparent) part as fingerprints will affect the value of the contact angle. If you accidentally do touch, ask organisers to clean the glass surface.\n\ni) (3 points) Put a small drop of water onto the glass plate; this will form a plano-convex lens. Determine the focal length of this lens and measure its diameter.\n\nii) (2 points) Calculate the curvature radius of the water surface and the water-glass contact angle $\\alpha$. The contact angle is defined as the angle under which the water surface (the air-water interface) meets the surface of the glass plate.\n\niii) (3 points) Now increase the amount of water on the glass plate so that it covers a big part of the glass plate so that its top surface becomes almost flat. Determine the thickness of the water layer.\n\niv) (2 points) Calculate the surface tension of water $\\sigma$. Hint: a given amount of water takes a shape which minimises its total potential energy. Use reasonable approximations. Keep in mind that the glass-water interface makes also a certain contribution $U_{gw}$ to the full surface energy, the magnitude of which is related to the contact angle: $U_{gw} = -\\sigma\\cos\\alpha A$, where $A$ denotes the surface area of the glass-water interface."
     }
    ]
   },
@@ -1441,13 +1168,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "String and pendulum",
-     "problem": "String and pendulum (10 points) — Päivo Simson, Jaan Kalda\n\nTools: stand with a clamp; a thread bar that can be fixed horizontally to the stand; one piece of red string and two pieces of orange thread; two wooden blocks for fixing orange threads between the stand’s clamp; two steel nuts; tape measure, protractor, permanent marker, one staple of $m = 0.0889\\,\\mathrm{g}$.\n\ni) (5 points) The formula for the oscillation period of a mathematical pendulum is $T = 2\\pi\\sqrt{l/g}$, where $l$ is the length of the pendulum and $g$ is the acceleration due to gravity, valid only for small oscillations. It is known that, in reality, the period $T$ also depends on the angular amplitude $\\alpha$, which is the maximum deviation angle of the pendulum from the equilibrium position. For small angles $\\alpha < \\pi/2$, a good approximation is given by the formula $T = 2\\pi\\sqrt{l/g}\\,(1 + A\\alpha^2)$, where $\\alpha$ is measured in radians and $A$ is a dimensionless constant. Find the value of the constant $A$ experimentally.\n\nii) (5 points) Find the mass of one meter’s worth of red string."
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Cones",
@@ -1473,13 +1193,6 @@
      "paper_label": "Theory",
      "title": "Triangle",
      "problem": "Triangle (5 points) — Jaan Kalda\n\nThree identical small iron balls were initially arranged in an equilateral triangle formation, connected by massless non-stretchable threads. Upon being thrown into the air, the system experienced the following conditions: (a) all threads were taut initially; (b) all balls possessed different velocities; (c) all velocities were confined to the plane of the triangle as the system underwent free fall within Earth's gravitational field. At a certain moment $t = 0$, two threads ruptured, leaving two balls tethered together while the third ball separated from the rest of the system. The accompanying diagram depicts the positions of all three balls and the remaining thread within the plane of their initial arrangement at a later moment of time $t = T$ when all the balls were still continuing their free fall. To answer the questions below, you can take measurements from the figure.\n\ni) (4 points) By how many degrees did the remaining thread rotate during the time period from $t = 0$ to $t = T$?\n\nii) (1 point) Was the rotation clockwise or counterclockwise?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2024-9-fig1.png"
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Kitchen physics",
-     "problem": "Kitchen physics (12 points) — Eero Uustalu, Jaan Kalda\n\nTools: aluminum foil laminated brown paper bag$^\\star$; a kitchen sponge with abrasive green side (for removing the varnish from the aluminum surface of the aluminum laminated bag to achieve good electrical contact), two sheets of aluminum foil$^\\star$, two sheets of cushioning foam$^\\star$, a square-shaped piece of wooden laminated plate, a sheet of kitchen plastic wrap$^\\star$, permanent marker, scissors, micrometer, ruler, multimeter with crocodile clips. You can ask for a replacement if items marked with a star become damaged. The resistivity of aluminum $\\rho = 2.7\\times 10^{-8}\\,\\mathrm{\\Omega\\cdot m}$; permittivity of vacuum $\\varepsilon_0 = 8.854\\times 10^{-12}\\,\\mathrm{F\\,m^{-1}}$.\n\ni) (6 points) Find the thickness of the aluminium foil coating of the brown paper bag.\n\nii) (6 points) Find the relative permittivity of the plastic wrap."
     }
    ]
   },
@@ -1509,13 +1222,6 @@
     },
     {
      "day": 1,
-     "number": 4,
-     "paper_label": "Theory",
-     "title": "Black box",
-     "problem": "Black box (12 points) — Eero Uustalu\n\nTools: a black box with a yellow and a blue lead, two multimeters, a voltage source (that is connected in series with a resistor to limit the maximal current), wires, sheets of graph paper. In the black box, there are three diodes and a resistor.\n\nYou are allowed to connect your circuit to the power source only through the yellow lead with a built-in resistor (that is already connected to the power source)!\n\nFor each series of measurements, also draw the circuit used!\n\ni) (4 points) Determine the electrical circuit inside the black box.\n\nii) (2 points) Determine the resistance of the resistor.\n\niii) (6 points) Determine the opening voltages of all the diodes (at which the current reaches $1\\,\\mathrm{mA}$)."
-    },
-    {
-     "day": 1,
      "number": 5,
      "paper_label": "Theory",
      "title": "Throwing",
@@ -1541,13 +1247,6 @@
      "paper_label": "Theory",
      "title": "Phase spiral",
      "problem": "Phase spiral (9 points) — Taavet Kalda\n\nHere we shall study the motion of Milky Way stars in the Solar neighbourhood in the direction of the $z$-axis, i.e. perpendicular to the galactic plane. For our purposes, we can model the galactic gravity field as being created by a continuous mass density $\\rho$ (that accounts for the masses of stars, dark matter, gas, interstellar dust, etc), and assume that this mass forms an infinite mirror-symmetric plate, i.e. $\\rho \\equiv \\rho(z)$ and $\\rho(z) = \\rho(-z)$ is independent of $x$ and $y$. Throughout the problem, you may assume that each star's total energy is conserved over the entire considered time period. Gravitational constant $G = 6.67\\times10^{-11}\\,\\mathrm{m^3\\,kg^{-1}\\,s^{-2}} = 4.30\\times10^{-3}\\,\\mathrm{pc\\,M_\\odot^{-1}\\,(km/s)^2}$.\n\ni) (1 point) Assuming that the mass density is constant over the plate's thickness. i.e. $\\rho(z) = \\rho_0$, what is the acceleration $a_z$ of a star at a distance $z$ from the mid-plane?\n\nii) (0.5 points) Consider a star that starts with zero velocity at a distance of $z = a$ from the mid-plane. With what period does it start oscillating around the mid-plane?\n\nIn reality, density decreases with growing $|z|$. Measuring density has been a great challenge because of contributions from dark and other difficult-to-see matter. Here, we consider a breakthrough method of doing it. Consider the distributions of the stars in our neighbourhood on the $z$–$v_z$ phase plane, where each star is a dot with coordinates $(v_z{,}z)$; $v_z$ denotes the $z$-component the star's velocity, and $z$ – the vertical coordinate. Initially, these dots were distributed nearly homogeneously, but some time ago, the Milky Way was perturbed externally, probably by a passing-by dwarf galaxy; this shuffled the positions and velocities of stars, creating a bar-shaped overdensity region. When moving within that bar-shaped region from the centre to the periphery, the total energy per mass of stars increased monotonously. Over time, this overdensity region started “winding up”, due to the oscillation periods of stars in the vertical plane depending on their oscillation amplitude $z_\\mathrm{m}$, and evolved into a spiral pictured below (Antoja et al. 2018, Nature 561, 360). An observation that you need to exploit below is that the ordering of stars by energies along the spiral today remains the same as it was at the time of perturbation.\n\nThe oscillation period of stars depends on the amplitude $z_\\mathrm{m}$ because the gravitational potential (the potential energy per mass) $\\Phi(z)$ is not parabolic. In such a case, the period can be approximately found by substituting the real $\\Phi(z)$ with a $kz^2$ matching $\\Phi(z)$ at $z = z_\\mathrm{m}$, i.e. with $k = \\Phi(z_\\mathrm{m})/z_\\mathrm{m}^2$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2025-8-fig1.png\n\niii) (2.5 points) At the intersection points of the spiral with $v_z = 0$, calculate $\\Phi(z)$ by interpolating data linearly where appropriate; plot your results (this follows the analysis of Guo et al. 2024, ApJ, 960, 133).\n\niv) (1 point) Assuming that the mass density is almost constant for $|z| \\le 0.3\\,\\mathrm{kpc}$, what is the mass density near $z = 0$?\n\nv) (2 points) Dark matter is an “invisible” form of matter that only interacts by gravity. In general, it is found that dark matter forms halos that extend significantly farther than visible matter structures. By assuming that the dark matter density doesn't vary significantly within the volume of interest and that it starts dominating far away from the galactic plane, from around $z = 0.7\\,\\mathrm{kpc}$, estimate the local dark matter density $\\rho_\\mathrm{DM}$.\n\nvi) (2 points) How long ago did the perturbation occur?"
-    },
-    {
-     "day": 1,
-     "number": 9,
-     "paper_label": "Theory",
-     "title": "Hot plate",
-     "problem": "Hot plate (12 points) — Jaan Kalda\n\nTools: a resistor with resistance $R = 220\\,\\Omega$ mounted in one corner of a foam plastic plate (resistor’s upper surface is painted black), a power supply (on the power supply, readings other than voltage are not reliable!), two identical $40\\,\\mathrm{mm}\\times 40\\,\\mathrm{mm}$ aluminium plates that differ only in their coating: one is polished, the other is anodized black and can be assumed to be a black body, 4 silicone rubber pads of thickness $t = 0.8\\,\\mathrm{mm}$, a foam cup with hot water, tweezers, a stopwatch, an infrared thermometer (press the knob twice and take a reading), sheets of graph paper and paper tissues for cleaning. Note that for thermal radiation, water can be also assumed to be a black body.\n\nDo not apply voltages higher than $U = 15\\,\\mathrm{V}$ to the resistor as this will lead to a melting of the foam plastic! Please handle foam cups with care and do not break them (you will not get a spare one)!\n\ni) (3 points) Determine the emissivity (thermal radiation power relative to a black body) of the polished aluminium plate. Hint: infrared thermometers measure temperature via thermal radiation power (assume it is calibrated for objects of 100% emissivity); within relevant temperature ranges, this relationship can be approximated as linear,\n\nii) (3 points) Determine the heat transfer coefficient between the top surface of the black aluminium plate and air (i. e. the coefficient of proportionality between heat dissipation power and the temperature difference) that includes both conductive and radiative heat transfer.\n\niii) (2 points) Determine the heat capacity of a metal plate.\n\niv) (4 points) Determine the heat conductance of silicon rubber pads (neglect their heat capacitance)."
     }
    ]
   },
@@ -1584,13 +1283,6 @@
     },
     {
      "day": 1,
-     "number": 5,
-     "paper_label": "Theory",
-     "title": "Saturation pressure of water",
-     "problem": "Saturation pressure of water (8 points) — Eero Uustalu\n\nTools: transparent plastic tube (open at both ends, Luer lock to connect with a syringe at one end, length $\\sim 1.5\\,\\mathrm{m}$, inner diameter $\\sim 1.5\\,\\mathrm{mm}$); plastic syringe with a water-tight Luer fitting to the tube; small open container with a few millilitres of dodecane (labelled “D”); metal pin with outer diameter $\\sim 2\\,\\mathrm{mm}$ to close the tube tightly (if it gets stuck, ask the invigilator to help remove it); measuring tape; container with water (labelled “W”); a large container for waste liquids; a small wooden stick; a few strips of masking tape; paper towel.\n\nWater and dodecane do not dissolve in each other. The density of dodecane is less than the density of water.\n\nAvoid skin and eye contact with dodecane, and do not ingest it; wash your hands after handling.\n\nDuring the experiment, the tube can only be filled with dodecane: the inner surface of the tube must never touch water!\n\nIf necessary, you can have one replacement tube, one replacement syringe, and reasonable additional amounts of dodecane and water.\n\nDetermine the saturated vapour pressure $p_{\\mathrm{sat}}$ of water at room temperature; room temperature and air pressure are recorded by the invigilator at the start of the session: $T_{\\mathrm{room}} =$ ______ $^\\circ\\mathrm{C}$; $p_{\\mathrm{air}} =$ ______ kPa.\n\nNote that at typical room temperatures, the saturated vapour pressure of dodecane is much lower than that of water.\n\ni) (2 points) Describe your measurement procedure and explain the physical principle it is based on.\n\nii) (4 points) Perform the measurements. Tabulate all quantities you measure and document the sequence of operations.\n\niii) (2 points) Determine $p_{\\mathrm{sat}}$ at room temperature. What is the dominant source of systematic error?"
-    },
-    {
-     "day": 1,
      "number": 6,
      "paper_label": "Theory",
      "title": "Pull-up bar rope",
@@ -1616,13 +1308,6 @@
      "paper_label": "Theory",
      "title": "CO₂ fire extinguisher",
      "problem": "$\\mathrm{CO_2}$ fire extinguisher (8 points) — Jaan Kalda\n\nA fire extinguisher contains liquid $\\mathrm{CO_2}$ in equilibrium with its saturated vapour at room temperature $T_0 = 298\\,\\mathrm{K}$. Consider two scenarios: (a) the container is held upside-down so that the liquid phase flows to the nozzle; (b) it is held upright so that the saturated vapour flows to the nozzle. The nozzle has the shape of a converging–diverging channel (see figure), and the flow through it can be modelled as reversible and adiabatic. Atmospheric pressure is $p_\\mathrm{atm} = 1.0\\times10^{5}\\,\\mathrm{Pa}$; the $\\mathrm{CO_2}$ triple point is at $(T_\\mathrm{t}, p_\\mathrm{t}) = (216.6\\,\\mathrm{K}, 0.518\\,\\mathrm{MPa})$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2026-9-fig1.png\n\nThe temperature–entropy diagram of $\\mathrm{CO_2}$ with isobars is provided below.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/nbpho-2026-9-fig2.png\n\ni) (1.5 points) Identify the phase or phases present and their temperature in the stream emerging from the nozzle.\n\nii) (3.5 points) Find the mass fraction $x$ of solid $\\mathrm{CO_2}$ in the stream for both scenarios.\n\niii) (3 points) Now consider an arbitrary pure substance in equilibrium with its saturated vapour at temperature $T$, and suppose that only the vapour (not the liquid) escapes through a nozzle, undergoing reversible adiabatic expansion. Under what condition on the vaporisation latent heat $L$ (per unit mass), the isobaric specific heat of the vapour $c_p$, and the temperature $T$ does a fraction of the escaping vapour condense into droplets, even for a vanishingly small pressure drop? Does condensation occur for water vapour at $T = 373\\,\\mathrm{K}$ ($L \\approx 2260\\,\\mathrm{kJ\\cdot kg^{-1}}$, $c_p \\approx 2.0\\,\\mathrm{kJ\\cdot kg^{-1}\\cdot K^{-1}}$)?"
-    },
-    {
-     "day": 1,
-     "number": 10,
-     "paper_label": "Theory",
-     "title": "Ball magnet",
-     "problem": "Ball magnet (10 points) — Jaan Kalda\n\nTools: ball-shaped neodymium magnet of diameter $d = 10\\,\\mathrm{mm}$ with remanence $B_r = 1.2\\,\\mathrm{T}$, density $\\rho_M \\approx 7500\\,\\mathrm{kg\\cdot m^{-3}}$; stand; permanent marker; ruler; measuring tape; flat iron disk; square wooden plate with an iron pin inserted at one side; flat wooden plate with guiding rails and non-slipping surface between them; piece of titanium of diameter $2.4\\,\\mathrm{mm}$ and length $3.4\\,\\mathrm{mm}$ fixed to a string. Density of titanium $\\rho_{\\mathrm{Ti}} \\approx 4500\\,\\mathrm{kg\\cdot m^{-3}}$.\n\nA uniformly magnetised sphere produces an external field identical to that of a point magnetic dipole with a moment $\\mu = \\frac{4}{3}\\pi R^3 B_r/\\mu_0$, where $R$ is the sphere’s radius. Along the axis of a dipole, $\\vec B = \\mu_0\\vec\\mu/(2\\pi r^3)$, where $r$ is the distance from the dipole. The dipole moment of the Earth is pointing southwards.\n\nWarning: measure as far as possible from iron objects (table frames, chairs), which strongly perturb the geomagnetic field.\n\ni) (2 points) Find the direction of the magnetisation of the magnet: mark on its surface a dot at the point where the straight magnetic field line exits, and a cross where it enters. Before leaving the room, give the magnet with the markings to the invigilator.\n\nii) (4 points) Find the magnitude of the Earth’s magnetic field $|\\vec B_E|$ at the laboratory location.\n\niii) (4 points) Titanium is a paramagnetic material with magnetic susceptibility $\\chi \\ll 1$. A small sample of volume $V$ in an inhomogeneous field $\\vec B(\\vec r)$ experiences a force $\\vec F = \\frac{1}{2}(\\chi V/\\mu_0)\\,\\mathrm{grad}\\,B^2$ (‘grad’ denotes derivative in the direction of greatest change). Find $\\chi$ for the supplied titanium wire piece."
     }
    ]
   }

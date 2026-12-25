@@ -2,6 +2,1036 @@
  "competition": "Russia — All-Russian Olympiad in Physics, final stage, theoretical round (grades 9–11)",
  "years": [
   {
+   "year": 2000,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: A broken conveyor",
+     "problem": "Problem 1: A broken conveyor\n\nA long uniform beam was placed on two cylindrical rollers of radius $R = 0.5\\ \\mathrm{m}$ rotating in opposite directions (see the figure) so that its centre of mass was displaced from the axis of symmetry by $\\alpha L$, where $\\alpha = 3/8$ and $L = 2\\ \\mathrm{m}$ is the distance between the axes of the rollers. The beam is then released without a push. The coefficient of friction between the beam and the rollers is $k = 0.3$ and does not depend on their relative velocity. The angular velocity of rotation of the rollers is $\\omega_1 = 10\\ \\mathrm{s^{-1}}$. After the oscillations had become steady, the angular velocity of rotation of the rollers was decreased 10 times. Find the frequency $\\Omega$ and the amplitude $A_2$ of the new steady oscillations of the beam.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-1-1-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: A bead",
+     "problem": "Problem 2: A bead\n\nA thin light inextensible thread of length $2l$ is attached to two points $A$ and $B$ lying on one horizontal line at the distance $2a$ from each other (figure 1). A small heavy bead slides along the thread without friction. The acceleration of free fall is $g$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-1-2-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-1-2-fig2.png\n\n1. Find the frequency of small oscillations of the bead $\\omega_\\perp$ in the plane perpendicular to the segment joining the points of attachment of the thread.\n\n2. Find the frequency of small oscillations of the bead $\\omega_\\parallel$ in the vertical plane passing through the points of attachment of the thread.\n\n3. At what ratio $l/a$ can the trajectory of the bead, projected onto a horizontal plane, have the following form (figure 2)?\n\nNote. In solving the problem you may find useful the formula $(1 + x)^{1/2} \\approx 1 + \\frac{1}{2}x - \\frac{1}{8}x^2 + \\ldots$ for $x \\ll 1$."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: A non-ideal gas",
+     "problem": "Problem 3: A non-ideal gas\n\nThe curve $ABC$ (see the figure) is an adiabat for a certain substance whose internal energy depends on the product $p \\cdot V$, that is, $U = U(p \\cdot V)$. Find the total amount of heat that the body received in the process $1 - 2$ shown in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-1-3-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: An electrostatic voltmeter",
+     "problem": "Problem 4: An electrostatic voltmeter\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-1-4-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-1-4-fig2.png\n\nIn an electrostatic voltmeter the force of attraction between the metal plates of a parallel-plate capacitor $C$ is measured with an analytical balance (figure 1). At a constant voltage $V_1 = 500\\ \\mathrm{V}$ between the plates 1 and 2 the balance is brought into equilibrium by a weight of mass $m_1 = 200\\ \\mathrm{mg}$. A periodic sequence of triangular voltage pulses of duration $\\tau = 5 \\cdot 10^{-4}\\ \\mathrm{s}$ and repetition period $T = 0.01\\ \\mathrm{s}$ (figure 2) is applied to the plates of the capacitor. What is the amplitude $V_0$ of the pulses if in this case the balance is brought into equilibrium by a weight of mass $m_2 = 30\\ \\mathrm{mg}$? The period of natural oscillations of the balance is much greater than $T$."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: A circuit with a coil",
+     "problem": "Problem 5: A circuit with a coil\n\nIn the electric circuit with a Wheatstone bridge shown in the figure, the switch $K$ is opened after all the currents have become steady. Determine at what value of the resistances $R_1$ the greatest charge $Q$ will flow through the microammeter with internal resistance $r$ after the switch $K$ is opened. All the other parameters of the electric circuit indicated in the figure are to be considered given. Neglect the internal resistance of the voltage source and the resistance of the connecting wires.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-1-5-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: A block on a spring",
+     "problem": "Problem 1: A block on a spring\n\nOn a smooth horizontal surface a block oscillates on a spring along the $Ox$ axis. Towards the block, along the $Ox$ axis, a ball moves with the speed $v_0$ (figure 1), which after an elastic collision with the block bounces off in the opposite direction. The mass of the ball is many times smaller than the mass of the block. The graph of the coordinate $x$ of the block against time $t$ is shown in figure 2.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-2-1-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-2-1-fig2.png\n\n(In figure 2: the units are millimetres for $x$ and milliseconds for $t$.)\n\n1. Using the graph, find the maximum possible speed of the ball after the rebound at $v_0 = 0.06\\ \\mathrm{m/s}$.\n\n2. At what values of $v_0$ will the difference $\\Delta$ between the maximum possible speed of rebound and $v_0$ not depend on $v_0$? Find this difference."
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: The locomotive",
+     "problem": "Problem 2: The locomotive\n\nA long freight train starts from rest. The wagons are connected to one another by means of perfectly inelastic couplings. Initially the slack in each coupling is equal to $L$ (see the figure). The mass of the locomotive is $m$, and its ordinal number is the first. All the wagons are loaded, and the mass of each of them is also $m$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-2-2-fig1.png\n\n1. Taking the tractive force of the locomotive to be constant and equal to $F$, find the time in which $N$ wagons will be set in motion.\n\n2. Assuming that the train is very long ($N \\to \\infty$), determine the limiting speed $v_\\infty$ of the locomotive."
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: Dissolution",
+     "problem": "Problem 3: Dissolution\n\nInto water of mass $m$ a substance of the same mass is thrown that has the following properties:\n\n1. On dissolving in water the substance absorbs the energy $\\lambda$ per kilogram, where $\\lambda/c = 200\\ \\mathrm{K}$ and $c$ is the specific heat capacity of the substance, which is equal to the heat capacity of water and does not change on dissolution.\n\n2. The solubility $\\alpha$ of the substance in water, defined as the ratio of the mass of the dissolved substance to the mass of the solvent, $\\alpha = m_{\\text{subst}}/m_{\\text{solv}}$, in a saturated solution depends on the temperature (see the graph).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-2-3-fig1.png\n\nThe initial temperature of the substance is $+200^\\circ\\mathrm{C}$, that of the water $0^\\circ\\mathrm{C}$. Determine the steady temperature $t_{\\text{st}}$ of the solution and the final concentration $\\alpha_{\\text{st}}$. Neglect heat losses and evaporation."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: A non-ideal gas",
+     "problem": "Problem 4: A non-ideal gas\n\nThe curve $ABC$ (see the figure) is an adiabat for a certain substance whose internal energy depends on the product $p \\cdot V$, that is, $U = U(p \\cdot V)$. Find the total amount of heat that the body received in the process $1 - 2$ shown in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-2-4-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: An electric circuit",
+     "problem": "Problem 5: An electric circuit\n\nIn the electric circuit shown in the figure the switch $K$ is open and no currents flow. Determine:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-2-5-fig1.png\n\n1. The currents through the batteries $\\mathscr{E}_1$ and $\\mathscr{E}_2$ immediately after the switch $K$ is closed.\n\n2. The change of the electrostatic energy $\\Delta W$ of the system after the currents have stopped.\n\n3. The works $A_1$ and $A_2$ of the batteries $\\mathscr{E}_1$ and $\\mathscr{E}_2$ during the whole process.\n\n4. The amount of heat $Q$ released in the resistors after the switch $K$ is closed."
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: A block with a small motor",
+     "problem": "Problem 1: A block with a small motor\n\nA heavy block of mass $M$ is pressed by gravity against a disc of radius $R$ mounted on the horizontal shaft of a motor. The block can rotate freely about the axis $O$ (see the figure). The length of the block is $L$ and its thickness is $h$. The point of contact of the block with the disc is at the distance $l$ from the left edge of the block. The coefficient of sliding friction between the block and the disc is $\\mu$. Assuming that the motor can develop the power $P$, determine the angular velocity $\\omega$ of rotation of the disc as a function of the quantity $l$. Consider the cases of rotation of the disc clockwise ($\\omega^+$) and counterclockwise ($\\omega^-$). Draw qualitative graphs of $\\omega^+(l)$ and $\\omega^-(l)$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-3-1-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: Mouse gunners",
+     "problem": "Problem 2: Mouse gunners\n\nLeopold the Cat was standing at the edge of the roof of a shed. Two wicked little mice shot at him from a slingshot. However, the stone, having described an arc, after $t_1 = 1.2\\ \\mathrm{s}$ bounced elastically off the sloping side of the shed roof right at the cat's paws and after $t_2 = 1.0\\ \\mathrm{s}$ hit the paw of the mouse that had shot it (see the figure). At what distance $S$ from the mice was Leopold the Cat?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-3-2-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: Supercooled water",
+     "problem": "Problem 3: Supercooled water\n\nIt is known that distilled water, purified of impurities, can be cooled below the temperature $t_0 = 0^\\circ\\mathrm{C}$ without turning into ice. Depending on the external pressure, the process of crystallization of the water may begin at some temperature $t_1 < t_0$. The ice then formed differs in its physical properties from ordinary ice at the temperature $0^\\circ\\mathrm{C}$. Determine the specific latent heat of fusion of ice ($\\lambda_2$) at the temperature $t_1 = -10^\\circ\\mathrm{C}$. Take the specific heat capacity of water in the temperature interval from $-10^\\circ\\mathrm{C}$ to $0^\\circ\\mathrm{C}$ to be $c_1 = 4.17 \\cdot 10^3\\ \\mathrm{J/(kg \\cdot K)}$. Take the specific heat capacity of ice in this temperature interval to be $c_2 = 2.17 \\cdot 10^3\\ \\mathrm{J/(kg \\cdot K)}$. The specific latent heat of fusion of ice at the temperature $0^\\circ\\mathrm{C}$ is $\\lambda_1 = 3.32 \\cdot 10^5\\ \\mathrm{J/kg}$."
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: A black box",
+     "problem": "Problem 4: A black box\n\nA “black box” with three terminals is given. It is known that inside the box there is some circuit made up of resistors (see the figure). If a voltage source $U = 15\\ \\mathrm{V}$ is connected to the terminals (1), (3) and the voltages between the terminals (1), (2) and (2), (3) are measured with a voltmeter, they turn out to be $U_{12} = 6\\ \\mathrm{V}$ and $U_{23} = 9\\ \\mathrm{V}$. If the voltage source is connected to the terminals (2), (3), then $U_{21} = 10\\ \\mathrm{V}$, $U_{13} = 5\\ \\mathrm{V}$. What will the voltages $U_{13}$, $U_{32}$ be if the source is connected to the terminals (1), (2)? Draw the possible circuits of the “black box” with the minimum number of resistors. Assuming that the smallest resistance of all the resistors is $R$, find the resistances of the other resistors.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2000-3-4-fig1.png"
+    }
+   ]
+  },
+  {
+   "year": 2001,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: Sliding with internal oscillations",
+     "problem": "Problem 1: Sliding with internal oscillations\n\nOn an inclined plane making an angle $\\alpha$ with the horizontal there is, at rest at the initial moment, a box containing a load of mass $m$ that oscillates according to the law $x = A \\sin \\frac{2\\pi}{T}t$, with period $T$ and amplitude $A$, along a straight line perpendicular to the inclined plane (see the figure). The coefficient of friction of the box on the plane is $\\mu = \\tan\\alpha$. Find the mean speed of the box over a time much longer than $T$, assuming that during all this time the box moved translationally and did not bounce on the inclined plane. Find the condition under which the box will not bounce. The total mass of the box and the load is $M$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-1-1-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: Scraps of a manuscript",
+     "problem": "Problem 2: Scraps of a manuscript\n\nIt is said that in the archive of Lord Kelvin a scrap of a manuscript was found on which a closed cycle for $\\nu = 1$ mole of helium was drawn in $pV$ coordinates. The cycle consisted of an isotherm 1–2, an isochore 2–3 and an adiabat 3–1. The efficiency of this cycle is $\\eta = 0.125$. The scale along the volume axis is 1 division $= 0.5\\ \\mathrm{L}$; along the pressure axis, 1 division $= 5 \\cdot 10^3\\ \\mathrm{Pa}$. Find the volume of the gas in the isochoric process. In the figure the pressure axis is vertical and the volume axis horizontal.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-1-2-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: A nonlinear element",
+     "problem": "Problem 3: A nonlinear element\n\nThe circuit shown in figure 1 consists of a battery with EMF $\\mathscr{E} = 10\\ \\mathrm{V}$, a resistor of resistance $R = 100\\ \\mathrm{\\Omega}$, a capacitor of capacitance $C = 8\\ \\mathrm{\\mu F}$ and a nonlinear element NE whose current–voltage characteristic is shown in figure 2. At some moment the switch $K$ is closed. Assuming that the current flowing through NE is at every moment much smaller than the current flowing through the battery, determine the amount of heat released in NE.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-1-3-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-1-3-fig2.png\n\n(In the figures: the two-letter Russian abbreviation marks the nonlinear element NE; the units in figure 2 are milliamperes and volts.)"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: A tangled oscillatory circuit",
+     "problem": "Problem 4: A tangled oscillatory circuit\n\nA circuit consists of a capacitor of capacitance $C$, ideal diodes $D_1$ and $D_2$ and coils with inductances $L_1$ and $L_2 = 4L_1$. At the initial moment the switch K is open and the capacitor is charged to the voltage $V_0$. Find the dependence of the current through the coil $L_2$ on the time after the switch is closed, and draw the graph of this dependence.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-1-4-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: A stick and a lens",
+     "problem": "Problem 5: A stick and a lens\n\nIt is said that an optical diagram was found in the archive of Snellius showing a lens, an object, namely a stick of length $l$, and its image of length $l'$. With time the ink has faded, and only two points remain visible: the top of the stick $S$ and its image $S'$. It followed from the text that the principal optical axis passed through the middle of the stick perpendicular to it. Determine by construction the positions of the lens, the principal optical axis, the foci of the lens, the object and its image, and indicate what kind of lens it is (converging or diverging), if $l = 5\\ \\mathrm{cm}$, $l' = 2\\ \\mathrm{cm}$, $SS' = 15\\ \\mathrm{cm}$."
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: Braking distance",
+     "problem": "Problem 1: Braking distance\n\nA passenger car is travelling along a horizontal road with the speed $v_0$. If the driver locks the rear wheels, the braking distance of the car will be $L_1 = 28\\ \\mathrm{m}$. If the driver locks the front wheels, the braking distance will be $L_2 = 16\\ \\mathrm{m}$. What will the braking distance of the car be if all four wheels are locked? It is known that the centre of mass of the car is at equal distances from the axles of the front and rear wheels, whose diameters are the same."
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: Scraps of a manuscript",
+     "problem": "Problem 2: Scraps of a manuscript\n\nIt is said that in the archive of Lord Kelvin a scrap of a manuscript was found on which a closed cycle for $\\nu = 1$ mole of helium was drawn in $pV$ coordinates. The cycle consisted of an isotherm 1–2, an isochore 2–3 and an adiabat 3–1. The efficiency of this cycle is $\\eta = 0.125$. The scale along the volume axis is 1 division $= 0.5\\ \\mathrm{L}$; along the pressure axis, 1 division $= 5 \\cdot 10^3\\ \\mathrm{Pa}$. Find the volume of the gas in the isochoric process. In the figure the pressure axis is vertical and the volume axis horizontal.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-2-2-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: A spherical capacitor",
+     "problem": "Problem 3: A spherical capacitor\n\nA spherical capacitor with plate radii $R_1 = R$ and $R_3 = 3R$ is connected to a source of constant voltage $U$ (see the figure). The space between the plates is filled with two layers of different substances with resistivities $\\rho_1 = \\rho$ and $\\rho_2 = 2\\rho$ and dielectric permittivities $\\varepsilon_1 = \\varepsilon_2 = 1$. The radius of the spherical boundary between the layers is $R_2 = 2R$. The conductivity of the layers between the plates of the capacitor is much less than the conductivity of the material of the plates.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-2-3-fig1.png\n\n1. Find the charge on the boundary between the layers of the different substances.\n\n2. Find the current flowing through the capacitor."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: A parallel-plate capacitor",
+     "problem": "Problem 4: A parallel-plate capacitor\n\nA dielectric plate with dielectric permittivity $\\varepsilon$ is being moved into a parallel-plate capacitor of capacitance $C_0$. The capacitor is connected in the electric circuit shown in the figure. It turned out that the current flowing through the battery with EMF $\\mathscr{E}_1$ is then constant and equal to $I_0$. Both batteries are ideal.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-2-4-fig1.png\n\n1. Determine the current flowing through the resistor of resistance $R_1$.\n\n2. With what speed is the dielectric plate moving? In the calculations consider that the EMFs $\\mathscr{E}_1$ and $\\mathscr{E}_2$ are given, $R_1 = R_2 = R$, and the length of the plates of the capacitor $C_0$ is $l$."
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: A lens on a mirror",
+     "problem": "Problem 5: A lens on a mirror\n\nA thin symmetric biconvex lens of focal length $F_0 = 8\\ \\mathrm{cm}$ lies on the surface of a plane mirror.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-2-5-fig1.png\n\n1. Where will the image of a point source placed at the distance $l_1 = F_0$ from the lens be?\n\n2. Water is poured onto the surface of the mirror so that the water level coincides with the plane of symmetry of the lens. If a point source is now placed at the distance $l_2 = 12\\ \\mathrm{cm}$ from the lens, its image will coincide with the source itself. At what distance from the lens must the point source be placed for its image to coincide with itself if water is added so that it completely covers the lens?\n\nNote. The optical powers of thin lenses placed close against one another add up."
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: The flag",
+     "problem": "Problem 1: The flag\n\nA boat is being pulled in by a rope from the high bank of a lake. A small flag $C$ is tied to the rope. At the moment when the flag was in the middle of the section $AB$, the rope was directed at an angle $\\alpha = 60^\\circ$ to the horizontal. Find the speed of the flag at this moment if it is known that the speed of the boat was $u = 1\\ \\mathrm{m/s}$. The rope is inextensible.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-3-1-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: A platform on a rubber cord",
+     "problem": "Problem 2: A platform on a rubber cord\n\nA horizontal platform of mass $M = 300\\ \\mathrm{g}$ is suspended on a rubber cord $AB$ as shown in figure 1. The cord passes through a hole in a load. The mass of the load is $m = 100\\ \\mathrm{g}$. The system is in equilibrium. The load is then released without initial velocity from a height $h$ relative to the platform. Find at what minimum value of $h$ the cord will break if its maximum permissible extension is $x_k = 8\\ \\mathrm{cm}$. The dependence of the tension of the cord on its extension is shown in figure 2. The impact of the load on the platform is to be considered perfectly inelastic.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-3-2-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-3-2-fig2.png\n\n(In figure 2: the units are newtons on the vertical axis and centimetres on the horizontal axis.)"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: A heat conductor",
+     "problem": "Problem 3: A heat conductor\n\nA thermally insulated vessel contains a mixture of water and ice at the temperature $t_1 = 0^\\circ\\mathrm{C}$. The end of a copper rod whose side surface is covered with a heat-insulating layer is introduced into the vessel through its wall. The other end of the rod is immersed in water boiling at atmospheric pressure. After the time $\\tau_{\\text{Cu}} = 15\\ \\mathrm{min}$ all the ice in the vessel had melted. If in this experiment a steel rod of the same cross-section but of a different length had been used instead of the copper rod, all the ice would have melted after the time $\\tau_{\\text{st}} = 48\\ \\mathrm{min}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-3-3-fig1.png\n\n(In the figure: the labels mean “thermal insulation”, “water and ice at $0^\\circ\\mathrm{C}$”, “boiling water”, “copper” and “steel”.)\n\nThe rods are connected in series (see the figure). What will the temperature $t$ be at the place of contact of the copper and steel rods? Consider two cases:\n\n1. the boiling water is in contact with the end of the copper rod;\n\n2. the boiling water is in contact with the end of the steel rod.\n\nAfter what time $\\tau$ will all the ice melt when the rods are connected in series? Will this time be the same in cases 1 and 2?"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: Jumpers",
+     "problem": "Problem 4: Jumpers\n\nAn electric circuit is made up of seven resistors connected in series: $R_1 = 1\\ \\mathrm{k\\Omega}$, $R_2 = 2\\ \\mathrm{k\\Omega}$, $R_3 = 3\\ \\mathrm{k\\Omega}$, $R_4 = 4\\ \\mathrm{k\\Omega}$, $R_5 = 5\\ \\mathrm{k\\Omega}$, $R_6 = 6\\ \\mathrm{k\\Omega}$, $R_7 = 7\\ \\mathrm{k\\Omega}$, and four jumpers (see the figure). The input voltage is $U = 53.2\\ \\mathrm{V}$. Indicate the resistor through which the smallest current flows. Find the value of the current through this resistor. Through which resistor does the largest current flow? Find its value.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2001-3-4-fig1.png"
+    }
+   ]
+  },
+  {
+   "year": 2002,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: A bead",
+     "problem": "Problem 1: A bead\n\nA smooth wire is bent so that if the $Oy$ axis is made to coincide with one of its parts, the other part of the wire coincides with the graph of the function $y = ax^3$ for $x > 0$ (see the figure). The wire rotates uniformly about the vertical axis $Oy$ with the angular velocity $\\omega$. A bead $M$, which can slide along the wire with negligibly small friction, is threaded on it. Find the coordinates $x_0$ and $y_0$ of the equilibrium position of the bead and the period $T$ of small oscillations about this position.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-1-1-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: A petrol burner",
+     "problem": "Problem 2: A petrol burner\n\nBy means of a petrol burner the temperature $t_1 = -3^\\circ\\mathrm{C}$ is maintained in a room when the temperature outdoors is $t_2 = -23^\\circ\\mathrm{C}$. It is proposed to use the petrol in a motor with efficiency $\\eta = 0.4$, and to use the mechanical energy obtained to run a heat pump that transfers heat from outdoors into the room according to an ideal refrigeration cycle. What temperature $t_3$ can be maintained in the room in this case with the same consumption of petrol? The motor is outside the room."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: A commutator motor",
+     "problem": "Problem 3: A commutator motor\n\nA commutator motor is fed from a direct-current source of voltage $U = 12\\ \\mathrm{V}$. At idle running the current through the windings of the rotor is $I_1 = 4\\ \\mathrm{A}$. When the rotor was braked to a complete stop, the current increased to $I_2 = 24\\ \\mathrm{A}$. What is the greatest useful mechanical power that can be obtained with this electric motor if the magnetic field in it is produced by permanent magnets and the moment of the friction forces in the bearings of the rotor does not depend on its speed of rotation or on the mechanical load?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: The charge on a capacitor",
+     "problem": "Problem 4: The charge on a capacitor\n\nA thin layer of substance carrying a charge $q$ instantly separates from one of the plates of an initially uncharged capacitor. It then moves translationally as a whole with a constant velocity $v$ towards the opposite plate (see the figure). Find the dependence of the current in the circuit on time while the layer moves inside the capacitor. The distance between the plates of the capacitor is $D$, the cross-sectional area of the plates is $S$, and the inductance of the coil is $L$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-1-4-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: A lens and a cross",
+     "problem": "Problem 5: A lens and a cross\n\nIt is said that an optical diagram showing a lens, an object and its image was found in the archive of Snellius. With time the ink has dried up, and only the object on a scale grid has remained (see the figure). It follows from the text that the object and the image were of the same size and shape, and that the principal optical axis was parallel to some of the lines of the scale grid. Restore the optical diagram (the image, the lens, the foci).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-1-5-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: A powerful car",
+     "problem": "Problem 1: A powerful car\n\nA car of mass $m = 1\\ \\mathrm{t}$ moves along a horizontal road. The coefficient of friction of the tyres on the asphalt is $\\mu = 0.1$. There is no friction in the axles. The air resistance force is proportional to the square of the speed of the car: $F_{\\text{res}} = kv^2$, where $k = 0.2\\ \\mathrm{N \\cdot s^2/m^2}$. Determine how the maximum speed $v_{\\max}$ that the car can reach depends on the power $N$ of the engine installed in it. Draw a graph of this dependence for $0 < N < 100\\ \\mathrm{kW}$."
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: Leopold the Cat",
+     "problem": "Problem 2: Leopold the Cat\n\nLeopold the Cat was sitting at the very edge of the roof of a shed. Two naughty little mice decided to shoot at him from a catapult (slingshot), but the cat noticed them and decided to shoot back... The stones from the slingshots of the mice and of the cat flew out simultaneously and collided at the middle of the segment $AB$ (see the figure). Find the height $H$ of the shed and the ratio of the path travelled by the stone of Leopold the Cat to the path travelled by the stone of the mice, if it is known that $\\angle\\varphi = 30^\\circ$, the speed of the stone that left the mice's slingshot is $v_0 = 7\\ \\mathrm{m/s}$, and the cat shot horizontally.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-2-2-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: A freezer",
+     "problem": "Problem 3: A freezer\n\nIn summer, at a room temperature $t_1 = 27^\\circ\\mathrm{C}$, an industrial freezer working at full power maintained the temperature $t_2 = -23^\\circ\\mathrm{C}$ in its chamber. In winter the temperature in the room fell to $t_3 = 7^\\circ\\mathrm{C}$. Because of the failure of a relay the unit again started working at full power. What did the temperature $t_x$ in the chamber become? Consider the unit to be an ideal machine."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: In fields",
+     "problem": "Problem 4: In fields\n\nA particle of mass $m$ with charge $q$ moves with a velocity of constant magnitude in a region of space where there are three mutually perpendicular fields: an electric field of strength $E$, a magnetic field of induction $B$ and the gravitational field $g$ (see the figure). At some moment the fields $E$ and $B$ are switched off. The minimum kinetic energy of the particle during the motion is half of the initial one. Find the projections of the velocity of the particle onto the directions of the fields $\\vec E$, $\\vec B$ and $\\vec g$ at the moment the fields are switched off.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-2-4-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: A circuit with a diode",
+     "problem": "Problem 5: A circuit with a diode\n\nIn the circuit (see the figure) the batteries and the diode are ideal. The switches are open and the capacitors uncharged. First the switch $K_1$ is closed. After the transient processes in the circuit have ended, the switch $K_2$ is closed. Find the amounts of heat $Q_1$ and $Q_2$ released in the resistors $R_1$ and $R_2$ from the moment the switch $K_1$ was closed. It is known that $\\mathscr{E}_2 = 2\\mathscr{E}_1 = 2\\mathscr{E}$, $C_1 = C_2 = C$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-2-5-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: A space probe",
+     "problem": "Problem 1: A space probe\n\nThe space probe “Shoemaker” is to become for some time a satellite of the asteroid Eros. According to calculations it will orbit the asteroid at a height equal to $n = 1/15$ of the radius of Eros with a period $T = 4.5$ hours. Determine the expected mean density $\\rho$ of the asteroid. The gravitational constant is $G = 6.67 \\cdot 10^{-11}\\ \\mathrm{N \\cdot m^2/kg^2}$."
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: A beetle on a stick",
+     "problem": "Problem 2: A beetle on a stick\n\nA stick $AB$ of length $L$ stands against a vertical wall (see the figure). A beetle sits on its lower end $B$. At the moment when the end $B$ began to be moved to the right along the floor with a constant speed $v$, the beetle started crawling along the stick with a constant speed $u$ relative to it. To what maximum height above the floor will the beetle rise during its motion along the stick if the upper end of the stick does not come off the wall?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-3-2-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: Two wires",
+     "problem": "Problem 3: Two wires\n\nTwo thin copper wires of equal length were connected in parallel and joined in series with a light bulb to a source of constant voltage. The first wire warmed up by $16^\\circ\\mathrm{C}$ above room temperature, and the second by $\\alpha = 2$ times less. By how many degrees above room temperature will the wires warm up if their parallel connection is replaced by a series connection? The resistance of each of the wires is much less than the resistances of the bulb and of the source; the dependence of the resistance of the wires on temperature is not to be taken into account."
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: A nonlinear element",
+     "problem": "Problem 4: A nonlinear element\n\nAn electric circuit (figure 1) consists of a resistor $R$ and a nonlinear element $X$ connected in series. The current–voltage characteristics of the elements $R$ and $X$ are known (figure 2). On the section $0 \\leq U \\leq U_0$ the characteristics of the two elements coincide. A certain voltage $V$ is applied to the input of the circuit.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-3-4-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2002-3-4-fig2.png\n\n1. Determine what fraction $\\eta_1$ of the heat released in the circuit falls to the nonlinear element in the cases $V \\leq 2U_0$ and $V = 4U_0$.\n\n2. Let us connect one more element $X$ in series into the circuit. Draw the current–voltage characteristic of the two nonlinear elements connected in series. Determine what fraction $\\eta_2$ of the heat released in the circuit falls to both nonlinear elements in the case $V = 4U_0$.\n\n3. And now let us connect the second element $X$ in parallel with the first. Draw the current–voltage characteristic of the two nonlinear elements connected in parallel. Determine what fraction $\\eta_3$ of the heat released in the circuit falls to both nonlinear elements in the case $V = 4U_0$."
+    }
+   ]
+  },
+  {
+   "year": 2003,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: A hinged construction",
+     "problem": "Problem 1: A hinged construction\n\nThe construction (see the figure) consists of three identical small balls of mass $m$ each, hinged together by light spokes of length $l$. In the equilibrium position the construction is held by a vertical spring of stiffness $k$ and has the shape of a square.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-1-1-fig1.png\n\n1. Find the length $l_0$ of the undeformed spring.\n\n2. Let the lower ball be displaced vertically (up or down) by a small (compared with $l$) distance $x$. Determine the change $\\Delta E_{\\text{pot}}$ of the potential energy of the system.\n\n3. Let the lower ball be given a vertically directed velocity $v$. Determine the kinetic energy $\\Delta E_{\\text{kin}}$ of the system.\n\n4. Determine the period $T$ of small vertical oscillations of the lower ball."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: The heat capacity of a gas",
+     "problem": "Problem 2: The heat capacity of a gas\n\nA closed cycle (see the figure) was performed with a mole of an ideal gas, where 3–1 is an adiabat. Determine the maximum pressure $p_{\\max}$ of the gas during the cycle and its heat capacity $C_V$ at constant volume, and calculate (more accurately than direct measurement on the graph gives) the “tangent” of the angle ($\\mathrm{K/m^3}$) between the isotherm and the adiabat at point 1 on the $(T,V)$ plane.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-1-2-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: Glyuk continues his research",
+     "problem": "Problem 3: Glyuk continues his research\n\nWhile studying a certain substance, the experimenter Glyuk found that for a small change of volume $\\Delta V$ the pressure has to be increased by a small amount $\\Delta p_1$ if this is done isothermally, and by a small amount $\\Delta p_2$ if the compression is carried out adiabatically. In addition, Glyuk measured the specific heat capacities $C_v$ at constant volume and $C_p$ at constant pressure at the same point. Unfortunately, the result of the last measurement ($C_p$) was lost. Help Glyuk to recover the value of $C_p$ from the results of the first three measurements. Consider two cases:\n\n1. the substance under study was an ideal gas;\n\n2. a substance with an unknown equation of state was studied."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: A charged particle in a magnetic field",
+     "problem": "Problem 4: A charged particle in a magnetic field\n\nIn a non-uniform magnetic field of induction $B = \\alpha x$ ($x \\geq 0$) (see the figure) a particle of mass $m$ and charge $q$ starts with the initial velocity $v$ directed along the $Ox$ axis. Determine the maximum displacement $x_{\\max}$ of the particle along the $x$ axis.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-1-4-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: A nonlinear element",
+     "problem": "Problem 5: A nonlinear element\n\nIn the circuit (figure 1) the electromotive force of the source is $\\mathscr{E} = 12\\ \\mathrm{V}$, the resistance of the resistor is $R = 4\\ \\mathrm{\\Omega}$, the inductance of the coil is $L = 0.5\\ \\mathrm{H}$, and the nonlinear element E has a known current–voltage characteristic $I(U)$ (figure 2). At the initial moment the switch K is open and no current flows in the coil.\n\n1. What amount of heat $Q_{\\text{E}}$ will be released in the nonlinear element after the switch is closed?\n\n2. Plot a qualitative graph of the current in the coil as a function of time.\n\nThe internal resistance of the source is to be neglected. Indicate the characteristic points on the graph.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-1-5-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-1-5-fig2.png\n\n(In the figures: the Russian letter in the box marks the nonlinear element E; the unit of the voltage in figure 2 is volts.)"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: The “flat” Earth",
+     "problem": "Problem 1: The “flat” Earth\n\nIn ancient times people believed the Earth to be flat. Let us imagine that the Earth really is not a ball of radius $R = 6370\\ \\mathrm{km}$ but an infinite flat layer of thickness $H$. Assuming that the density of the Earth is constant and the same in both models, determine at what thickness of the “flat” Earth the acceleration of free fall on its surface would be the same as on the surface of the real Earth.\n\nNote. The analogy between the electrostatic and gravitational fields may be used."
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: A self-rolling carpet",
+     "problem": "Problem 2: A self-rolling carpet\n\nA slope is a smooth transition between two flat surfaces whose heights differ by $h$ (see the figure). On the slope and on the flat surfaces small rough massive rollers are placed quite densely (the distance between the axes of neighbouring rollers is $l$), and a long heavy carpet rolls over them. Determine the steady speed $v$ of the carpet.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-2-2-fig1.png\n\nThe mass $m$ of a roller is concentrated at its rim. The friction in the axles of the rollers may be neglected. Initially the rollers were at rest. The mass of the carpet per unit length is $\\rho$. The flexibility of the carpet allows it to follow the profile of the slope, but at the same time does not let its front edge sag between the rollers."
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: A “hydrogen bomb”",
+     "problem": "Problem 3: A “hydrogen bomb”\n\nHydrogen is in a steel spherical high-pressure container (a “bomb”). The density of steel is $\\rho = 7.8 \\cdot 10^3\\ \\mathrm{kg/m^3}$, its ultimate strength $\\sigma = 5 \\cdot 10^8\\ \\mathrm{N/m^2}$. The hydrogen from the container fills the light extensible envelope of a balloon at the constant temperature $T = 300\\ \\mathrm{K}$. Can this balloon lift the spherical container in which the hydrogen was before?\n\nThe universal gas constant is $R = 8.3\\ \\mathrm{J/(mol \\cdot K)}$; take the molar mass of air equal to $29 \\cdot 10^{-3}\\ \\mathrm{kg/mol}$.\n\nIn the calculation the weight of the hydrogen and of the envelope of the balloon may be neglected."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: Electric current instead of a shovel",
+     "problem": "Problem 4: Electric current instead of a shovel\n\nIn 1899 the outstanding American physicist Robert Wood found an original solution of a difficult technical problem, for which the institute where he worked immediately received a prize of 200000 dollars. The “electric thawing” that he invented is widely used to this day.\n\nOnce, during a severe frost, water froze over a section of length $l_1 \\approx 5$ metres in an iron pipe of length $l = 100$ metres laid underground to a senator's house, and the water supply stopped working. Wood proposed connecting wires from the secondary winding of a step-down transformer to the ends of the pipe, and $t = 10$ minutes after the connection water poured from the tap. Approximately what voltage $U$ was applied to the ends of the pipe, and what was the current $I$ in it? How would the thawing time change if the length of the frozen section were 2 times greater?\n\nThe diameters of the pipe are: inner $D_1 = 20\\ \\mathrm{mm}$, outer $D_2 = 26\\ \\mathrm{mm}$. For iron: density $d_{\\text{Fe}} = 7.8\\ \\mathrm{g/cm^3}$, specific heat capacity $c_{\\text{Fe}} = 0.45\\ \\mathrm{kJ/(kg \\cdot K)}$, resistivity $\\rho_{\\text{Fe}} = 0.1\\ \\mathrm{\\Omega \\cdot mm^2/m}$. For ice: density $d_{\\text{i}} = 0.9\\ \\mathrm{g/cm^3}$, specific heat capacity $c_{\\text{i}} = 2.1\\ \\mathrm{kJ/(kg \\cdot K)}$, specific latent heat of fusion $\\lambda = 340\\ \\mathrm{kJ/kg}$.\n\nNote. To simplify the solution it may be assumed that there is also frozen water outside the pipe."
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: A blinker",
+     "problem": "Problem 5: A blinker\n\nIn the circuit (see the figure) the switch $K$ is in the middle (open) position, and the capacitors $C_1$ and $C_2$ of equal capacitance $C$ are uncharged. At some moment the switch is closed into one of the positions. After equilibrium has been established in the circuit it is thrown over to the opposite position. Find the ratio $Q_{L_1}/Q_{L_2}$ of the amounts of heat released in the incandescent lamps $L_1$ and $L_2$ after the switching has been repeated many times. The current sources with EMF $\\mathscr{E}$, $2\\mathscr{E}$ and $3\\mathscr{E}$ are to be considered ideal.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-2-5-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: A receding stone",
+     "problem": "Problem 1: A receding stone\n\nA boy threw a stone at some angle $\\alpha$ to the horizontal. Neglecting air resistance, determine at what values of the throwing angle $\\alpha$ the stone will be moving away from the boy all the time (until it falls to the ground)."
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: A float in a centrifuge",
+     "problem": "Problem 2: A float in a centrifuge\n\nA vessel of water stands on a horizontal platform. A thin rod $AB$ is fixed in the vessel, inclined to the horizontal at an angle $\\alpha$ (see the figure). A ball of radius $R$ can slide without friction along the rod, which passes through its centre. The density of the ball is $\\rho_0$, the density of water is $\\rho$ ($\\rho_0 < \\rho$). When the system rotates with a constant angular velocity about the vertical axis $OO'$ passing through the lower end $A$ of the rod, the centre of the ball settles at the distance $l$ from this end.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-3-2-fig1.png\n\n1. With what force $N$ does the ball act on the rod?\n\n2. Find the angular velocity $\\omega$ of rotation of the platform.\n\n3. At what minimum angular velocity of rotation $\\omega_{\\min}$ will the ball “sink” and end up at the bottom of the vessel?\n\nThere is enough water for the ball to be always completely immersed in water."
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: Baikal frosts",
+     "problem": "Problem 3: Baikal frosts\n\nIn winter a thick layer of ice freezes on the surface of Lake Baikal. Suppose that somewhere in December the thickness of the ice is $x = 80\\ \\mathrm{cm}$. The air temperature is $t = -40^\\circ\\mathrm{C}$. With what speed $v$ (in mm/h) does the thickness of the ice layer increase in this period?\n\nFor ice: density $\\rho_{\\text{i}} = 0.92\\ \\mathrm{g/cm^3}$, specific latent heat of fusion $\\lambda = 3.3 \\cdot 10^5\\ \\mathrm{J/kg}$, thermal conductivity $k = 2.2\\ \\mathrm{W/(m \\cdot {}^\\circ C)}$.\n\nNote. The amount of heat passing per unit time through a layer of a substance of area $S$ and thickness $h$ at a temperature difference $\\Delta t$ between its surfaces is determined by the relation $q = kS\\Delta t/h$. The heat capacity of water and ice is not to be taken into account."
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: Heating and cooling of a wire",
+     "problem": "Problem 4: Heating and cooling of a wire\n\nA cylindrical conductor of cross-sectional area $S = 0.1\\ \\mathrm{cm^2}$ is connected to a source of direct current. The temperature of the conductor begins to rise. As can be seen from the graph of the temperature $t$ against the time $\\tau$ (see the figure), after the time $\\tau_1 = 10\\ \\mathrm{min}$ the temperature of the conductor becomes equal to $t_1 = 90^\\circ\\mathrm{C}$.\n\n1. In what time $\\tau_0$ would the temperature of the conductor have reached the value $t_1$ if the conductor had been surrounded by a heat-proof shell?\n\n2. Find the current $I$ in the conductor.\n\n3. Suppose that after the time $\\tau_2 = 5\\ \\mathrm{min}$ the conductor was disconnected from the current source and began to cool. Determine in approximately what time $\\Delta\\tau$ the temperature of the conductor will change from $70^\\circ\\mathrm{C}$ to $65^\\circ\\mathrm{C}$.\n\nFor the material of the conductor: specific heat capacity $c = 390\\ \\mathrm{J/(kg \\cdot {}^\\circ C)}$, density $\\rho = 8.9 \\cdot 10^3\\ \\mathrm{kg/m^3}$, resistivity $\\rho_{\\text{m}} = 1.75 \\cdot 10^{-8}\\ \\mathrm{\\Omega \\cdot m}$, which is practically independent of temperature.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2003-3-4-fig1.png\n\n(In the figure: the unit on the time axis is minutes.)"
+    }
+   ]
+  },
+  {
+   "year": 2004,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: Football in a strong wind",
+     "problem": "Problem 1: Football in a strong wind\n\nA footballer kicks a ball of mass $m$, giving it the initial velocity $v_1$ directed at an angle $\\alpha$ to the horizontal against a wind blowing along the surface of the ground. Having described a certain trajectory, the ball returned to the initial point with the speed $v_2$. At what angle $\\beta$ did the ball fall to the ground? What is the speed $u$ of the wind? How long, $\\tau$, was the ball in flight? Take the air resistance force to be proportional to the velocity of the ball relative to the air: $\\vec F_{\\text{res}} = -k \\cdot \\vec V_{\\text{rel}}$, where the coefficient of proportionality $k$ is a known quantity."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: A cooling planet",
+     "problem": "Problem 2: A cooling planet\n\nCosmonauts who landed on a distant planet found in the course of their research that:\n\n• the planet is so far from all stars that the only source of energy on it is the radioactive decay reactions taking place in its interior;\n\n• the planet is homogeneous and has the shape of a ball, and the radioactive elements are uniformly distributed over its whole volume;\n\n• the half-life of the radioactive elements is 1 million years (the course of this process does not depend on temperature);\n\n• the temperature at the surface of the planet is $t_1 = 0^\\circ\\mathrm{C}$, and at its centre $t_2 = 100^\\circ\\mathrm{C}$;\n\n• there is no atmosphere, and the planet continuously loses energy through thermal radiation.\n\nAssuming that the energy radiated per unit time from a unit area of the surface of the planet is proportional to the fourth power of the absolute temperature of the surface, and that the heat flow inside the planet is proportional to the temperature drop per unit distance $\\Delta T/\\Delta r$, determine:\n\n1. the temperature at the distance $r = R/2$ from the centre of the planet at the time of the research;\n\n2. the temperature of the surface of the planet after 4 million years;\n\n3. the temperature at the centre of the planet after 4 million years."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: A flying coil",
+     "problem": "Problem 3: A flying coil\n\nNear the north pole of a vertically placed magnetized rod (a permanent magnet) there is a thin ring-shaped coil of mass $m = 10\\ \\mathrm{g}$ (see the figure). The coil can move freely along the vertical axis $z$. If the coil is made to oscillate harmonically about this position with the amplitude $A = 5\\ \\mathrm{mm}$ and the frequency $\\nu = 50\\ \\mathrm{Hz}$, an alternating voltage of amplitude $\\mathscr{E}_0 = 1\\ \\mathrm{V}$ appears at its open ends. What direct current (in magnitude and direction) must be passed through the coil for it to hover in the initial position?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-1-3-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: Particles in a magnetic field",
+     "problem": "Problem 4: Particles in a magnetic field\n\nTwo particles with equal masses $m$ and charges $q$ and $-q$ start to move with zero initial velocities in a uniform magnetic field $\\vec B$ perpendicular to the segment of length $R$ joining them (see the figure).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-1-4-fig1.png\n\n1. Find the minimum value of the magnetic induction $B = B_0$ (the critical field) at which the particles will not collide with each other.\n\n2. At what distance $r$ from each other will they be at the closest approach if $B > B_0$?\n\n3. Find the velocities of the particles and the distance between them at the moment of closest approach for the critical value of the magnetic field. How will the particles move in this case after their closest approach? Draw a qualitative graph of the trajectory of the particles."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: A mass spectrograph",
+     "problem": "Problem 5: A mass spectrograph\n\nA device for determining the isotopic composition of atoms consists of two main parts: a velocity selector C and a mass spectrograph M (see the figure). Ionized atoms of some element, having various velocities, enter the velocity selector through a system of diaphragms with openings. In the selector they move in crossed uniform electric $\\vec E_0$ and magnetic $\\vec B_0$ fields and then fly through a small opening into the mass spectrograph, in which there is a uniform magnetic field of induction $\\vec B$. On striking a photographic plate, the ions leave their trace on it at a certain distance $x$ from the point of entry into the mass spectrograph. Suppose that the experiment was performed with the following values of the fields: $E_0 = 360\\ \\mathrm{V/cm}$, $B_0 = 0.26\\ \\mathrm{T}$, $B = 0.24\\ \\mathrm{T}$. Traces of ions were recorded on the photographic plate at $x_1 = 23.2\\ \\mathrm{cm}$, $x_2 = 24.4\\ \\mathrm{cm}$, $x_3 = 46.4\\ \\mathrm{cm}$, $x_4 = 48.8\\ \\mathrm{cm}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-1-5-fig1.png\n\n(In the figure: the Russian letter next to the vertical boundary marks the photographic plate.)\n\nUsing the table of isotopes of the chemical elements, determine the ions of which element left their traces on the photographic plate. Write down the chemical formulas of the ions corresponding to the various values of $x$.\n\nThe elementary charge is $e = 1.602 \\cdot 10^{-19}\\ \\mathrm{C}$, the atomic mass unit is $1\\ \\mathrm{u} = 1.660 \\cdot 10^{-27}\\ \\mathrm{kg}$.\n\nNote. Isotopes are atoms of one and the same element whose nuclei have the same charge numbers $Z$ but different mass numbers $A$.\n\nReference data given in the paper: isotopic composition of the elements.\n\n$$\\begin{array}{|c|l|c|l|}\\hline\nZ & \\text{Name} & \\text{Symbol} & \\text{Mass number (abundance of the isotope in \\%)} \\\\ \\hline\n1 & \\text{Hydrogen} & \\mathrm{H} & 1\\ (99.986);\\ 2\\ (0.014) \\\\ \\hline\n2 & \\text{Helium} & \\mathrm{He} & 3\\ (10^{-5});\\ 4\\ (100) \\\\ \\hline\n3 & \\text{Lithium} & \\mathrm{Li} & 6\\ (7.93);\\ 7\\ (92.07) \\\\ \\hline\n4 & \\text{Beryllium} & \\mathrm{Be} & 9\\ (100) \\\\ \\hline\n5 & \\text{Boron} & \\mathrm{B} & 10\\ (19.8);\\ 11\\ (80.2) \\\\ \\hline\n6 & \\text{Carbon} & \\mathrm{C} & 12\\ (98.9);\\ 13\\ (1.1) \\\\ \\hline\n7 & \\text{Nitrogen} & \\mathrm{N} & 14\\ (99.62);\\ 15\\ (0.38) \\\\ \\hline\n8 & \\text{Oxygen} & \\mathrm{O} & 16\\ (99.76);\\ 17\\ (0.04);\\ 18\\ (0.20) \\\\ \\hline\n9 & \\text{Fluorine} & \\mathrm{F} & 19\\ (100) \\\\ \\hline\n10 & \\text{Neon} & \\mathrm{Ne} & 20\\ (90.0);\\ 21\\ (0.27),\\ 22\\ (9.73) \\\\ \\hline\n11 & \\text{Sodium} & \\mathrm{Na} & 23\\ (100) \\\\ \\hline\n12 & \\text{Magnesium} & \\mathrm{Mg} & 24\\ (77.4);\\ 25\\ (11.5);\\ 26\\ (11.1) \\\\ \\hline\n13 & \\text{Aluminium} & \\mathrm{Al} & 27\\ (100) \\\\ \\hline\n14 & \\text{Silicon} & \\mathrm{Si} & 28\\ (89.6);\\ 29\\ (6.2);\\ 30\\ (4.2) \\\\ \\hline\n15 & \\text{Phosphorus} & \\mathrm{P} & 31\\ (100) \\\\ \\hline\n16 & \\text{Sulfur} & \\mathrm{S} & 32\\ (95.1);\\ 33\\ (0.74):\\ 34\\ (4.2);\\ 36\\ (0.016) \\\\ \\hline\n17 & \\text{Chlorine} & \\mathrm{Cl} & 35\\ (75.4);\\ 37\\ (24.6) \\\\ \\hline\n18 & \\text{Argon} & \\mathrm{Ar} & 36\\ (0.307);\\ 38\\ (0.061);\\ 40\\ (99.632) \\\\ \\hline\n19 & \\text{Potassium} & \\mathrm{K} & 39\\ (93.38);\\ 40\\ (0.012);\\ 41\\ (6.61) \\\\ \\hline\n20 & \\text{Calcium} & \\mathrm{Ca} & 40\\ (96.96);\\ 42\\ (0.64);\\ 43\\ (0.15);\\ 44\\ (2.06);\\ 46\\ (0.0034);\\ 48\\ (0.19) \\\\ \\hline\n21 & \\text{Scandium} & \\mathrm{Sc} & 45\\ (100) \\\\ \\hline\n22 & \\text{Titanium} & \\mathrm{Ti} & 46\\ (7.95);\\ 47\\ (7.75);\\ 48\\ (73.45);\\ 49\\ (5.51);\\ 50\\ (5.34) \\\\ \\hline\n24 & \\text{Chromium} & \\mathrm{Cr} & 50\\ (4.49);\\ 52\\ (83.78);\\ 53\\ (9.43);\\ 54\\ (2.30) \\\\ \\hline\n25 & \\text{Manganese} & \\mathrm{Mn} & 55\\ (100) \\\\ \\hline\n26 & \\text{Iron} & \\mathrm{Fe} & 54\\ (6.04);\\ 56\\ (91.57),\\ 57\\ (2.11);\\ 58\\ (0.28) \\\\ \\hline\n27 & \\text{Cobalt} & \\mathrm{Co} & 59\\ (100) \\\\ \\hline\n28 & \\text{Nickel} & \\mathrm{Ni} & 58\\ (67.4);\\ 60\\ (26.7);\\ 61\\ (1.2);\\ 62\\ (3.8),\\ 64\\ (0.88) \\\\ \\hline\n29 & \\text{Copper} & \\mathrm{Cu} & 63\\ (70.13);\\ 65\\ (29.87) \\\\ \\hline\n30 & \\text{Zinc} & \\mathrm{Zn} & 64\\ (50.9);\\ 66\\ (27.3);\\ 67\\ (3.9);\\ 68\\ (17.4);\\ 70\\ (0.5) \\\\ \\hline\n31 & \\text{Gallium} & \\mathrm{Ga} & 69\\ (61.2);\\ 71\\ (38.8) \\\\ \\hline\n32 & \\text{Germanium} & \\mathrm{Ge} & 70\\ (21.2);\\ 72\\ (27.3);\\ 73\\ (7.9);\\ 74\\ (37.1);\\ 76\\ (6.5) \\\\ \\hline\n33 & \\text{Arsenic} & \\mathrm{As} & 75\\ (100) \\\\ \\hline\n34 & \\text{Selenium} & \\mathrm{Se} & 74\\ (0.9);\\ 76\\ (9.5);\\ 77\\ (8.3);\\ 78\\ (24.0);\\ 80\\ (48.0);\\ 82\\ (9.3) \\\\ \\hline\n35 & \\text{Bromine} & \\mathrm{Br} & 79\\ (50.6);\\ 81\\ (49.4) \\\\ \\hline\n36 & \\text{Krypton} & \\mathrm{Kr} & 78\\ (0.35);\\ 80\\ (2.01);\\ 82\\ (11.53);\\ 83\\ (11.53);\\ 84\\ (57.11);\\ 86\\ (17.47) \\\\ \\hline\n37 & \\text{Rubidium} & \\mathrm{Rb} & 85\\ (72.8);\\ 87\\ (27.2) \\\\ \\hline\n38 & \\text{Strontium} & \\mathrm{Sr} & 84\\ (0.56);\\ 86\\ (9.86);\\ 87\\ (7.02);\\ 88\\ (82.56) \\\\ \\hline\n39 & \\text{Yttrium} & \\mathrm{Y} & 89\\ (100) \\\\ \\hline\n40 & \\text{Zirconium} & \\mathrm{Zr} & 90\\ (48);\\ 91\\ (11.5);\\ 92\\ (22);\\ 94\\ (17);\\ 96\\ (1.5) \\\\ \\hline\n41 & \\text{Niobium} & \\mathrm{Nb} & 93\\ (100) \\\\ \\hline\n42 & \\text{Molybdenum} & \\mathrm{Mo} & 92\\ (14.9);\\ 94\\ (9.4);\\ 95\\ (16.1);\\ 96\\ (16.6);\\ 97\\ (9.65);\\ 98\\ (24.1);\\ 100\\ (9.25) \\\\ \\hline\n44 & \\text{Ruthenium} & \\mathrm{Ru} & 96\\ (5.68);\\ 98\\ (2.22);\\ 99\\ (12.81);\\ 100\\ (12.70);\\ 101\\ (16.98);\\ 102\\ (31.34);\\ 104\\ (18.27) \\\\ \\hline\n45 & \\text{Rhodium} & \\mathrm{Rh} & 103\\ (100) \\\\ \\hline\n46 & \\text{Palladium} & \\mathrm{Pd} & 102\\ (0.8);\\ 104\\ (9.3);\\ 103\\ (22.6);\\ 106\\ (27.2);\\ 108\\ (26.8);\\ 110\\ (13.5) \\\\ \\hline\n\\end{array}$$"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: The steam locomotive",
+     "problem": "Problem 1: The steam locomotive\n\nThe driving wheels of a steam locomotive are connected by a linkage, one link of which is a flat horizontal rod pivotally attached to the spokes of adjacent wheels at a distance from the axle equal to half the radius $R$ of the wheel (see the figure). While inspecting the locomotive, a mechanic put a box of tools on this rod and absent-mindedly forgot it there. The locomotive starts off and slowly begins to gain speed. At what speed $v_1$ of the locomotive will the box begin to slip relative to the rod? At what speed $v_2$ of the locomotive will the box begin to bounce? The coefficient of friction between the box and the rod is $\\mu$. Carry out the numerical calculation for $R = 1\\ \\mathrm{m}$, $\\mu = 0.5$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-2-1-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: Liquid helium",
+     "problem": "Problem 2: Liquid helium\n\nLiquid helium is stored in a double Dewar flask consisting of an outer Dewar filled with liquid nitrogen at the temperature $T_a = 77\\ \\mathrm{K}$ and an inner Dewar filled with liquid helium. The transfer of heat from the nitrogen to the helium through the vacuum gap leads to the evaporation of the helium. To keep the temperature of the helium constant, its saturated vapour is continuously pumped out of the inner vessel. At a certain pumping rate the temperature of the helium in the steady state is $T_0 = 4.0\\ \\mathrm{K}$. The pumping rate (by volume) is increased by a factor of one and a half. Determine the steady temperature $T$ of the helium. The dependence of the pressure of saturated helium vapour on temperature is shown in the figure.\n\nNote. A Dewar flask is a vessel with double walls, the air from the space between which has been pumped out to reduce heat transfer.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-2-2-fig1.png\n\n(In the figure: the unit of pressure is the atmosphere.)"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: A fault on a communication line",
+     "problem": "Problem 3: A fault on a communication line\n\nAt some point of a two-wire telephone line of unknown length $L$ a fault occurred, as a result of which a leakage resistance $R_x$ appeared between the conductors (see the figure). Operators arrived at both ends of the line; the operator at the left end had at his disposal only a direct-current source with EMF $\\mathscr{E} = 12\\ \\mathrm{V}$ and an ammeter, and the one at the right end only a voltmeter. The operators used mobile phones to communicate. The resistance per unit length of the line, that is, the resistance of a unit length of each conductor of the line, is $\\rho = 5.0 \\cdot 10^{-4}\\ \\mathrm{\\Omega/m}$. Using the possible ways of connecting to the ends of the line, the operators obtained 2 values of the current, $I_1 = 6\\ \\mathrm{A}$ and $I_2 = 9\\ \\mathrm{A}$, and one value of the voltage, $V = 9\\ \\mathrm{V}$. Help the operator at the left end of the line to determine from these data the leakage resistance $R_x$, the distance $l$ to the place of the fault and the total length $L$ of the line. Draw the measurement circuits that the operators used. The measuring instruments and the direct-current sources that the operators had may be considered ideal.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-2-3-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: The heat capacity of a gas",
+     "problem": "Problem 4: The heat capacity of a gas\n\nA process (see the figure) is carried out with one mole of an ideal monatomic gas. Find the heat capacity of the gas at the point $A$. At which point of the process is the heat capacity of the gas maximal?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-2-4-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: A high-voltage generator",
+     "problem": "Problem 5: A high-voltage generator\n\nTo accelerate “heavy” charged particles (protons, ions), the high-voltage electrostatic Van de Graaff generator is used (see the figure). Charges are carried by a dielectric belt and charge a high-voltage spherical electrode. Surface charges are transferred to the belt from a source near the lower pulley. The charges drain from the spherical electrode through a chamber in which charged particles are accelerated (in the figure it is shown schematically as a certain load resistance).\n\nSuppose that the radius of the high-voltage electrode is $R = 1\\ \\mathrm{m}$, the speed of the belt is $v = 10\\ \\mathrm{m/s}$ and the width of the belt is $l = 60\\ \\mathrm{cm}$. The whole device is in air, in which electric breakdown sets in at the electric field strength $E_{\\text{br}} = 30\\ \\mathrm{kV/cm}$. Find:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-2-5-fig1.png\n\n(In the figure: the labels mean “belt”, “load” and “source”.)\n\n1. the maximum current that can flow through the load;\n\n2. the maximum potential of the high-voltage electrode;\n\n3. the minimum (neglecting friction) power of the electric motor rotating the pulley of the belt at which the maximum values of the current and the potential can be reached.\n\nThe electric constant is $\\varepsilon_0 = 8.85 \\cdot 10^{-12}\\ \\mathrm{F/m}$."
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: The catapult",
+     "problem": "Problem 1: The catapult\n\nDuring the siege of an ancient fortress the besieged fired at the advancing enemy with catapults from behind a fortress wall of height $h = 20.4\\ \\mathrm{m}$. The initial speed of the projectiles was $v_0 = 25\\ \\mathrm{m/s}$. At what maximum distance $S_{\\max}$ from the wall were the targets that the catapult projectiles could reach? Compare this distance with the maximum range $L_{\\max}$ of the catapult projectile. Air resistance may be neglected."
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: A sledge with a cylinder",
+     "problem": "Problem 2: A sledge with a cylinder\n\nA thin-walled cylinder of mass $m$ is mounted by means of light spokes on a horizontal axle $O$ fixed on a sledge (see the figure), and can rotate about it without friction. The mass of the cylinder together with the sledge is $M$. A boy pulls the sledge in the horizontal direction with a constant force $F$ by a light rope wound on the cylinder. As a result, during some time the sledge moved from rest a distance $S$ along a smooth horizontal road.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-3-2-fig1.png\n\n1. What speed $V_1$ would the sledge have reached after travelling the distance $S$ if the cylinder had been locked on its axle and could not rotate?\n\n2. What speed $V_2$ did the sledge reach after travelling the distance $S$ with the cylinder not locked?\n\n3. What work did the boy do with the cylinder not locked?"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: A model of a turbine",
+     "problem": "Problem 3: A model of a turbine\n\nA curious ninth-grade student built a model of a water turbine at his country house (see the figure). Water flowed out of a wide barrel through a small hole of area $S = 1\\ \\mathrm{cm^2}$ near the bottom and fell onto the blades of the little turbine. By means of a thread wound on the thin shaft of the turbine and passed over a pulley, the device could raise a load of mass $m = 100\\ \\mathrm{g}$ with a certain speed.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-3-3-fig1.png\n\n1. Determine the efficiency of the model water turbine, taking the height of the water column in the barrel to be $H = 0.2\\ \\mathrm{m}$ and the speed of the load $v_1 = 2\\ \\mathrm{cm/s}$.\n\n2. After performing the first experiment the student shut the tap $K$ and closed the hole $A$ in the lid of the barrel with an airtight stopper. When he came back some time later, the barrel had warmed up strongly in the sun. On opening the tap $K$ (with the hole $A$ closed), the student was surprised to find that his mechanism worked more vigorously, and now the same load rose with the speed $v_2 = 5\\ \\mathrm{cm/s}$. Assuming that the efficiency of the device remained unchanged and the water level in the barrel was still $H = 0.2\\ \\mathrm{m}$, determine by how much the pressure of the gas in the barrel had changed. The density of water is $\\rho = 10^3\\ \\mathrm{kg/m^3}$, the acceleration of free fall is $g = 10\\ \\mathrm{m/s^2}$."
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: A two-wire line",
+     "problem": "Problem 4: A two-wire line\n\nAt some point of a two-wire telephone line of unknown length $L$ a fault occurred, as a result of which a leakage resistance $R_x$ appeared between the wires (see the figure). Operators with instruments for measuring resistance (ohmmeters) arrived at both ends of the line. They measured the resistance of the line with the opposite ends of the line open ($R_1$ and $R_2$) and short-circuited ($r_1$ and $r_2$) and obtained the following values:\n\n$$R_1 = 4.0\\ \\mathrm{\\Omega}, \\qquad R_2 = 8.0\\ \\mathrm{\\Omega},$$\n\n$$r_1 = 3.5\\ \\mathrm{\\Omega}, \\qquad r_2 = ?$$\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2004-3-4-fig1.png\n\nBecause of a breakdown of the mobile connection the operator at the right end did not manage to tell the operator at the left end of the line, who had to do the necessary calculations, the value of the resistance $r_2$. Help the operator at the left end of the line to determine the leakage resistance $R_x$, the distance $l$ to the place of the fault and the total length $L$ of the line, and also to recover the value of the resistance $r_2$ lost because of the bad connection between the operators. The resistance per unit length, that is, the resistance of a unit length of each conductor of the line, is $\\rho = 5.0 \\cdot 10^{-4}\\ \\mathrm{\\Omega/m}$."
+    }
+   ]
+  },
+  {
+   "year": 2005,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: From the realm of science fiction",
+     "problem": "Problem 1: From the realm of science fiction\n\nSuppose that as a result of some cosmic catastrophe the Moon has stopped in its orbital motion about the Earth. Determine how long, $\\tau$, the Moon will be falling to the Earth and with what relative speed $v$ the two bodies will collide. The distance from the Earth to the Moon is $L = 3.84 \\cdot 10^5\\ \\mathrm{km}$, the radius of the Earth is $R = 6370\\ \\mathrm{km}$. The mass and size of the Moon may be considered small compared with the mass and size of the Earth."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: Non-quasistatic cyclic processes",
+     "problem": "Problem 2: Non-quasistatic cyclic processes\n\nIn the equilibrium state an ideal diatomic gas occupies exactly half of the volume of a thermally insulated vessel with a massive thermally insulated piston. A weight was placed on the piston (see the figure). When the system had come to a new state of thermodynamic equilibrium, it turned out that the pressure of the gas had increased by 25%. Then the weight was quickly removed and an equilibrium state was again awaited. How many such cycles $n$ of placing and removing the weight can be performed before the piston flies out of the cylinder at the next removal of the weight? Assume that the friction between the piston and the walls of the cylinder is negligibly small. The external pressure may be neglected.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-1-2-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: The Clausius gas",
+     "problem": "Problem 3: The Clausius gas\n\nWhile developing the kinetic theory of gases, Clausius introduced into the equation of state of an ideal gas (per 1 mole) a correction $b$, which has the meaning of the proper volume of the molecules of the gas:\n\n$$p(V - b) = RT.$$\n\nThe process 1-2 (see the figure) is carried out first with one mole of an ideal gas and then with one mole of the Clausius gas. Find the difference $\\Delta T$ of the maximum temperatures of the gases in these experiments, and also indicate which of them is greater.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-1-3-fig1.png\n\nIt is known that $p_0 = 1.51\\ \\mathrm{MPa}$, $b = 44\\ \\mathrm{cm^3/mol} \\ll V_0$, $R = 8.310\\ \\mathrm{J/(mol \\cdot K)}$."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: A superconducting solenoid and a source",
+     "problem": "Problem 4: A superconducting solenoid and a source\n\nA superconducting solenoid of length $l = 10\\ \\mathrm{cm}$ and cross-sectional area $S = 1.6\\ \\mathrm{cm^2}$ has $N = 1000$ turns. At some moment the solenoid is connected to a source with EMF $\\mathscr{E} = 24\\ \\mathrm{V}$ and internal resistance $r = 0.2\\ \\mathrm{\\Omega}$. It is known that at the magnetic field induction $B_0 = 1.26\\ \\mathrm{T}$ the superconducting state of the winding of the solenoid is destroyed. Determine whether in this experiment the winding of the solenoid will pass from the superconducting to the normal state and, if so, after what time $t_0$ from the connection, and if not, at what EMF $\\mathscr{E}$ of the source the transition would occur. The magnetic constant is $\\mu_0 = 4\\pi \\cdot 10^{-7}$ SI units."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: The photoelectric effect",
+     "problem": "Problem 5: The photoelectric effect\n\nA zinc ball of radius $R = 1\\ \\mathrm{cm}$ is situated in vacuum far from other bodies and is charged to the potential $\\varphi_0 = -0.5\\ \\mathrm{V}$ (taking $\\varphi = 0$ at infinity). The ball was illuminated with monochromatic ultraviolet light of wavelength $\\lambda = 290\\ \\mathrm{nm}$.\n\n1. With what maximum speed $v_1$ do photoelectrons fly out of the ball?\n\n2. What maximum speed $v_2$ will the photoelectrons that left the ball at the beginning of the experiment have at a large distance from it?\n\n3. Find the potential $\\varphi_1$ of the ball after prolonged irradiation.\n\n4. What number $N$ of photoelectrons will leave the ball under prolonged irradiation with ultraviolet light?\n\nThe threshold wavelength of the photoelectric effect for zinc is $\\lambda_0 = 332\\ \\mathrm{nm}$. The speed of light is $c = 3.0 \\cdot 10^8\\ \\mathrm{m/s}$. The Planck constant is $h = 6.63 \\cdot 10^{-34}\\ \\mathrm{J \\cdot s}$. The electric constant is $\\varepsilon_0 = 8.85 \\cdot 10^{-12}\\ \\mathrm{F/m}$. The charge of the electron is $e = -1.6 \\cdot 10^{-19}\\ \\mathrm{C}$. The mass of the electron is $m = 9.1 \\cdot 10^{-31}\\ \\mathrm{kg}$."
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: A binary star",
+     "problem": "Problem 1: A binary star\n\nA “binary star” consists of two stars at a constant distance from each other. The cosmonaut Glyuk decided to put a spaceship into orbit in such a way that it would be all the time on the segment joining the stars, at a constant distance from each of the stars, and would use a minimum amount of fuel in doing so. Having made all the calculations, Glyuk found that the ship must be at the distance $l_1$ from the first star and $l_2$ from the second, and successfully put the ship into orbit. What is the ratio $M_1/M_2$ of the masses of the stars?"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: Non-quasistatic processes",
+     "problem": "Problem 2: Non-quasistatic processes\n\nA cylinder with heat-insulating walls contains an ideal monatomic gas under a massive heat-insulating piston. A weight whose mass is equal to the mass of the piston was placed on the piston (see the figure). After the system had come to a new state of thermodynamic equilibrium, the weight was quickly removed and an equilibrium state was again awaited. Determine what temperature $T$ of the gas will be established in the cylinder after four such cycles if the initial temperature was $T_0 = 300\\ \\mathrm{K}$. Assume that the friction between the piston and the walls of the cylinder is negligibly small. The external pressure may be neglected.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-2-2-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: The heat capacity of a system",
+     "problem": "Problem 3: The heat capacity of a system\n\nA vessel contains helium He and nitrogen $\\mathrm{N_2}$ in the amounts $\\nu_1$ and $\\nu_2$ respectively. The vessel is divided into two parts by a porous partition (see the figure), which lets helium pass freely and does not let nitrogen through; initially the nitrogen was only in the right part. Neglecting the heat capacity of the walls of the vessel and of the pistons, find the heat capacity of the system on heating under the following conditions:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-2-3-fig1.png\n\n(In the figure: the Russian letter in the middle marks the porous partition.)\n\n1. with the pistons fixed;\n\n2. with the pistons free, creating constant pressures;\n\n3. with the left piston free, creating a constant pressure, and the right piston fixed.\n\nThe universal gas constant $R$ is known."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: Periodic recharging of a capacitor",
+     "problem": "Problem 4: Periodic recharging of a capacitor\n\nIn the circuit (see the figure) the state of the switch $K$ is changed periodically: it is closed for the time $\\tau$, then opened for the time $2\\tau$, again closed for the time $\\tau$ and opened for the time $2\\tau$, and so on. The time $\\tau$ is small enough that the voltage across the capacitor of large capacitance $C$ does not have time to change noticeably during it. After a large number of switchings the voltage across the capacitor becomes practically constant, undergoing only small oscillations about its mean value. The EMF $\\mathscr{E}$ of the source and the resistance $R$ of each of the resistors are known. Find, in the steady regime:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-2-4-fig1.png\n\n1. the mean value of the voltage $U$ across the capacitor;\n\n2. the mean current $I$ flowing through the switch;\n\n3. the ratio of the mean thermal powers released in the resistors."
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: A superconducting solenoid and a capacitor",
+     "problem": "Problem 5: A superconducting solenoid and a capacitor\n\nAt some moment a superconducting solenoid of volume $V = 40\\ \\mathrm{cm^3}$ is connected to a high-voltage capacitor of capacitance $C = 100\\ \\mathrm{\\mu F}$ charged to the voltage $U = 1\\ \\mathrm{kV}$. It is known that at the magnetic field induction $B_0 = 1.6\\ \\mathrm{T}$ in the solenoid the superconducting state of the material of which the winding of the solenoid is made is destroyed. Determine whether the superconductivity will be destroyed in the experiment described. The magnetic constant is $\\mu_0 = 4\\pi \\cdot 10^{-7}$ SI units."
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: Three rubber cords",
+     "problem": "Problem 1: Three rubber cords\n\nThree rubber cords are tied together and slowly stretched in different directions (see figure 1). At some moment the lengths of all three cords turn out to be equal to $L_1 = 20\\ \\mathrm{cm}$. The cords are then stretched at other angles (see figure 2). In this case the lengths of the cords become equal when each of them has the length $L_2 = 30\\ \\mathrm{cm}$. The initial length of the longest cord in the undeformed state is known: $l = 15\\ \\mathrm{cm}$. Find the lengths of the other two cords and the ratio of the stiffnesses of the cords. Assume that the rubber cords obey Hooke's law.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-3-1-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-3-1-fig2.png"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: The average speed of a train",
+     "problem": "Problem 2: The average speed of a train\n\nA metro train travels the distance $S$ between stations, accelerating with the acceleration $a$ up to the middle of the run and braking with an acceleration of the same magnitude over the second half of the way. At what moment of time $\\tau$ from the start of the motion is the average speed $\\bar u$ of the train over the section of the path already travelled maximal? Find this maximum value $\\bar u_{\\max}$ and the distance $l$ from the start of the path at which it is reached."
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: A “black box”",
+     "problem": "Problem 3: A “black box”\n\nA box (a “black box”) with four terminals contains four identical resistors. The resistance between terminals 1 and 2 is measured with an ohmmeter (see the figure). During these measurements the terminals 1-3, 2-3 and 2-4 were short-circuited in turn. The results of the measurements are as follows: $R_{13} = 3\\ \\mathrm{\\Omega}$, $R_{23} = 3\\ \\mathrm{\\Omega}$, $R_{24} = 4\\ \\mathrm{\\Omega}$, $R_{00} = 4\\ \\mathrm{\\Omega}$. The indices show which terminals of the “black box” were short-circuited in the given measurement. The index “00” means that no two terminals were short-circuited.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-3-3-fig1.png\n\n(In the figure: the label at the top means “ohmmeter” and the label in the box means “black box”.)\n\nFrom these data work out the circuit of the “black box” and determine the resistance $R$ of the resistors, and also $R_{14}$ and $R_{34}$."
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: The specific heat capacity of lead",
+     "problem": "Problem 4: The specific heat capacity of lead\n\nAt a physics olympiad the participants were asked to perform the following experiment. A foam-plastic cup of capacity $V_0$, closed from above with a foam-plastic lid into which a thermometer was inserted, was filled with hot water, and, as the water cooled, the dependence of its temperature $T$ on the time $t$ was recorded. Then a piece of lead of density $\\rho = 11.3 \\cdot 10^3\\ \\mathrm{kg/m^3}$ and volume $V = V_0/2$ was placed in the cup, the cup was filled to the brim with hot water, and the dependence $T(t)$ was recorded again. A careful student drew both graphs on one sheet of graph paper (curves I and II in the figure). Taking the specific heat capacity of water to be $c_0 = 4.2 \\cdot 10^3\\ \\mathrm{J/(kg \\cdot {}^\\circ C)}$, determine from these experimental curves the specific heat capacity $c$ of lead. The density of water is $\\rho_0 = 1.0 \\cdot 10^3\\ \\mathrm{kg/m^3}$. The heat capacity of the walls of the cup and of the lid may be neglected. Assume the temperature in the room where the experiment was carried out to be constant.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2005-3-4-fig1.png\n\n(In the figure: the unit on the time axis is minutes.)\n\nThe necessary constructions may be made on the graph given with the problem. The problem sheet must be handed in together with the solution."
+    }
+   ]
+  },
+  {
+   "year": 2006,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: A shell that burst",
+     "problem": "Problem 1: A shell that burst\n\nA cannon shell of mass $M = 100\\ \\mathrm{kg}$ burst at some point of its trajectory into two fragments that flew apart with momenta $p_1 = 3.6 \\cdot 10^4\\ \\mathrm{kg \\cdot m/s}$ and $p_2 = 2.4 \\cdot 10^4\\ \\mathrm{kg \\cdot m/s}$. The momenta of the fragments are directed at an angle $\\alpha = 60^\\circ$ to each other. Determine at what ratio of the masses of the fragments the kinetic energy released in the explosion will be minimal. Find this energy."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: A puck on a leash",
+     "problem": "Problem 2: A puck on a leash\n\nA round vertical cylinder of radius $R$ is fixed to a horizontal plane (see the figure). At the bottom an inextensible thread of length $L$, directed along a tangent to the surface of the cylinder, is attached to its side surface. A small puck is fixed to the other end of the thread. The puck is given a horizontal velocity $v_0$ directed perpendicular to the thread, and the puck begins to slide over the plane.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-1-2-fig1.png\n\n1. How long will the motion of the puck (the winding of the thread onto the cylinder) last in the absence of friction?\n\n2. How long will the motion of the puck last if there is friction between the puck and the plane? The coefficient of friction is $\\mu$."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: Two thermodynamic processes",
+     "problem": "Problem 3: Two thermodynamic processes\n\nThe figure shows a system consisting of a gas bottle of volume $V_0 = 0.2\\ \\mathrm{m^3}$ and a cylinder with a piston. The initial volume of the bottle and the cylinder is $V_1 = kV_0$, where $k = 2.72$. The system contains air at the pressure $p_0 = 10^5\\ \\mathrm{Pa}$ and temperature $T_0 = 300\\ \\mathrm{K}$, equal to the temperature of the outside air. By moving the piston all the air from the cylinder is pumped into the bottle. Determine the amount of heat transferred to the surroundings in the following two cases.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-1-3-fig1.png\n\n1. The piston is moved slowly, so that at every moment the whole system is in thermal equilibrium with the surroundings.\n\n2. The piston is moved fast enough for the heat exchange with the surroundings during its motion to be negligible, but the air inside the system is in an equilibrium state at every moment. After the pumping is completed, the temperature of the air in the bottle gradually becomes equal to the temperature of the outside air.\n\nNote. An adiabatic process is described by the equation $pV^\\gamma = \\mathrm{const}$, where the parameter $\\gamma = C_p/C_V$."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: Investigation of a capacitor",
+     "problem": "Problem 4: Investigation of a capacitor\n\nTo determine the capacitance $C_2$ and the leakage resistance $r_2$ of a capacitor, a bridge circuit is assembled (see the figure), which is balanced when a harmonic alternating voltage is applied. It turned out that the balance of the bridge is not upset by any change of the frequency of the voltage. What are the parameters $C_2$ and $r_2$ if it is known that $r_1 = 2500\\ \\mathrm{\\Omega}$, $r_3 = 10\\ \\mathrm{\\Omega}$, $L_3 = 1\\ \\mathrm{H}$, $r_4 = 800\\ \\mathrm{\\Omega}$? The galvanometer measures the effective value of the current.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-1-4-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: At the end of a solenoid",
+     "problem": "Problem 5: At the end of a solenoid\n\nAt the end of a long vertically placed solenoid, on a thin non-magnetic sheet, lies a round thin ring made of a superconductor, coaxial with the solenoid (see the figure). In the initial state the current in the turns of the solenoid and the current in the ring are zero. When a current flows through the turns of the solenoid, a non-uniform magnetic field appears near the end. In a certain nearby region the vertical component $B_z$ and the radial component $B_r$ of the magnetic induction vector $\\vec B$ can be given by the relations $B_z \\approx B_0(1 - \\alpha z)$, $B_r \\approx B_0 \\beta r$, where $\\alpha$ and $\\beta$ are certain constants, and $B_0$ is determined by the current in the solenoid. A current $I$ is started through the turns of the solenoid, its value being gradually increased. Determine:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-1-5-fig1.png\n\n1. the critical value $I_0$ of the current in the solenoid at which the ring begins to rise above the support;\n\n2. the height of the ring above the support at $I = 2I_0$;\n\n3. the frequency of small oscillations of the superconducting ring at $I = 2I_0$.\n\nNumerical data: $\\alpha = 36\\ \\mathrm{m^{-1}}$, $\\beta = 18\\ \\mathrm{m^{-1}}$, mass of the ring $m = 100\\ \\mathrm{mg}$, self-inductance of the ring $L = 1.8 \\cdot 10^{-8}\\ \\mathrm{H}$, area of the ring $S = 1\\ \\mathrm{cm^2}$, magnetic constant $\\mu_0 = 1.257 \\cdot 10^{-6}\\ \\mathrm{H/m}$, density of the winding of the solenoid $n = 10^3\\ \\mathrm{m^{-1}}$."
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: The echelon",
+     "problem": "Problem 1: The echelon\n\nOn a horizontal table $N = 42$ long blocks of masses $m, 2m, 3m, \\ldots, 42m$ lie one on top of another (see the figure). They are lubricated with a viscous oil, so that the friction force between the blocks, and between the lowest block and the table, is proportional to the relative velocity $u$ of the blocks in contact: $\\vec F_{\\text{fr}} = -\\alpha \\vec u$, where $\\alpha$ is a certain constant. At first all the blocks are at rest; then the top block is given the horizontal velocity $\\vec v$. Determine the displacement of the $n$-th block relative to the $(n+1)$-th block after the blocks have stopped. What shape will the stack of blocks have after stopping?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-2-1-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: Unstable equilibrium",
+     "problem": "Problem 2: Unstable equilibrium\n\nThe horizontal arm of a sealed thermally insulated U-shaped tube of small constant cross-section $S$, with arms of length $L$, contains a liquid of density $\\rho$. The heat capacity of all the liquid in the tube is $C$ (see the figure). Each of the vertical arms contains $\\nu$ moles of helium at the pressure $p_0$. A slight push upsets the equilibrium. Neglecting heat exchange with the surroundings, find the distance $x$ by which the column of liquid will have shifted by the time thermodynamic equilibrium is established. The cross-section of the tube is so small that the gas bubbles do not “gurgle through” the liquid that has moved into a vertical arm.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-2-2-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: The greatest efficiency",
+     "problem": "Problem 3: The greatest efficiency\n\nConsider two cycles (see the figure) performed on an ideal gas. In the first of them the gas is adiabatically compressed from state 1 to state 2, then isothermally expanded to state 3 and finally returned isochorically to the initial state 1. Denote the efficiency of this cycle by $\\eta_V$. In the second cycle the gas is adiabatically compressed from state 1 to state 2, then isothermally expanded to state 4 and finally returned isobarically to the initial state 1. Denote the efficiency of this cycle by $\\eta_p$. Compare $\\eta_V$ and $\\eta_p$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-2-3-fig1.png\n\nNote. In an adiabatic process $pV^\\gamma = \\mathrm{const}$, where $\\gamma = C_p/C_V$. In the isothermal expansion of an ideal gas from the volume $V_a$ to the volume $V_b$ it does the work $A_{ab} = \\nu RT \\ln(V_b/V_a)$."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: Attraction of like charges",
+     "problem": "Problem 4: Attraction of like charges\n\nThere is a widespread opinion that bodies with like charges always repel each other. Not at all! This effect is far from being observed always. Imagine that a solid metal ball of radius $R$ has been sawn in half and the resulting halves have been brought together with their flat sides so that the gap $d$ between them is extremely small ($d \\ll R$). Find the force of the electrostatic interaction of the hemispheres carrying like charges $q_1$ and $q_2$ (see the figure). At what ratio of the charges will they attract each other?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-2-4-fig1.png\n\nNote. The force acting on unit area of the surface of a charged conductor of arbitrary shape is related to the electric field strength near the surface by the same relation as in a parallel-plate capacitor."
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: A semi-infinite chain",
+     "problem": "Problem 5: A semi-infinite chain\n\nThe figure shows a semi-infinite chain consisting of identical direct-current sources with EMF $\\mathscr{E} = 1.2\\ \\mathrm{V}$ and internal resistance $r = 2.0\\ \\mathrm{\\Omega}$. By means of a change-over switch $K$ either an ideal voltmeter $V$ or an ideal ammeter $A$ can be connected to the input terminals of the chain. Determine the readings of these instruments.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-2-5-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: The maximum amplitude",
+     "problem": "Problem 1: The maximum amplitude\n\nA block of mass $M$ resting on a horizontal table and a spring pendulum consisting of a load of mass $m$ and a light long spring are connected by a light inextensible thread passing over an ideal fixed pulley (see the figure). The coefficient of friction between the base of the block and the surface of the table is $\\mu = 0.3$. The ratio of the mass of the block to the mass of the load is $M/m = 8$. The load performs vertical oscillations with the period $T = 0.5\\ \\mathrm{s}$. What is the maximum possible amplitude $A_m$ of such oscillations at which they remain harmonic?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-3-1-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: A shuttling motor boat",
+     "problem": "Problem 2: A shuttling motor boat\n\nTwo motor ships of the same type are sailing towards each other on a river whose current has the speed $u$. At some moment, when one of the ships was passing the point $A$ and the other the point $B$, a fast boat set out from $A$ towards $B$ and began to shuttle between the ships until they met. What path $L_x$ did the boat travel relative to the river bank? The distance from $A$ to $B$ along the channel of the river is $L$. In still water the speed of the ships is $v$ and that of the boat is $V$. The point $A$ is upstream of the point $B$. How will the answer change if the boat starts from the point $B$?"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: A thermistor",
+     "problem": "Problem 3: A thermistor\n\nA thin flat heating element is fixed at the bottom of a calorimeter, and at some level above it there is a thermistor whose resistance $R$ depends on the temperature $t$, expressed in ${}^\\circ\\mathrm{C}$, according to the law $R = R_0(1 + \\alpha t)$, where $R_0$ and $\\alpha$ do not depend on temperature. The parameter $\\alpha$ is called the temperature coefficient of resistance. There is ice in the calorimeter. Its specific latent heat of fusion is $\\lambda = 340\\ \\mathrm{kJ/kg}$. The specific heat capacity of water is $c = 4.2\\ \\mathrm{kJ/(kg \\cdot {}^\\circ C)}$. If a current $I_0$ is passed through the heating element, the resistance $R$ will change with time as shown in the graph (see the figure). Find $\\alpha$. Draw the graph of $R(\\tau)$ for the case in which a current $I = 1.41I_0$ is passed through the thermistor.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-3-3-fig1.png\n\n(In the figure: the units are ohms on the vertical axis and seconds on the horizontal axis.)"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: A circuit with two switches",
+     "problem": "Problem 4: A circuit with two switches\n\nThe figure shows a circuit containing an ideal ammeter $A$, resistors of resistance $R$ and $2R$, and switches $K_1$ and $K_2$. The circuit is connected to a source of constant voltage $U$. What current will the ammeter show for the various combinations of the switches $K_1$ and $K_2$ (closed or open)? What will the directions of the current in the section $BD$ be in the various cases? In which case will the reading of the ammeter be the greatest?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2006-3-4-fig1.png"
+    }
+   ]
+  },
+  {
+   "year": 2007,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: Annihilation of particles",
+     "problem": "Problem 1: Annihilation of particles\n\nA proton $p^+$ and an antiproton $p^-$ are in vacuum at a distance $L = 10\\ \\mathrm{cm}$ from each other. Both particles have the same masses $m = 1.67 \\cdot 10^{-27}\\ \\mathrm{kg}$ and charges of the same magnitude $e = 1.602 \\cdot 10^{-19}\\ \\mathrm{C}$. At the initial moment the particles are at rest. When the particles approach to the distance $l = 10^{-13}\\ \\mathrm{m}$, they annihilate, producing $\\gamma$ quanta.\n\n1. What speeds will the particles have when they have approached to this distance?\n\n2. After what time will the annihilation of the particles occur?\n\n3. Is it necessary to take into account the gravitational forces acting between the particles when solving the problem? Support your answer by a calculation.\n\nThe electric constant is $\\varepsilon_0 = 0.885 \\cdot 10^{-11}\\ \\mathrm{C^2/(N \\cdot m^2)}$.\n\nThe gravitational constant is $G = 6.67 \\cdot 10^{-11}\\ \\mathrm{N \\cdot m^2/kg^2}$."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: Collision of discs",
+     "problem": "Problem 2: Collision of discs\n\nTwo identical small discs with smooth side surfaces are on a horizontal plane with the coefficient of friction $\\mu$. The first disc was at rest, and the second one ran into it, having the velocity $\\vec v$ at the moment of impact. Assuming the collision of the discs to be elastic, but not necessarily head-on, find at what distance from each other the discs will be by the time they stop, if the first disc stopped after travelling the distance $x_1$. What are the greatest and the least possible final distances between the discs for the given values of the speed $v$ and the coefficient of friction $\\mu$?\n\nNeglect the size of the discs. The acceleration of free fall is $g$."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: A heating main",
+     "problem": "Problem 3: A heating main\n\nA thermal power station supplies a residential district with hot water under high pressure whose temperature at the outlet of the boiler house is $t_0 = 120^\\circ\\mathrm{C}$. The water flows through a steel pipe of radius $R = 20\\ \\mathrm{cm}$ covered with a heat-insulating layer of mineral wool of thickness $h = 4\\ \\mathrm{cm}$ and located in the open air. The water flow rate is $\\mu = 100\\ \\mathrm{kg/s}$. The temperature of the surrounding air is $t_{\\text{a}} = -20^\\circ\\mathrm{C}$. The thermal conductivity of the wool is $\\chi = 0.08\\ \\mathrm{W/(m \\cdot K)}$. The thermal conductivity of steel is several orders of magnitude greater than that of mineral wool. Find the temperature $t_{\\text{e}}$ of the water at the end of the heating main in two cases:\n\n1. The length of the heating main is $L_1 = 10\\ \\mathrm{km}$.\n\n2. The length of the heating main is $L_2 = 100\\ \\mathrm{km}$.\n\nThe specific heat capacity of water is $c = 4200\\ \\mathrm{J/(kg \\cdot K)}$.\n\nNote. The amount of heat $\\Delta q$ passing through a layer of a substance of area $S$ and thickness $h$ during the time $\\Delta t$ at a temperature difference $\\Delta T$ is determined by the relation $\\Delta q = \\chi (S/h) \\Delta T \\Delta t$, where $\\chi$ is the thermal conductivity."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: Light-emitting diodes",
+     "problem": "Problem 4: Light-emitting diodes\n\nBetween the round poles of radius $R = 5\\ \\mathrm{cm}$ of a large electromagnet, which creates in the gap a uniform magnetic field of induction $B = 1\\ \\mathrm{T}$, a metal rod moves perpendicular to the lines of magnetic induction with a constant speed $v = 10\\ \\mathrm{m/s}$ (see the figure).\n\nThe ends of the rod, whose length is greater than $2R$, are connected by flexible wires to a circuit containing a battery with EMF $\\mathscr{E}_0 = 0.5\\ \\mathrm{V}$ and two light-emitting diodes C1 and C2, which light up at a voltage $U \\geqslant 0.25\\ \\mathrm{V}$ of a definite polarity, indicated in the figure. Let us assume that at the initial moment the rod touches the circle (that is, it begins to cross the lines of magnetic induction as it moves). Determine the voltage $U(t)$ across the light-emitting diodes and find the moments at which they light up and go out during the time interval of the motion of the rod in the magnetic field ($0 \\leqslant t \\leqslant 2R/v$). Plot qualitatively the graph of $U(t)$ and mark on it the intervals during which the light-emitting diodes C1 and C2 are lit.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-1-4-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: Parametric oscillations",
+     "problem": "Problem 5: Parametric oscillations\n\nIn the circuit shown in figure 1 the capacitance of the capacitor $C$ is changed periodically by mechanically moving its plates. Suppose that, owing to some disturbance, small oscillations have arisen in the circuit with an amplitude of the voltage across the capacitor of the order of a few millivolts. At the moment when the voltage across the capacitor is maximal, its capacitance is abruptly decreased by the fraction $\\varepsilon = |\\Delta C|/C$. A quarter of a period $\\frac{\\pi}{2}\\sqrt{LC}$ later the capacitance is abruptly increased to its former value; after another quarter of a period the capacitance is again abruptly decreased by the fraction $\\varepsilon$, and so on. Under certain conditions undamped electric oscillations can be excited in the circuit.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-1-5-fig1.png\n\nThe circuit includes a nonlinear element (an incandescent lamp $\\Lambda$) whose current–voltage characteristic is shown in figure 2.\n\n1. Find the minimum value $\\varepsilon_{\\min}$ at which undamped oscillations are excited in the circuit if $L = 0.1\\ \\mathrm{H}$, $C = 10^{-7}\\ \\mathrm{F}$.\n\n2. Find the amplitude of the steady oscillations of the voltage across the lamp if $\\varepsilon = 3\\%$.\n\nNote. The necessary constructions should be made directly on the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-1-5-fig2.png\n\nFigure 2. Current–voltage characteristic of the lamp."
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: Collision of discs",
+     "problem": "Problem 1: Collision of discs\n\nTwo identical discs with smooth side surfaces are on a horizontal plane. The first was at rest, and the second was given the velocity $v$. Find the velocities of the discs after their elastic collision, using the figure, which shows the position of the centre of the first disc before the collision ($A$) and the positions of the centres of the first and second discs at one and the same moment of time after the collision (points $B$ and $C$ respectively). Neglect friction.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-2-1-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: Curvature of the trajectory of the Moon",
+     "problem": "Problem 2: Curvature of the trajectory of the Moon\n\nIn astronomy the unit of length is taken to be the mean distance $R$ from the Earth to the Sun, called the astronomical unit (1 au). In the geocentric reference frame, attached to the Earth, the Moon moves in a circular orbit of radius $r_{\\text{M}} = 2.57 \\cdot 10^{-3}\\ \\mathrm{au}$. In the heliocentric frame the trajectory of our natural satellite looks much more complicated, since the Moon revolves about the Earth, which in turn revolves about the Sun (both revolutions are in the same sense). Calculate the radii of curvature $r_{\\text{f}}$ and $r_{\\text{n}}$ of the trajectory of the Moon in the heliocentric reference frame at full moon and at new moon. Express the answer in astronomical units. Mark qualitatively the positions of the corresponding centres of curvature ($O_{\\text{f}}$ and $O_{\\text{n}}$) in the figure, which shows the Sun and the Earth. The ratio of the mass of the Earth to the mass of the Sun is $m_{\\text{E}}/m_{\\text{S}} = 3 \\cdot 10^{-6}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-2-2-fig1.png\n\n(In the figure: the subscript on $r$ marks the orbit of the Moon.)"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: Speed of a water flow",
+     "problem": "Problem 3: Speed of a water flow\n\nTo measure the speed of the water flow in a heating system the device shown in the figure is used (the so-called Venturi manometer). The flow speed is measured in a pipe of diameter $d_1 = 2\\ \\mathrm{cm}$; where the manometer is installed the pipe narrows to the diameter $d_2 = 0.6\\ \\mathrm{cm}$. The upper part of the U-shaped manometer tube contains oil of density $\\rho_M = 0.82\\ \\mathrm{g/cm^3}$. The vertical arms of the tube are let into the wide and narrow parts of the pipe with the flowing water. Regarding water as an ideal incompressible liquid, determine the volume of water flowing through the pipe in $1\\ \\mathrm{s}$ if the difference of the water levels in the vertical arms of the manometer tube is $h = 1.2\\ \\mathrm{cm}$. The density of water is $\\rho = 1\\ \\mathrm{g/cm^3}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-2-3-fig1.png\n\n(In the figure: the label at the top means “oil”.)\n\nNote. When an ideal incompressible liquid flows along a horizontal pipe of variable cross-section, $p + \\rho v^2/2 = \\mathrm{const}$ along the whole pipe. Here $p$ is the pressure of the liquid, $\\rho$ its density and $v$ the flow speed."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: An air bubble in water",
+     "problem": "Problem 4: An air bubble in water\n\nA tall closed vertical cylindrical vessel of cross-section $S$ and height $h$ contains water filling the whole volume of the vessel except for a small air bubble of volume $V$ that has formed at the bottom (see the figure). The pressure of the water in the upper part of the vessel is equal to the atmospheric pressure $p_0$. Determine what the pressure of the water in the upper part of the vessel will be after the bubble rises to the top. Assume the process to be isothermal. The bulk modulus of the liquid is $K$. Consider the limiting cases:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-2-4-fig1.png\n\n1. $V \\to 0$,\n\n2. $K \\to 0$ (a highly compressible liquid),\n\n3. $K \\to \\infty$ (an incompressible liquid).\n\nFind the numerical solution for the case $h = 3\\ \\mathrm{m}$, $S = 10\\ \\mathrm{cm^2}$, $V = 0.2\\ \\mathrm{cm^3}$, $K = 2 \\cdot 10^9\\ \\mathrm{Pa}$, density of water $\\rho = 10^3\\ \\mathrm{kg/m^3}$, $g = 10\\ \\mathrm{m/s^2}$.\n\nNote. The bulk modulus $K$ of a liquid is defined by the relation $\\Delta p = -K \\Delta V_{\\text{l}}/V_{\\text{l}}$, where $\\Delta p$ is the change of pressure and $|\\Delta V_{\\text{l}}/V_{\\text{l}}| = \\varepsilon$ is the relative change of the volume of the liquid."
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: A “black box”",
+     "problem": "Problem 5: A “black box”\n\nAt a physics olympiad the school student Vasya Neznaikin was asked to work out the circuit of a “black box” with three terminals (figure 1) which, according to the statement of the problem, contained two resistors and a nonlinear element (a car bulb rated for a nominal voltage $U_N = 12\\ \\mathrm{V}$ and power $P_N = 6\\ \\mathrm{W}$). Two current–voltage characteristics were given (figure 2), measured between the terminals 1 and 2 (characteristic 1–2) and between the terminals 2 and 3 (characteristic 2–3).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-2-5-fig1.png\n\nIt was required:\n\n1. To analyse the possible ways of connecting the elements of the black box that are compatible with the statement of the problem.\n\n2. To choose one of the possible circuits and determine the resistances of the resistors for this circuit.\n\n3. To construct the current–voltage characteristic of the nonlinear element.\n\n4. To construct the current–voltage characteristic measured between the terminals 1 and 3 (characteristic 1–3).\n\nHelp Vasya!\n\nNote. The necessary constructions should be made directly on the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-2-5-fig2.png\n\n(In the figures: the two letters in the box stand for “black box”; the three-letter abbreviation on the graph means current–voltage characteristic.)"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: A puck on ice",
+     "problem": "Problem 1: A puck on ice\n\nA plate slides over a smooth horizontal surface. Three points ($A$, $B$ and $C$) are marked on it, lying at the vertices of a right triangle with an angle of $30^\\circ$ at the vertex $B$ (see the figure). The hypotenuse of the triangle is equal to $L$. At some moment the velocity of the point $A$ is equal in magnitude to $v$ and is directed at an angle of $30^\\circ$ to the leg $BC$. It is also known that the velocity of the point $B$ at this moment is directed along the line $a_1a_2$ parallel to the leg $AC$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-3-1-fig1.png\n\nDetermine:\n\n1. The magnitude and direction of the velocity of the point $B$.\n\n2. The magnitude and direction of the velocity of the point $C$.\n\n3. The position of the point $O$ at which the velocity is zero at the given moment.\n\n4. Show on the drawing the velocity vectors of the points $B$ and $C$, and also the position of the point $O$."
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: An incident at the station",
+     "problem": "Problem 2: An incident at the station\n\nA passenger train of length $l$ stood on the first track. In the last carriage sat Uncle Fyodor (a character of E. Uspensky's book “Holidays in Prostokvashino”), waiting for a letter that Sharik was to bring him from the cat Matroskin. At the moment when the train started, Sharik appeared on the station square, just opposite the first carriage (see the figure). He determined that the distance to the last carriage was $L$. With what minimum speed $v_0$ must the dog run in order to deliver the letter, if the train moves with a constant acceleration $\\vec a$?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-3-2-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: Heating a country cottage",
+     "problem": "Problem 3: Heating a country cottage\n\nA country cottage is heated by electric radiators. When the temperature of the radiators is $t_{\\text{r}1} = 40^\\circ\\mathrm{C}$ and the temperature of the outside air is $t_1 = -10^\\circ\\mathrm{C}$, the temperature in the cottage settles at $t = 20^\\circ\\mathrm{C}$. By what factor must the current in the radiators be increased in order to keep the same temperature in the room on cold days, at the temperature $t_2 = -25^\\circ\\mathrm{C}$? What will the temperature $t_{\\text{r}2}$ of the radiators then be? Assume that the electrical resistance of the heating elements does not depend on temperature."
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: A “black box”",
+     "problem": "Problem 4: A “black box”\n\nA “black box” with three terminals (figure 1) contains two resistors and a nonlinear element (a flashlight bulb) whose current–voltage characteristic is shown in figure 2 (the curve of the lamp). The same figure shows the current–voltage characteristics of the “black box” measured between the terminals 2–3 and 1–2.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-3-4-fig1.png\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2007-3-4-fig2.png\n\nFigure 2. Current–voltage characteristics of the bulb and of the “black box”. (In the figures: the two letters in the box stand for “black box”; the three-letter abbreviation on the graph means current–voltage characteristic, and the curve marked with an additional single letter is that of the lamp.)\n\n1. Determine the resistances of both resistors.\n\n2. Draw the circuit diagram of the elements of the “black box” and mark on it the values of the resistances of the resistors.\n\n3. Construct graphically the current–voltage characteristic of the “black box” between the terminals 1–3.\n\n4. Assuming that the bulb is rated for the voltage $U_0 = 4.5\\ \\mathrm{V}$, determine what voltage must be applied between the terminals 1 and 3 for it to burn at full brightness.\n\nNote. The necessary constructions should be made directly on the given figure."
+    }
+   ]
+  },
+  {
+   "year": 2008,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: A load with springs",
+     "problem": "Problem 1: A load with springs\n\nA load of mass $m$ lies on a smooth horizontal table; two identical springs of stiffness $k$ each are attached to it (see the figure).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-1-1-fig1.png\n\nThe left end of spring I is attached to a wall; at the moment $t = 0$ the right end of spring II begins to be moved slowly with a constant speed $u$.\n\n1. After what time will the load first acquire the speed $u$?\n\n2. At what distance from its initial position will it be at that moment?\n\nHint. Go over to a reference frame moving with the speed $u/2$."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: Rotation of a charged cylinder",
+     "problem": "Problem 2: Rotation of a charged cylinder\n\nAn electric charge with a uniform surface density $\\sigma$ ($\\mathrm{C/m^2}$) is placed on a long thin-walled dielectric cylinder of radius $R$, length $L \\gg R$ and mass $M$. The cylinder can rotate freely (without friction) about its axis under the action of a load of mass $m$ hung on a weightless thread wound on the cylinder (see the figure). Determine the acceleration of the load.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-1-2-fig1.png\n\nConsider the magnetic constant $\\mu_0$ to be given."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: A charged soap bubble",
+     "problem": "Problem 3: A charged soap bubble\n\nA soap bubble of mass $m = 0.01\\ \\mathrm{g}$ and surface tension coefficient $\\sigma = 0.01\\ \\mathrm{N/m}$ is blown through a short tube (see the figure). The bubble is given the charge $Q = 5.4 \\cdot 10^{-8}\\ \\mathrm{C}$. The tube remains open.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-1-3-fig1.png\n\n1. Determine the equilibrium radius $R_0$ of the bubble.\n\n2. Determine the period of small oscillations of the bubble if it keeps a spherical shape during the oscillations.\n\n3. Estimate the speed with which the droplets will fly apart if the bubble is suddenly given the charge $Q_1 = 10Q$.\n\nThe electric constant is $\\varepsilon_0 = 8.85 \\cdot 10^{-12}\\ \\mathrm{C^2/(J \\cdot m)}$."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: Using the energy of sea waves",
+     "problem": "Problem 4: Using the energy of sea waves\n\nThe first device generating electricity for a buoy from the energy of sea waves was built in 1964. A diagram of the buoy is shown in the figure. Air is first sucked in through the valve $K_2$ as the piston goes down, is then compressed and admitted into the working chamber through the valve $K_1$. When the water surface goes down, the valve $K_1$ is closed and the valve $K_2$ is open. A volume $V_1 = 0.233\\ \\mathrm{m^3}$ of air at the pressure $p_1 = 1.0 \\cdot 10^5\\ \\mathrm{Pa}$ and temperature $t_1 = 7^\\circ\\mathrm{C}$ is sucked in each time.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-1-4-fig1.png\n\n(In the figure: the labels read “to the turbine”, “air”, “working chamber”, “piston” and “water”.)\n\nWhen the water surface begins to rise, the valve $K_2$ closes and the air is compressed adiabatically by the piston to the pressure $p_2 = 6.0 \\cdot 10^5\\ \\mathrm{Pa}$. After that the valve $K_1$ opens and the piston continues to move upwards until all the air has been pushed out into the working chamber. The air in the working chamber then drives a turbine and a generator that produces electricity. After the valve $K_1$ opens, the pressure of the air above the piston remains approximately unchanged.\n\nNeglecting the mass of the piston and the friction between the piston and the wall, determine what work is done by the water per cycle as the piston rises.\n\nThe air may be regarded as an ideal diatomic gas, for which $\\gamma = C_p/C_V = 7/5$. The universal gas constant is $R = 8.31\\ \\mathrm{J/(mol \\cdot K)}$."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: An optical system",
+     "problem": "Problem 5: An optical system\n\nIt is said that a drawing of an optical arrangement was found in the archive of Snellius. With time the ink has faded, and only a converging lens, an object and its real image, all parallel to one another, remain visible on the drawing (see the figure). It was clear from the explanations to the drawing that a plane mirror had been placed behind the lens. Using the available data, restore by construction the position of the mirror and find the positions of the foci of the lens.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-1-5-fig1.png\n\n(In the figure: the letter next to the double-headed arrow is the Russian initial of the word lens.)"
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: A wheel with a flange",
+     "problem": "Problem 1: A wheel with a flange\n\nA trolley rolls along rails at a constant speed. The radius of its wheel is $r$, and the radius of the flange (the rim projecting beyond the tread of the wheel and keeping the wheel from coming off the rail) is considerably larger. At some moment the velocities of two diametrically opposite points $A$ and $B$ of the tread are equal in magnitude to $v_A$ and $v_B$ respectively (see the figure).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-2-1-fig1.png\n\n1. With what speed $v_0$ does the wheel roll?\n\n2. At the same moment the velocity of a certain point $C$ located on the flange is directed vertically and equals $v_C$. Is the position of this point determined uniquely?\n\n3. What is the projection $a_{Cy}$ of the acceleration of this point onto the vertical coordinate axis?"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: A puck on an inclined plane",
+     "problem": "Problem 2: A puck on an inclined plane\n\nA small puck of mass $m$ is on an inclined plane (see the figure). One end of a light spring of stiffness $k$ and length $L$ (in the undeformed state) is attached to the puck. The other end of the spring is fixed at some point $O$. The angle of inclination $\\alpha$ of the plane and the coefficient of friction $\\mu$ between the puck and the plane are related by $\\tan\\alpha = \\mu$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-2-2-fig1.png\n\nDetermine the regions in which the puck is in equilibrium and their boundaries, and sketch them qualitatively in the $xy$ plane in two cases:\n\n1. The spring obeys Hooke's law both in extension and in compression.\n\n2. The spring obeys Hooke's law only in extension (for example, the spring is replaced by a light rubber band)."
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: A compound capacitor",
+     "problem": "Problem 3: A compound capacitor\n\nA compound capacitor consists of four identical plates of area $S = 1\\ \\mathrm{m^2}$ each, arranged parallel to one another (see the figure). The distance between the middle plates $b$ and $c$ is $l = 2\\ \\mathrm{cm}$. The distance between the plates $a$ and $b$, and between $c$ and $d$, is $l_1 = l/2$. The plates $b$ and $c$ are connected to an ideal voltage source with $\\mathscr{E} = 120\\ \\mathrm{V}$ through a resistor $R_1$. In the initial state the switch $K$ is open.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-2-3-fig1.png\n\n1. Draw the equivalent circuit of the compound capacitor after the switch $K$ is closed and find its capacitance $C$.\n\n2. What amount of heat $Q$ will be released in the resistors $R_1$ and $R_2$ (in total) when the switch $K$ is closed?\n\nThe electric constant is $\\varepsilon_0 = 8.85 \\cdot 10^{-12}\\ \\mathrm{F/m}$.\n\nHint. Use the law of conservation of energy."
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: The minimum speed of a proton",
+     "problem": "Problem 4: The minimum speed of a proton\n\n1. A thin ring of radius $R = 5\\ \\mathrm{cm}$ is uniformly charged with the charge $Q = +10^{-8}\\ \\mathrm{C}$ (see figure a). What minimum speed $v_{\\min}$ must be given to a proton that is far from the ring so that it flies along the axis of the ring through its centre?\n\n2. Now let the charge $Q = +10^{-8}\\ \\mathrm{C}$ be uniformly distributed over the surface of a thin disc of radius $R = 5\\ \\mathrm{cm}$ (see figure b). There is a small hole at the centre of the disc. What minimum speed must be given to the proton in this case so that it flies through the hole in the disc?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-2-4-fig1.png\n\n(In the figure: the two panels, labelled with the first two letters of the Russian alphabet, are figures a and b.)\n\nThe elementary charge is $e = 1.602 \\cdot 10^{-19}\\ \\mathrm{C}$, the proton mass is $m_p = 1.672 \\cdot 10^{-27}\\ \\mathrm{kg}$, and the electric constant is $\\varepsilon_0 = 8.85 \\cdot 10^{-12}\\ \\mathrm{F/m}$."
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: A mixture of air and vapour",
+     "problem": "Problem 5: A mixture of air and vapour\n\nA cylinder under a piston contains a mixture of air and the vapour of some liquid. The mixture is compressed isothermally. The figure shows the experimental dependence of the pressure in the vessel on the volume in this process.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-2-5-fig1.png\n\n(In the figure: the units are kPa on the vertical axis and litres on the horizontal axis.)\n\nWhat are the pressure $p_{\\text{s}}$ of the saturated vapour of the liquid at this temperature and the internal energy of the mixture when the volume of the cylinder is greater than $5\\ \\mathrm{L}$?\n\nNote. Treat the air as an ideal diatomic gas and the vapour of the liquid as an ideal triatomic gas."
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: Velocity graph of a particle",
+     "problem": "Problem 1: Velocity graph of a particle\n\nThe figure shows the velocity $v$ of a particle as a function of the time $t$. The scales along the axes are given in arbitrary units. It is known that the area of the rectangle hatched in the figure equals $12\\ \\mathrm{m}$, and that the acceleration of the particle at the point $A$ is $a_A = 1.5\\ \\mathrm{m/s^2}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-3-1-fig1.png\n\n(In the figure: the abbreviation on both axes means arbitrary units.)\n\nDetermine from these data:\n\n1. The scales along the axes.\n\n2. The velocity $v_A$ of the particle at the point $A$.\n\n3. The distance travelled by the particle from the start of the motion until it reaches the velocity $v_A$."
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: A car accelerating",
+     "problem": "Problem 2: A car accelerating\n\nA car starts with the acceleration $a_0$. Because of air resistance the acceleration decreases as the speed $v$ increases according to the law $a \\sim (v_0 + v)^{-1}$, where $v_0$ is a known coefficient.\n\n1. Plot a graph showing the relation between $a$ and $v$, choosing the coordinates so that it is a segment of a straight line.\n\n2. After what time $t_0$ from the start of the motion does the car reach the speed $v_0$?\n\n3. Determine the dependence of the speed $v$ on the time $t$ and plot (qualitatively) the graph of $v(t)$."
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: An electric bridge",
+     "problem": "Problem 3: An electric bridge\n\nTwo ideal ammeters (whose internal resistance is zero) are connected in a circuit (see the figure). The resistances of the resistors are $R_1 = 3\\ \\mathrm{k\\Omega}$, $R_2 = 3R_1$ and $R_3 = 2R_1$. The resistance of the variable resistor $R_x$ can take any value from zero to infinity. The voltage of the direct-current source is $U = 81\\ \\mathrm{V}$. Calculate at what values of the resistance $R_x$:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-3-3-fig1.png\n\n1. The current $|I|$ flowing through the ammeter $A_1$ is minimal. What is it equal to?\n\n2. The current $|I|$ flowing through the ammeter $A_1$ is maximal. What is it equal to?\n\n3. The current $I_0$ flowing through the ammeter $A_2$ is half of $|I|_{\\max}$ (see item 2)?"
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: Transfer of thermal energy",
+     "problem": "Problem 4: Transfer of thermal energy\n\nThere are two vessels. The first of them contains boiling water ($t_1 = 100^\\circ\\mathrm{C}$). The second, thermally insulated, vessel contains a mixture of water and ice ($t_2 = 0^\\circ\\mathrm{C}$). The vessels are connected by a metal rod of length $L = 50\\ \\mathrm{cm}$, along which thermal energy is transferred from the boiling water to the melting ice (see figure 1). The rod is not thermally insulated, and therefore part of the thermal energy is dissipated into the surrounding space. The arrows in the figure show the directions of the heat flows. The graph (figure 2) shows the temperature distribution along the rod.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-3-4-fig1.png\n\n(In the figure: the left vessel contains boiling water and stands on a heater; the right vessel contains ice and water and has thermal insulation.)\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2008-3-4-fig2.png\n\nFigure 2. Temperature distribution along the rod. (In the figure: the unit on the horizontal axis is cm.)\n\n1. Determine graphically what fraction of the thermal energy that enters the left end of the rod from the vessel with boiling water is dissipated into the surrounding space.\n\n2. How many times faster will all the ice in the second vessel melt if the surface of the rod is covered with a thermally insulating layer?\n\nNote. The heat flow through a layer of a substance of thickness $\\Delta x$ is proportional to the temperature difference $\\Delta t$ between the surfaces bounding the layer and inversely proportional to the thickness: $\\Delta Q \\propto \\Delta t/\\Delta x$."
+    }
+   ]
+  },
+  {
+   "year": 2009,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Grade 11",
+     "title": "Problem 1: A breathtaking ride",
+     "problem": "Problem 1: A breathtaking ride\n\nIn a breathtaking amusement ride a person of mass $m = 70\\ \\mathrm{kg}$ jumps from a platform down into a lake (see the footnote). One end of a rubber cord of a certain length $L$ and stiffness $k$ is tied to the person's feet. The other end of the cord is attached to the platform. At the surface of the water, having fallen the distance $h = 90\\ \\mathrm{m}$, the person must have zero velocity and the acceleration $a_0 = 2g$. Take $g = 10\\ \\mathrm{m/s^2}$ and assume that the cord obeys Hooke's law. The size of the person, air resistance and other losses may be neglected. Determine:\n\n1. the length $L$ of the unstretched cord and its stiffness $k$;\n\n2. the extension of the cord in the equilibrium position (after the oscillations have died out);\n\n3. the maximum speed $v_{\\max}$ of the person's fall;\n\n4. the amplitude $A$ and the angular frequency $\\omega$ of the harmonic oscillations of the person on the cord;\n\n5. the time $\\tau$ of the person's fall to the surface of the water.\n\nAttention! A person's life may depend on the accuracy of your calculations!\n\nFootnote: www.youtube.com/watch?v=uIB7u-Cbq2Q"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Grade 11",
+     "title": "Problem 2: An electric circuit with an inductance",
+     "problem": "Problem 2: An electric circuit with an inductance\n\nIn the circuit shown in the figure the parameters of all elements are given. In the initial state, when the switch was open, there was no current in the circuit containing the inductance $L$. The switch is closed for some time and then opened again. It is known that while the switch was closed, a charge $q_0$ flowed through the inductance. During the whole time after the switch was opened, an amount of heat $Q_0$ was released in the circuit.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-1-2-fig1.png\n\nAssuming all elements of the circuit to be ideal, determine:\n\n1. the current $I_0$ flowing through the inductance immediately before the switch is opened;\n\n2. the charge $q_1$ that flowed through the resistor $R$ while the switch was closed;\n\n3. the charge $q_2$ that flowed through the resistor $R$ after the switch was opened;\n\n4. the work $A$ done by the direct-current source during the whole process;\n\n5. the amount of heat $Q$ released in the circuit while the switch was closed.\n\nHint. Find the relation between the charge that flowed through the resistor $R$ and the change of the flux through the coil."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Grade 11",
+     "title": "Problem 3: Heat exchange with the surroundings",
+     "problem": "Problem 3: Heat exchange with the surroundings\n\nAt the moment $\\tau = 0\\ \\mathrm{min}$ a heater of power $P_0 = 400\\ \\mathrm{W}$ was lowered into a vessel containing a mixture of water and ice. The figure shows the temperature $t$ of the mixture as a function of the time $\\tau$. It is known that the power $Q$ of the heat losses is proportional to the temperature difference $\\Delta t = t - t_0$, where $t_0$ is the temperature of the surroundings. In the calculations you may take $t_0 = 0\\ {}^\\circ\\mathrm{C}$ and, consequently, $Q = \\alpha t$, where $\\alpha$ is a constant coefficient that does not depend on the temperature. Using the given graph of $t(\\tau)$, find:\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-1-3-fig1.png\n\n(In the figure: the unit on the time axis is minutes.)\n\n1. the initial mass $m_{\\text{ice}}$ of the ice in the mixture;\n\n2. the total mass $M$ of the contents of the vessel;\n\n3. the coefficient of proportionality $\\alpha$;\n\n4. the maximum power $P_{\\max}$ of the heater at which the water will never boil;\n\n5. the time $\\tau_1$, counted from the beginning of the melting of the ice, after which the water in the vessel will boil if the power of the heater is $P_1 = 300\\ \\mathrm{W}$.\n\nThe specific heat capacity of water is $c_{\\text{w}} = 4200\\ \\mathrm{J/(kg \\cdot K)}$; the specific latent heat of fusion of ice is $\\lambda = 3.2 \\cdot 10^5\\ \\mathrm{J/kg}$."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Grade 11",
+     "title": "Problem 4: Kelvin's problem",
+     "problem": "Problem 4: Kelvin's problem\n\nIt is said that a graph of a cyclic process performed on 1 mole of an ideal monatomic gas was found in the archive of Lord Kelvin (see the figure). With time the ink has faded, and not a trace is left of the coordinate axes $T$ (temperature) and $V$ (volume). It followed from the explanations to the text that at the point $A$ the temperature is $400\\ \\mathrm{K}$, the volume is $4\\ \\mathrm{L}$, the pressure of the gas is minimal, and the origin of coordinates is in the lower part of the figure. The scale along the axes was also indicated there.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-1-4-fig1.png\n\n(In the figure: the unit of the volume scale bar is litres.)\n\n1. Restore by construction the position of the $T$ and $V$ axes.\n\n2. Find the maximum pressure of the gas in this process."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Grade 11",
+     "title": "Problem 5: A problem with two lenses",
+     "problem": "Problem 5: A problem with two lenses\n\nAt the experimental round of a physics olympiad the participants were asked to determine the focal lengths of two thin converging lenses placed at the ends of a hollow cylinder of length $L = 20.0\\ \\mathrm{cm}$ (see the figure).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-1-5-fig1.png\n\n(In the figure: the labels with subscripts 1 and 2 inside the cylinder mark lens 1 and lens 2.)\n\nOne of the participants, Vasya Zaznaikin, carefully performed the experiments and obtained the following results:\n\n1. If a point light source is placed to the left of the left end of the cylinder, on its axis, at a distance $l_1 = 5.0\\ \\mathrm{cm}$, then after passing through the system the light leaves the right end as a parallel beam.\n\n2. If a parallel beam of light is sent onto the left end, then to the right of the right end, at a distance $l_2 = 10.0\\ \\mathrm{cm}$, the rays converge to a single point lying on the axis of the cylinder.\n\nHowever, Zaznaikin could not calculate the focal lengths $F_1$ and $F_2$ of the two lenses from these experimental data. Help poor Vasya."
+    },
+    {
+     "day": 2,
+     "number": 1,
+     "paper_label": "Grade 10",
+     "title": "Problem 1: A ball in a pit",
+     "problem": "Problem 1: A ball in a pit\n\nA smooth hemispherical pit of radius $R$ is made in a flat horizontal slab. A small ball of mass $m$ is attached to the edge of the pit (at point $A$) by a light inextensible thread of length $L = R$. At the initial moment the thread is taut and the ball touches the edge of the pit (see the figure). The ball is released and begins to slide down with no initial velocity. Find the tension of the thread at the moment the ball passes its lowest position. The acceleration of free fall is $g$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-2-1-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 2,
+     "paper_label": "Grade 10",
+     "title": "Problem 2: The refracted ray",
+     "problem": "Problem 2: The refracted ray\n\nIt is said that a drawing of an optical arrangement was found in the archive of Snellius (see the figure). With time the ink has faded, and only the incident ray and three points remain visible on the drawing: the right focus $F$ of a thin lens, the point $A$ at which the incident ray $A'A$ was refracted, and the point $B$ belonging to the left focal plane of the lens. Using these data, restore the position of the lens, its principal optical axis and the path of the ray beyond the lens.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-2-2-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 3,
+     "paper_label": "Grade 10",
+     "title": "Problem 3: Collision of asteroids",
+     "problem": "Problem 3: Collision of asteroids\n\nIn outer space three small asteroids approach one another, because of gravitational attraction, along a common straight line that is at rest relative to the stars. The ratio of the distances from the middle asteroid to the outer ones remains equal to $n = 2$ right up to their collision (see the figure). The mass of the left asteroid is $m_1$ and that of the central one is $m_2$. Find the mass $m_3$ of the right asteroid.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-2-3-fig1.png"
+    },
+    {
+     "day": 2,
+     "number": 4,
+     "paper_label": "Grade 10",
+     "title": "Problem 4: Nonlinear conductivity",
+     "problem": "Problem 4: Nonlinear conductivity\n\nA certain substance has a nonlinear conductivity. The resistivity $\\rho$ of this substance depends on the electric field strength $E$ according to the law\n\n$$\\rho = \\rho_0 + AE^2,$$\n\nwhere $\\rho_0 = 1.0 \\cdot 10^7\\ \\mathrm{\\Omega \\cdot m}$ and $A = 1.0 \\cdot 10^{-3}\\ \\mathrm{\\Omega \\cdot m^3/V^2}$. The whole space between the plates of a parallel-plate capacitor is filled with this substance. The area of the plates is $S = 1\\ \\mathrm{m^2}$.\n\n1. A current flows through the capacitor. Find the maximum possible value of the current $I_{\\max}$.\n\n2. Assuming that the distance between the capacitor plates is $d = 1\\ \\mathrm{cm}$, determine the maximum thermal power that can be released inside the capacitor when the voltage between the plates is varied. Draw a qualitative graph of the power $P$ as a function of the voltage $U$.\n\n3. Now let the voltage across the capacitor be constant: $U_1 = 2.0 \\cdot 10^3\\ \\mathrm{V}$. What maximum power can be released inside the capacitor if the distance between the plates is varied? At what value $d = d_1$ is the maximum power reached? It is assumed that the capacitor is completely filled with the substance for any value of $d$. Draw a qualitative graph of the released power $P$ as a function of the distance $d$ between the plates."
+    },
+    {
+     "day": 2,
+     "number": 5,
+     "paper_label": "Grade 10",
+     "title": "Problem 5: The lost axes",
+     "problem": "Problem 5: The lost axes\n\nIt is said that a $p,V$ diagram of a closed cyclic process of a heat engine was found in the archive of Lord Kelvin (see the figure). Process 1–2 is an isobar, 2–3 an adiabat, and 3–1 an isotherm. With time the ink has faded, and the coordinate axes have disappeared from the diagram. It is known that the working substance of the engine was an ideal gas (helium) in the amount $\\nu = 2$ moles. The scale along the pressure axis is 1 small square $= 1\\ \\mathrm{atm}$, and along the volume axis 1 small square $= 1\\ \\mathrm{L}$.\n\n1. Restore the position of the coordinate axes and calculate the maximum pressure of the gas in this cyclic process.\n\n2. Calculate the maximum and minimum temperatures of the gas in the cycle.\n\n3. Find the work $A_T$ done by the gas on the isotherm 3–1.\n\n4. Find the efficiency $\\eta$ of the cycle.\n\nNote. The universal gas constant is $R = 0.082\\ \\mathrm{L \\cdot atm/(mol \\cdot K)}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-2-5-fig1.png"
+    },
+    {
+     "day": 3,
+     "number": 1,
+     "paper_label": "Grade 9",
+     "title": "Problem 1: A log on a leash",
+     "problem": "Problem 1: A log on a leash\n\nA crane slowly lifts, by means of a cable, a log floating in water (see the figure). The cable is attached to one end of the log, which may be regarded as a thin cylinder of constant density. The mass of the log is $m$ and its length is $L$. The ratio of the densities of water and wood is $\\gamma = 4/3$. The acceleration of free fall is $g$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-3-1-fig1.png\n\n1. What is the minimum work $A$ the crane has to do to pull the log completely out of the water?\n\n2. Plot the tension $T$ of the cable as a function of the height $h$ of the raised end of the log above the water. Indicate the characteristic points of the graph.\n\n3. What work $A_h$ will the crane do in moving the log from one inclined position to another inclined position in which the upper end of the log has risen by the height $\\Delta h = L/5$?"
+    },
+    {
+     "day": 3,
+     "number": 2,
+     "paper_label": "Grade 9",
+     "title": "Problem 2: A candy on a conveyor",
+     "problem": "Problem 2: A candy on a conveyor\n\nDuring a tour of a confectionery factory the experimenter Glyuk noticed that the speed of a candy that comes from the packing machine onto the conveyor belt at an angle $\\alpha = 60^\\circ$ (the top view is shown in the figure) first decreases and then increases. The initial velocity $\\vec v_0$ of the candy is equal in magnitude to the velocity $\\vec u$ of the conveyor belt and lies in the plane of the belt.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-3-2-fig1.png\n\nWhat is the velocity $\\vec v_0{}'$ of the candy relative to the conveyor belt immediately after it lands on the belt? Calculate the minimum speed $v_{\\min}$ of the candy relative to the stationary Glyuk."
+    },
+    {
+     "day": 3,
+     "number": 3,
+     "paper_label": "Grade 9",
+     "title": "Problem 3: Double bridge",
+     "problem": "Problem 3: Double bridge\n\nIn the electric circuit shown in the figure, the voltage between the terminals $C$ and $D$ is $U_{CD} = 15\\ \\mathrm{V}$. It is known that $R \\gg r$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-3-3-fig1.png\n\n1. Determine the reading of an ideal voltmeter connected to the terminals $A$ and $B$.\n\n2. Suppose that an ideal ammeter is connected to the terminals $A$ and $B$. Indicate the direction of the current flowing through each of the resistors and through the ammeter."
+    },
+    {
+     "day": 3,
+     "number": 4,
+     "paper_label": "Grade 9",
+     "title": "Problem 4: “Refuelling” a kettle",
+     "problem": "Problem 4: “Refuelling” a kettle\n\nThe theorist Bug decided to have some tea. He took a thermally insulated kettle equipped with a miniature thermometer and plugged it into the mains. The thermometer showed the temperature $t_0 = 20\\ {}^\\circ\\mathrm{C}$. After a time $\\tau_1 = 1\\ \\mathrm{min}$, when the water had warmed to $t_1 = 40\\ {}^\\circ\\mathrm{C}$, he began to add water to the kettle. At the moment $\\tau_2 = 3.5\\ \\mathrm{min}$, when the water temperature reached $t_2 = 50\\ {}^\\circ\\mathrm{C}$, Bug stopped. After another $5\\ \\mathrm{min}$ the water boiled. The figure shows the graph of the temperature of the water in the kettle during its heating and “refuelling”. What was the temperature $t_x$ of the added water? Assume that the water mixes quickly and that the thermometer shows the current value of its temperature.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/russia-2009-3-4-fig1.png\n\n(In the figure: the Russian label over the brace means “refuelling”; the unit on the time axis is minutes.)"
+    }
+   ]
+  },
+  {
    "year": 2010,
    "problems": [
     {

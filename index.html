@@ -112,6 +112,7 @@
     --nlphys: #1f6f50; --nlphys-ink: #134a35; --nlphys-tint: #e3f2ec;
     --tasc: #2f6f8f; --tasc-ink: #1f4a60; --tasc-tint: #e6f0f5;
     --sphl: #0f6c8f; --sphl-ink: #0a4a62; --sphl-tint: #e2f0f6;
+    --ijso: #1d7a5f; --ijso-ink: #115040; --ijso-tint: #e2f3ed;
     --hkpho: #a3264f; --hkpho-ink: #6e1735; --hkpho-tint: #f9e6ed;
     --fykos: #6a5a12; --fykos-ink: #463b0a; --fykos-tint: #f5f0da;
     --brawl: #b5542a; --brawl-ink: #7d3a1c; --brawl-tint: #f8ebe4;
@@ -383,6 +384,7 @@
 .f-nlphys { --f: var(--nlphys); --f-ink: var(--nlphys-ink); --f-tint: var(--nlphys-tint); }
 .f-tasc { --f: var(--tasc); --f-ink: var(--tasc-ink); --f-tint: var(--tasc-tint); }
 .f-sphl { --f: var(--sphl); --f-ink: var(--sphl-ink); --f-tint: var(--sphl-tint); }
+.f-ijso { --f: var(--ijso); --f-ink: var(--ijso-ink); --f-tint: var(--ijso-tint); }
 .f-hkpho { --f: var(--hkpho); --f-ink: var(--hkpho-ink); --f-tint: var(--hkpho-tint); }
 .f-fykos { --f: var(--fykos); --f-ink: var(--fykos-ink); --f-tint: var(--fykos-tint); }
 .f-brawl { --f: var(--brawl); --f-ink: var(--brawl-ink); --f-tint: var(--brawl-tint); }
@@ -1079,7 +1081,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://archimedes.eisatopon.gr/#dataset",
    "name": "Archimedes – World Physics Olympiads Bank",
-   "description": "Archimedes – World Physics Olympiads Bank: 15,271 problem statements of physics olympiads and related competitions (50 collections: APhO, Australia, Australia – QCAA Physics, Australia – TASC Physics, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, Canada – Newfoundland Physics 3204, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, FYKOS, Germany, Greece, Greece – Panhellenic Exams, Hong Kong – HKPhO, India, India – JEE Advanced, India – JEE Main, India – NSEJS, India – NSEP, IPhO, IYPT, IZhO, Japan, Mexico – UNAM OUC, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Brawl Online, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Singapore – SPhL, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2027, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
+   "description": "Archimedes – World Physics Olympiads Bank: 15,462 problem statements of physics olympiads and related competitions (51 collections: APhO, Australia, Australia – QCAA Physics, Australia – TASC Physics, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, Canada, Canada – Newfoundland Physics 3204, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, FYKOS, Germany, Greece, Greece – Panhellenic Exams, Hong Kong – HKPhO, IJSO – Physics, India, India – JEE Advanced, India – JEE Main, India – NSEJS, India – NSEP, IPhO, IYPT, IZhO, Japan, Mexico – UNAM OUC, NBPhO, Netherlands, Norway, OIbF, OPhO, Physics Brawl Online, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Singapore – SPhL, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2027, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
    "url": "https://archimedes.eisatopon.gr/",
    "keywords": [
     "physics",
@@ -1107,6 +1109,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
     "Greece",
     "Greece – Panhellenic Exams",
     "Hong Kong – HKPhO",
+    "IJSO – Physics",
     "India",
     "India – JEE Advanced",
     "India – JEE Main",
@@ -1271,6 +1274,10 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "url": "http://hkpho.phys.ust.hk/pasthkpho_2016.html",
+     "verification": "unverified"
+    },
+    {
+     "url": "https://ijsoweb.org/downloads",
      "verification": "unverified"
     },
     {
@@ -1554,6 +1561,12 @@ dialog p { color: var(--muted); font-size: .92rem; }
      "name": "Hong Kong – HKPhO",
      "encodingFormat": "application/json",
      "contentUrl": "https://archimedes.eisatopon.gr/HongKong-HKPhO-problems.json"
+    },
+    {
+     "@type": "DataDownload",
+     "name": "IJSO – Physics",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://archimedes.eisatopon.gr/IJSO-Physics-problems.json"
     },
     {
      "@type": "DataDownload",
@@ -1965,10 +1978,10 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261224-u-hkpho';
+const DATA_VERSION = '20261225-ijso';
 const FIRST = 1967, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', unamouc: 'americas', brawl: 'world', fykos: 'world', hkpho: 'asia', sphl: 'asia', iypt: 'world', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', nsep: 'asia', nsejs: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe', tasc: 'oceania', qcaa: 'oceania', jeemain: 'asia', nlphys: 'americas' };
+const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', unamouc: 'americas', brawl: 'world', fykos: 'world', hkpho: 'asia', ijso: 'world', sphl: 'asia', iypt: 'world', plancks: 'world', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', nsep: 'asia', nsejs: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe', tasc: 'oceania', qcaa: 'oceania', jeemain: 'asia', nlphys: 'americas' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-physics:set:v1';  // same origin as the math bank: keep the keys apart
@@ -2011,6 +2024,7 @@ const COUNTRIES = [
     { key: 'fma', name: 'F=ma', flag: '🇺🇸', file: 'USA-Fma-problems.json', kind: 'years', full: 'United States F=ma exam (American Association of Physics Teachers, AAPT), first round of the U.S. Physics Team selection: multiple choice · problems © AAPT', credit: 'Adapted from the AAPT F=ma exam (retyped, statement only). © AAPT. Not affiliated with AAPT, USAPhO or the U.S. Physics Team.' },
     { key: 'unamouc', name: 'Mexico – UNAM OUC', flag: '🇲🇽', file: 'Mexico-UNAM-OUC-Fisica-problems.json', kind: 'years', full: 'Olimpiada Universitaria del Conocimiento (OUC) of the Universidad Nacional Autónoma de México (UNAM), Physics: multiple choice · Spanish original and English translation · problems © UNAM' },
     { key: 'sphl', name: 'Singapore – SPhL', flag: '🇸🇬', file: 'Singapore-SPhL-problems.json', titled: true, kind: 'years', full: 'Singapore Physics League (SPhL): team competition, online round and Grand Finals · problems © SPhL, CC BY 4.0' },
+    { key: 'ijso', name: 'IJSO – Physics', flag: '🌐', file: 'IJSO-Physics-problems.json', kind: 'years', scope: 'international', full: 'International Junior Science Olympiad (IJSO), physics problems of the multiple-choice and theoretical tests, students up to 15 · problems © IJSO' },
     { key: 'hkpho', name: 'Hong Kong – HKPhO', flag: '🇭🇰', file: 'HongKong-HKPhO-problems.json', titled: true, kind: 'years', full: 'Hong Kong Physics Olympiad (HKPhO), written examination: multiple choice and open problems · problems © the organisers of the HKPhO' },
     { key: 'fykos', name: 'FYKOS', flag: '🌐', file: 'FYKOS-problems.json', titled: true, kind: 'years', scope: 'international', full: 'FYKOS (Charles University, Prague): international physics correspondence competition, six series a year · problems © FYKOS, CC BY-SA 3.0' },
     { key: 'brawl', name: 'Physics Brawl Online', flag: '🌐', file: 'Physics-Brawl-Online-problems.json', titled: true, kind: 'years', scope: 'international', full: 'Physics Brawl Online (FYKOS, Charles University, Prague): international online team competition, main problems and thematic series · problems © FYKOS, CC BY-SA 3.0' },
@@ -2212,7 +2226,7 @@ function bodyHtml(text, record) {
     const fig = u => `<figure class="fig"><a href="${esc(src(u))}" target="_blank" rel="noopener" title="Open the figure at full size"><img src="${esc(src(u))}" alt="${esc(record?.figureAlt || 'Figure')}" loading="lazy" referrerpolicy="no-referrer" onload="this.style.width=Math.round(this.naturalWidth/2)+'px'"></a></figure>`;
     let figs = [];
     // A paragraph made only of answer-choice lines "(A) …" … "(E) …" keeps one choice per line.
-    const isChoices = x => { const ls = x.split('\n').map(l => l.trim()).filter(Boolean); return ls.length > 1 && ls.every(l => /^(\([A-Ea-e]\)|[A-E]\.\s)/.test(l)); };
+    const isChoices = x => { const ls = x.split('\n').map(l => l.trim()).filter(Boolean); return ls.length > 1 && ls.every(l => /^(\([A-Ea-e]\)|[A-Ea-e][.)]\s)/.test(l)); };
     let html = String(text).split(/\n{2,}/).map(x => x.trim()).filter(Boolean).map(raw => {
         if (FIG_ONLY_RE.test(raw)) return fig(raw);
         const x = esc(raw).replace(IMG_RE, (m, url, ext) => { figs.push(`${url}.${ext}`); return ''; }).trim();
@@ -3216,6 +3230,7 @@ const ORGS = {
     nlphys: ['Physics 3204 public examination', 'the Department of Education, Government of Newfoundland and Labrador', 'Government of Newfoundland and Labrador'],
     tasc: ['TASC Physics', 'Tasmanian Assessment, Standards and Certification (TASC), Government of Tasmania', 'Government of Tasmania, TASC (CC BY 4.0)'],
     sphl: ['Singapore Physics League', 'the Singapore Physics League (SPhL)', 'Singapore Physics League (CC BY 4.0)'],
+    ijso: ['International Junior Science Olympiad', 'the International Junior Science Olympiad (IJSO)', 'the International Junior Science Olympiad'],
     hkpho: ['Hong Kong Physics Olympiad', 'the organisers of the Hong Kong Physics Olympiad', 'the organisers of the Hong Kong Physics Olympiad'],
     fykos: ['FYKOS', 'FYKOS (Faculty of Mathematics and Physics, Charles University, Prague)', 'FYKOS (CC BY-SA 3.0)'],
     brawl: ['Physics Brawl Online', 'FYKOS (Faculty of Mathematics and Physics, Charles University, Prague)', 'FYKOS (CC BY-SA 3.0)'],
@@ -3981,7 +3996,7 @@ function texStatement(text) {
     out += texText(s.slice(last));
     // pdfLaTeX reads "\\ [" in arrays as \\[length]: keep the bracket as text.
     out = out.replace(/\\\\(\s*\[)/g, '\\\\{}$1');
-    out = out.split(/\n\s*\n/).map(x => x.trim().replace(/\n(?=\s*(\([A-Ea-e]\)|[A-E]\.\s|•))/g, '\n\n')).filter(Boolean).join('\n\n');
+    out = out.split(/\n\s*\n/).map(x => x.trim().replace(/\n(?=\s*(\([A-Ea-e]\)|[A-Ea-e][.)]\s|•))/g, '\n\n')).filter(Boolean).join('\n\n');
     figs.forEach(u => {
         const name = u.split('/').pop();
         out += `\n\n\\begin{center}\\IfFileExists{${name}}{\\includegraphics[width=0.6\\linewidth]{${name}}\\\\[2pt]{\\scriptsize\\url{${u}}}}{\\url{${u}}}\\end{center}`;

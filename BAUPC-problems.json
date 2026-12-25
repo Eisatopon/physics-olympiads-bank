@@ -1,0 +1,468 @@
+{
+ "competition": "Boston Area Undergraduate Physics Competition (BAUPC)",
+ "years": [
+  {
+   "year": 1995,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Throwing a ball over a cylindrical pipe",
+     "problem": "Problem 1\n\nA cylindrical pipe is positioned with its axis parallel to the ground. The radius is $r$ and the axis is at height $h$ above the ground. What is the minimum initial speed a ball must have in order to be thrown over the pipe? (The ball is thrown from the ground, $h = 0$, and has negligible size.) Consider two cases:\n\n(a) The ball is allowed to touch the pipe (you may assume the pipe is frictionless).\n\n(b) The ball is not allowed to touch the pipe."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Three short questions: gas expansion, magnetic field of a wire and plane, spiralling puck",
+     "problem": "Problem 2\n\nThese three sub-questions require only short, one or two sentence, answers.\n\n(a) A container is divided into two equal parts by a partition. One part contains an ideal gas at temperature T, the other part is a vacuum. The partition is quickly removed. What is the new equilibrium temperature of the gas in the container?\n\n(b) A semi-infinite wire, carrying a current I, ends on a infinite conducting plane that is perpendicular to the wire. Find the magnetic field at a distance $r$ from the wire and a distance $d$ from the plane.\n\n(c) A hockey puck, sliding on a frictionless surface, is attached by a piece of string (lying on the surface) to a vertical pole. The puck is given a tangential velocity, and as the string wraps around the pole, the puck spirals in. Explain what, if anything, is wrong with the following statement: “From conservation of angular momentum, the speed of the puck will become greater as the distance from the pole decreases. Hence the kinetic energy increases, and energy is not conserved.”"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Earth as the return wire of a telegraph",
+     "problem": "Problem 3\n\nOnly a single wire is necessary to make a telegraph connection. Both terminals may have metalic objects buried in the ground, making the earth the other wire. Assume that these objects are spheres of radius $r$ buried very deep in the ground (ignore edge effects due to the finite size of the depth). The distance between the terminals is $L$. What is the resistance (due to the earth) between the terminals? Assume that the resistivity $\\rho$ of the earth is uniform, and that $L \\gg r$."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Climbing a conical mountain with a lasso",
+     "problem": "Problem 5\n\nA mountain climber wishes to climb a frictionless conical mountain. He wants to do this by throwing a lasso (a rope with a loop) over the top and climbing up along the rope (assume the mountain climber is of negligible height, so that the rope lies along the mountain). At the bottom of the mountain are two stores, one which sells “cheap” lassos (made of a segment of rope tied to loop of rope of fixed length), and the other which sells “deluxe” lassos (made of one piece of rope with a loop of variable length; the loop’s length may change without any friction of the rope with itself).\n\nWhen viewed from the side, this conical mountain has an angle $\\alpha$ at its peak. For what angles $\\alpha$ can the climber climb up along the mountain if he uses:\n\n(a) a “cheap” lasso and loops it once around the top of the mountain?\n\n(b) a “deluxe” lasso and loops it once around the top of the mountain?\n\n(c) a “cheap” lasso and loops it $N$ times around the top of the mountain? (Assume no friction of the rope with itself.)\n\n(d) a “deluxe” lasso and loops it $N$ times around the top of the mountain? (Assume no friction of the rope with itself.)"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Terminal velocity of a rolling hexagonal pencil",
+     "problem": "Problem 6\n\nThis problem deals with the terminal velocity of a pencil rolling down an inclined plane. To avoid cumbersome calculations of moments of inertia, in this problem we will approximate the pencil as having all its mass $M$ located on the center axis. To avoid other complications, we will assume that the cross section of the pencil looks like a wheel with six equally spaced spokes and no rim. The lengths of these spokes are all $r$. (An uncomfortable pencil to handle, indeed; but a much more comfortable one to theorize about.)\n\nThe angle of inclination of the plane is $\\alpha$. Assume there is infinite friction (no slipping) between the pencil and the plane, and that the pencil does not bounce when the end of a “spoke” hits the plane. Assume the plane is very hard so that the “spokes” press into the plane a negligible amount.\n\n(a) Explain why the speed of the pencil is bounded from above (assuming that it remains in contact with the plane at all times), i.e., why it reaches some (average) terminal velocity.\n\n(b) Assume that conditions are set up such that the pencil will eventually reach some non-zero terminal (average) velocity (while remaining in contact with the plane at all times). Describe this terminal velocity; you may do this by simply stating the maximum speed of the axis of the pencil in this “steady” state.\n\n(c) What is the minimum angle of inclination $\\alpha$ which allows a non-zero terminal velocity to exist? (An initial kick to the pencil is allowed.)\n\n(d) What is the maximum angle of inclination $\\alpha$ if the pencil is to stay in contact with the plane at all times?\n\n(e) Do parts (b), (c), and (d) for a pencil with $N$ equally spaced “spokes”, where $N$ is very large. In addition to assuming $N$ is very large, you may assume the angle of inclination $\\alpha$ is small, and you may use small angle approximations ($\\sin\\theta \\approx \\theta$, etc.) where appropriate.\n\n(f) For very large $N$, what is the maximum possible terminal velocity if the pencil is to remain in contact with the plane at all times?"
+    }
+   ]
+  },
+  {
+   "year": 1996,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Bouncing stack of balls",
+     "problem": "Problem 1\n\n(a) A ball, $B_2$, with (very small) mass $m_2$ sits on top of another ball, $B_1$, with (very large) mass $m_1$ [see the figure below]. The bottom of $B_1$ is at a height $h$ above the ground, and the bottom of $B_2$ is at a height $h + d$ above the ground. The balls are dropped. How high does the top ball bounce?\n\n(You may work in the approximation where $m_1$ is much heavier than $m_2$. Assume that the balls bounce elastically. And assume, for the sake of having a nice clean problem, that the balls are initially separated by a small distance, and that the balls bounce instantaneously.)\n\n(b) $n$ balls, $B_1, \\ldots, B_n$, with masses $m_1, m_2, \\ldots, m_n$, respectively ($m_1 \\gg m_2 \\gg \\cdots \\gg m_n$), sit in a vertical stack [see the figure below]. The bottom of $B_1$ is at a height $h$ above the ground, and the bottom of $B_n$ is at a height $h + \\ell$ above the ground. The balls are dropped. In terms of $n$, how high does the top ball bounce?\n\n(Work in the approximation where $m_1$ is much heavier than $m_2$, which is much heavier than $m_3$, etc., and assume that the balls bounce elastically. Also, make the “nice clean problem” assumptions as in part (a).)\n\nIf $h = 1$ meter, what is the minimum number of balls needed in order for the top one to bounce to a height of at least 1 kilometer?\n\n(Assume the balls still bounce elastically [which is in reality not likely]. Ignore wind resistance, etc., and assume that $l$ is negligible here.)\n\n(The figures are missing in the official file.)"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Field of a charged ring; pressure in containers with a balloon",
+     "problem": "Problem 2\n\nEach of the two unrelated parts of this question is worth 5 points:\n\n(a) Let $\\vec{E}$ be the electric field due to a circular ring of radius $R$ and uniform charge density. Show that somewhere along the surface of a cylinder of radius $R/2$, whose axis passes through the center of the ring and is perpendicular to the plane of the ring [see the figure below], $\\vec{E}$ is parallel to the axis of the cylinder.\n\n(b) Two cylindrical containers, $A$ and $B$, have the same shape and contain equal volumes of water. In addition to the water, $B$ contains an immersed balloon, attached to the bottom with a string [see the figure below]. (Assume that the mass of the air in the balloon is negligible.) The following reasoning claims that the pressure in the water at the bottom of $A$ is the equal to the pressure in the water at the bottom of $B$. Is this reasoning correct or incorrect? (Explain why)\n\nReasoning: The total upward force exerted by the bottom of container $A$ is equal to the weight of the water in $A$; likewise for $B$. But the force exerted by the bottom of $A$ is equal to the pressure times the area of the bottom; likewise for $B$. Therefore, since the areas of the bottoms are the same, and the weights of the water are the same, the pressures at the bottoms must be the same.\n\n(The figures are missing in the official file.)"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Resistor cube with face diagonals",
+     "problem": "Problem 3\n\nIn the figure below, the vertices $ABCDEFGH$ form a cube. Each of the twelve edges and each of the twelve diagonals on the surface (two diagonals on each of the six faces) is a $1\\ \\Omega$ resistor. (In other words, if $\\ell$ is the length of an edge, then every segment of length $\\ell$ or $\\sqrt{2}\\,\\ell$ is a $1\\ \\Omega$ resistor. We have drawn a few of the diagonal resistors in the figure, but we have not drawn them all, for the sake of having a readable figure.)\n\nFind the resistance between points $A$ and $C$.\n\n(The figure is missing in the official file.)"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Ball bouncing between two rings and between curved surfaces",
+     "problem": "Problem 4\n\n(a) Two circular rings, in contact with each other, stand in a vertical plane [see the figure below]. Each has radius $R$. A small ball, with mass $m$ and negligible size, bounces elastically back and forth between the rings. (Assume that the rings are held in place, so that they always remain in contact with each other.) Assume that initial conditions have been set up so that the ball’s motion forever lies in one parabola. Let this parabola hit the rings at an angle $\\theta$ from the horizontal.\n\ni. Let $\\Delta P_x(\\theta)$ be the magnitude of the change in the horizontal component of the ball’s momentum, at each bounce. For what angle $\\theta$ is $\\Delta P_x(\\theta)$ maximum?\n\nii. Let $S$ be the speed of the ball just before or after a bounce. And let $\\overline{F}_x(\\theta)$ be the average (over a long period of time) of the magnitude of the horizontal force needed to keep the rings in contact with each other (for example, the average tension in a rope holding the rings together). Consider the two limits: (1) $\\theta \\approx \\epsilon$, and (2) $\\theta \\approx \\pi/2 - \\epsilon$, where $\\epsilon$ is very small.\n\nA. Derive approximate formulas for $S$, in these two limits.\n\nB. Derive approximate formulas for $\\overline{F}_x(\\theta)$, in these two limits.\n\n(You may use the small-angle approximations $\\sin\\epsilon \\approx \\epsilon$, $\\cos\\epsilon \\approx 1 - \\epsilon^2/2$, etc. Give your answers to leading order in $\\epsilon$.)\n\n(b) Consider the more general case where a ball bounces back and forth between a surface defined by $f(x)$ (for $x > 0$) and $f(-x)$ (for $x < 0$) [see the figure below]. Again, assume that initial conditions have been set up so that the ball’s motion forever lies in one parabola (the ball bounces back and forth between the contact points at $(x_0, f(x_0))$ and $(-x_0, f(x_0))$, for some $x_0$).\n\ni. Let $\\Delta P_x(x_0)$ be the absolute value of the change in the horizontal component of the ball’s momentum, at each bounce. For what function $f(x)$ is $\\Delta P_x(x_0)$ independent of the contact position $x_0$?\n\nii. Let $\\overline{F}_x(x_0)$ be the average of the magnitude of the horizontal force needed to keep the two halves of the surface together. For what function $f(x)$ is $\\overline{F}_x(x_0)$ independent of the contact position $x_0$?\n\n(The figures are missing in the official file.)"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Rocking two-stick structure",
+     "problem": "Problem 5\n\nConsider the following rigid structure: A mass $M$ is located at the vertex of an angle formed by two sticks [see the figure below], each having length $\\ell$ and negligible mass. The fixed angle between the sticks is $\\theta$.\n\nIn this problem you are asked to determine, for small $\\theta$, approximately how long this structure can rock back and forth.\n\nMore concretely: hold the structure so that one of the sticks (say, the left one) is vertical. Then give the mass an infinitesimal push, so that eventually the right stick will hit the ground. Let this occur at time $t_0$. (Assume that there is sufficient friction between the sticks and the ground so that the sticks do not slide, and assume that the sticks do not bounce when they hit the ground.) The left stick will lose contact with the ground, and the system will then pivot around the right stick; the mass will first rise, and then fall until the left stick hits the ground, etc. Eventually this rocking motion will cease, and the system will come to a halt. Let this occur at time $T$.\n\nFor small $\\theta$, calculate, to leading order in $1/\\theta$, the value of $T - t_0$.\n\n(You may use the small-angle formulas, $\\sin\\theta \\approx \\theta$ and $\\cos\\theta \\approx 1 - \\theta^2/2$.)\n\n[Helpful hints in simplifying your answer:\n\n(a) $\\ln(1 - x) = -(x + x^2/2 + x^3/3 + x^4/4 + \\cdots)$ for $-1 < x < 1$,\n\n(b) $1 + 1/3^2 + 1/5^2 + 1/7^2 + \\cdots = \\pi^2/8$.\n\nYou get 7 points for getting a correct expression for $T - t_0$, and 3 points for simplifying it to show the explicit leading behavior in $1/\\theta$; so you may not want to spend too much time on the simplification.]\n\n(The figure is missing in the official file.)"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Cylinder rolling on a stretching elastic band",
+     "problem": "Problem 6\n\nA block with mass $M$ ($M$ is very large) initially sits on a frictionless plane, at a distance of 1 meter from the top of the plane [see the figure below]. The angle of inclination of the plane is $\\theta$. An elastic band connects the base of the block to the top of the plane. A cylindrical object, $C$, with mass $m$ ($m$ is very small), sits on the elastic band where it is connected to the plane. (The axis of $C$ is parallel to the ground.)\n\nAt $t = 0$, the block is allowed to slide down the plane, and $C$ is allowed to roll down the elastic band.\n\nAssume: (1) the elastic band stretches uniformly, (2) $M$ is large enough, and the elastic band is weak enough, so that the band has no effect on the motion of the block; the only purpose of the elastic band in this problem is to provide a surface for $C$ to roll on (and the band, since it is stretching, may drag $C$ along a bit), (3) there is sufficient friction between $C$ and the elastic band so that $C$ rolls on the band without slipping, and (4) $m$ is small enough so that $C$ has no effect on the stretching of the band.\n\nLet $C$ have radius $r$ and moment of inertia $I = \\rho m r^2$.\n\n(a) (2 points) Show that if $\\rho = 0$ (i.e., $I = 0$), then $C$ will always remain 1 meter away from the block.\n\n(b) (8 points) Show that if $\\rho > 0$ (i.e., $I > 0$), then\n\ni. the ratio of $C$’s distance travelled along the plane to the block’s distance travelled along the plane approaches 1, as $t \\to \\infty$;\n\nii. as a function of $t$, the relative speed of the block and $C$ behaves like $G(\\rho)t^{-(1-\\rho)/(1+\\rho)}$, as $t \\to \\infty$, where $G(\\rho)$ is a function of $\\rho$ which you are not required to determine.\n\n(The figure is missing in the official file.)"
+    }
+   ]
+  },
+  {
+   "year": 1997,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Melting ice in a pond; two protons and two positrons on a square",
+     "problem": "Problem 1\n\nThese two unrelated problems are each worth 5 points.\n\n(a) A block of ice containing a small air bubble floats in a pond. The ice melts. Does the water level go up, go down, or stay the same? Explain.\n\nAnswer the same question for the situation where the air bubble is replaced by a small piece of lead.\n\n(b) Two protons are held at opposite corners of a square, and two positrons are held at the other corners. The square has sides of length $\\ell = 10^{-3}\\ \\mathrm{m}$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1997-1-1-fig1.png\n\nThe particles are released. Give an approximate value (one significant figure is sufficient) for the speeds of the particles when they are very far apart.\n\nNotes: The mass of a positron is $m \\approx 9.1 \\cdot 10^{-31}\\ \\mathrm{kg}$, and the mass of a proton is $M \\approx 1.7 \\cdot 10^{-27}\\ \\mathrm{kg}$. Coulomb’s Law says that the force between any two of these particles, separated by $r$ meters, is equal to $2.3 \\cdot 10^{-28}/r^2$ Newtons."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Charged particle in a magnetic field with friction",
+     "problem": "Problem 2\n\nLet $\\mathcal{R}_{y>0}$ be the region of space where $y > 0$. Let $\\mathcal{R}_{y>0}$ contain a constant magnetic field $\\vec{B} = B\\hat{z}$ (see the figure below; $\\vec{B}$ points out of the page).\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1997-1-2-fig1.png\n\nA particle with charge $q$ and mass $m$ travels along the $y$-axis and enters $\\mathcal{R}_{y>0}$ with speed $v_0$.\n\nAssume that in $\\mathcal{R}_{y>0}$ the particle is subject to a friction force, $\\vec{F}_f$, proportional to its velocity, i.e., $\\vec{F}_f = -\\alpha\\vec{v}$. (You may ignore gravity.)\n\nAssume this friction force is large enough so that the particle will remain inside $\\mathcal{R}_{y>0}$ at all times. The particle will then spiral in toward the point $P$.\n\nWhat are the coordinates of the point $P$?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Stick sliding down a frictionless wall",
+     "problem": "Problem 3\n\nA stick of length $\\ell$ and uniform mass density per unit length leans against a frictionless wall. The ground is also frictionless.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1997-1-3-fig1.png\n\nThe stick is initially held motionless, with its bottom end an infinitesimal distance from the wall. The stick is then released, whereupon the bottom end begins to slide away from the wall, and the top end begins to slide down the wall.\n\nA long time after the stick is released, what is the horizontal component of the velocity of its center of mass?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Chain of colliding sticks",
+     "problem": "Problem 4\n\nThis problem deals with rigid ‘stick-like’ objects of length $2r$, masses $M_i$, and moments of inertia $\\rho M_i r^2$, where $\\rho$ is a numerical constant.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1997-1-4-fig1.png\n\nThe center of mass of each stick is located at the center of the stick. (All the sticks have the same $r$, $\\rho$, and relative mass distribution. Only the masses differ.) Assume $M_1 \\gg M_2 \\gg M_3 \\gg \\cdots$.\n\nThe sticks are placed on a horizontal frictionless surface. The ends overlap a negligible distance, and the ends are a negligible distance apart.\n\nThe first (heaviest) stick is given an instantaneous blow (as shown) which causes it to translate and rotate. (The blow comes from the side of stick #1 on which stick #2 lies [the right side, as shown in the figure].) Depending on the value of $\\rho$, the first stick may strike the second stick, which will then strike the third stick, and so on. Assume all collisions among the sticks are elastic.\n\nDepending on the value of $\\rho$, the speed of the $n$th stick will either (1) approach zero, (2) approach infinity, or (3) be independent of $n$, as $n \\to \\infty$.\n\nWhat is the special value of $\\rho$ corresponding to the third of these three scenarios? Give an example of a stick having this value of $\\rho$.\n\nNote: You may work in the approximation where $M_1$ is infinitely heavier than $M_2$, which is infinitely heavier than $M_3$, etc."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Particle and rolling ring inside a cone",
+     "problem": "Problem 5\n\n(a) (2 points) A fixed cone stands on its tip, with its axis in the vertical direction.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1997-1-5-fig1.png\n\nWhen viewed from the side, the cone subtends an angle of $2\\theta$. A particle of negligible size slides on the inside surface of the cone. This surface is frictionless.\n\nAssume conditions have been set up so that the particle moves in a circle at a height $h$ above the tip.\n\nWhat is the frequency, $\\omega$, of this circular motion?\n\n(b) (8 points) Assume now that the surface has friction, and a small ring of radius $r$ rolls on the surface without slipping.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1997-1-5-fig2.png\n\nAssume conditions have been set up so that (1) the point of contact between the ring and the cone moves in a circle at a height $h$ above the tip, and (2) the plane of the ring is at all times perpendicular to the line joining the point of contact and the tip of the cone.\n\nWhat is the frequency, $\\omega$, of this circular motion? How does it compare to the answer in part (a)?\n\nNote: You may work in the approximation where $r$ is much smaller than the radius of the circular motion, $h\\tan\\theta$."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Block, particle and wall",
+     "problem": "Problem 6\n\nA block with very large mass $M$ slides on a frictionless surface towards a fixed wall. The block’s speed is $V_0$. The block strikes a particle with very small mass $m$ (and negligible size), which is initially at rest at a distance $L$ from the wall. The particle bounces elastically off the block and slides to the wall, where it bounces elastically and then slides back toward the block. The particle continues to bounce elastically back and forth between the block and the wall.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1997-1-6-fig1.png\n\n(a) (7 points) How close does the block come to the wall?\n\n(b) (3 points) How many times does the particle bounce off the block, by the time the block makes its closest approach to the wall?\n\nNote: In both parts (a) and (b), you may assume $M \\gg m$, and you need only obtain approximate answers, valid to leading order in $m/M$. (In other words, pick quantities of, say, $M = 10\\ \\mathrm{kg}$, $m = 1\\ \\mathrm{g}$, $L = 1\\ \\mathrm{m}$, and $V_0 = 1\\ \\mathrm{m/s}$, and obtain approximate answers to the above two questions.)"
+    }
+   ]
+  },
+  {
+   "year": 1998,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Three cylinders pushed on the ground",
+     "problem": "Problem 1\n\nThree identical cylinders are arranged in a triangle as shown, with the bottom two lying on the ground.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1998-1-1-fig1.png\n\nThe ground and the cylinders are frictionless. You apply a force (directed to the right) on the left cylinder.\n\nWhat are the minimum and maximum accelerations you may give to the system in order for all three cylinders to remain in contact with each other?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Charged particle in a circular magnetic region of zero flux",
+     "problem": "Problem 2\n\nA charged particle sits at the center of a circular region containing a magnetic field, $\\vec{B}$. The field $\\vec{B} = \\vec{B}(r)$ depends only on the radial position $r$, and it is perpendicular to the plane of the circle. The total magnetic flux through the circle is zero.\n\nThe particle is given a kick. Show that if the particle leaves the circular region, then at the instant it leaves, its velocity points in the radial direction."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Infinite Atwood’s machine",
+     "problem": "Problem 3\n\nConsider the infinite Atwood’s machine shown in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1998-1-3-fig1.png\n\nA string passes over each pulley, with one end attached to a mass and the other end attached to another pulley. All the masses are equal to $M$, and all the pulleys and strings are massless.\n\nThe masses are held fixed and then simultaneously released. What is the acceleration of the top mass?\n\n(You may define this infinite system as follows. Consider it to be made of $N$ pulleys, with a non-zero mass replacing what would have been the $(N + 1)$st pulley. Then take the limit as $N \\to \\infty$. It is not necessary, however, to use this exact definition.)"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Icosahedron of resistors",
+     "problem": "Problem 4\n\nEach edge of an icosahedron is a $1\\ \\Omega$ resistor. Find the effective resistance between two adjacent vertices.\n\n(An icosahedron consists of 20 equilateral triangles. It has 12 vertices and 30 edges, with 5 edges meeting at each vertex.)"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Precessing chain of tops",
+     "problem": "Problem 5\n\nConsider the setup of $N$ identical cylindrically symmetric tops in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1998-1-5-fig1.png\n\nThe bottom one rests on a frictionless table. Each top is connected to the one above it by a free pivot. The inclination angles of the tops are the same. The center of mass of each top is at the midpoint of its symmetry axis.\n\nYou wish to set up a very slow circular precession of the tops, where the CM of each top stays fixed while the ends travel in circles. The angular speed of the top top is $\\omega$. Find the angular speeds of all the other tops as functions of $\\omega$. (You may work in the approximation where these speeds are very large.)"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Swinging mass on a pulley system",
+     "problem": "Problem 6\n\nTwo masses, $A$ and $B$, each have mass $M$ and are attached to the ends of a massless string.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1998-1-6-fig1.png\n\nThe string passes over a set of massless pulleys of negligible size. The masses are at rest at a distance $\\ell$ from the pulleys.\n\nMass $A$ is then given a very small horizontal kick, so that it initially swings back and forth with amplitude $\\epsilon$ (where $\\epsilon \\ll \\ell$).\n\nIt turns out that after a very long time, one of the masses will eventually rise up and hit its pulley.\n\n(a) (3 points) Which mass hits its pulley?\n\n(b) (7 points) What is the speed of mass $B$, right before the hitting of the pulley occurs?\n\n(Throughout this problem, work in the approximation where $\\epsilon \\ll \\ell$.)"
+    }
+   ]
+  },
+  {
+   "year": 1999,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Potential of a charged sphere and cube",
+     "problem": "Problem 1\n\n(a) Consider a solid sphere of uniform charge density. What is the ratio of the electrostatic potential at the surface to that at the center?\n\n(b) Consider a solid cube of uniform charge density. What is the ratio of the electrostatic potential at a corner to that at the center?\n\n(Take the potential to be zero at infinity, as usual.)"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Photograph of a rolling wheel",
+     "problem": "Problem 2\n\nA wheel with spokes rolls on the ground. A stationary camera takes a picture of the wheel. Due to the nonzero exposure time of the camera, the spokes will generally appear blurred. At what location (locations) in the picture does (do) a spoke (the spokes) not appear blurred?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Motorcycle on a circular track",
+     "problem": "Problem 3\n\nA motorcyclist wishes to travel in a circle of radius $R$. The coefficient of static friction between the tires and the (horizontal) ground is constant. The motorcycle starts at rest. What is the minimum distance the motorcycle must travel in order to achieve its maximum allowable speed (that is, the speed above which it must skid out of the circular path)?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Fox chasing a rabbit",
+     "problem": "Problem 4\n\n(a) A fox chases a rabbit. Both run at the same speed $v$. At all times, the fox runs directly toward the instantaneous position of the rabbit, and the rabbit runs at an angle $\\alpha$ relative to the direction directly away from the fox. Their initial separation is $\\ell$.\n\nWhen and where does the fox catch the rabbit (if it does)? If it never does, what is their eventual separation?\n\n(b) Consider the same situation, except now let the rabbit always move in the straight line of its initial direction in part (a).\n\nWhen and where does the fox catch the rabbit (if it does)? If it never does, what is their eventual separation?"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Raindrop falling through a cloud",
+     "problem": "Problem 5\n\nAssume that a cloud consists of tiny water droplets suspended in air (uniformly distributed, and at rest), and consider a raindrop falling through them. After a long time, the raindrop moves with constant acceleration. Find this acceleration.\n\n(Assume that when the raindrop hits a water droplet, the droplet’s water gets added to the raindrop. Also, assume that the raindrop is spherical at all times. Ignore air resistance on the raindrop.)"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Spring winding around a sticky pole",
+     "problem": "Problem 6\n\nA mass $m$ is attached to one end of a spring of zero equilibrium length, the other end of which is fixed. The spring constant is $K$. Initial conditions are set up so that the mass moves around in a circle of radius $L$ on a frictionless horizontal table. (By “zero equilibrium length”, we mean that the equilibrium length is negligible compared to $L$.)\n\nAt a given time, a vertical pole (of radius $a$, with $a \\ll L$) is fixed onto the table next to the center of the circle, as shown. The spring winds around, and the mass eventually hits the pole. Assume that the pole is sticky, so that any part of the spring touching the pole does not slip. How long does it take for the mass to hit the pole?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-1999-1-6-fig1.png\n\n(Work in the approximation where $a \\ll L$.)"
+    }
+   ]
+  },
+  {
+   "year": 2000,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Fastest swinging stick",
+     "problem": "Problem 1\n\nA thin stick with length $L$ (and uniform mass density) is pivoted at a point $P$. The stick is held horizontal and then released. Where should $P$ be located so that the stick swings down and passes through the vertical position in the minimum time?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Charge near a right-angle corner of planes",
+     "problem": "Problem 2\n\n(a) Two conducting infinite half-planes meet at a right angle. A charge $q$ is brought in from rest at infinity, to a position (at rest) a distance $d$ from each plane. What is the work done, $W_{\\mathrm{in}}$, to bring about this change?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2000-1-2-fig1.png\n\n(b) While the charge $q$ is a distance $d$ from each plane, the planes are changed from conducting to insulating (that is, the charges on them are no longer free to move). The charge $q$ is then brought back out to infinity. What is the work done, $W_{\\mathrm{out}}$, to bring about this change?\n\n(c) What is the potential energy of the system of charges on the insulating planes?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Light circling a planet in its atmosphere",
+     "problem": "Problem 3\n\nConsider a planet which is made of matter with the same average density as the earth. Assume that the atmospheric pressure on the planet’s surface is the same as on the earth’s surface. Assume for simplicity that the planet’s atmospheric temperature is independent of height, and that it is equal to the temperature at the surface of the earth. And assume that the composition of the atmosphere on the planet is the same as on the earth.\n\nWhat should the radius of the planet be, so that a light beam can travel in a circle around the planet, just above its surface?\n\nNote: You will need to use the fact that the index of refraction depends on the density of air according to $n(\\rho) = 1 + \\epsilon\\rho$, where $\\epsilon$ is a given constant.\n\nGive your answer in terms of:\n\n$R_E$, the radius of the earth,\n\n$g_E$, the acceleration at the surface of the earth,\n\n$P_E$, the atmospheric pressure at the surface of the earth,\n\n$\\rho_E$, the atmospheric density at the surface of the earth, and\n\n$\\epsilon$."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Ball bouncing through a semicircle of balls",
+     "problem": "Problem 4\n\n$N$ identical balls lie equally spaced in a semicircle, on a frictionless horizontal table, as shown. The total mass of these balls is $M$. Another ball of mass $m$ approaches the semicircle from the left, with the proper initial conditions so that it bounces (elastically) off all $N$ balls and finally leaves the semicircle, heading directly to the left.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2000-1-4-fig1.png\n\n(a) In the limit $N \\to \\infty$ (so the mass of each ball in the semicircle, $M/N$, goes to zero), find the minimum value of $M/m$ which allows the incoming ball to come out heading directly to the left.\n\n(b) In the limiting case found in part (a), find the ratio of $m$’s final speed to initial speed."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Ball rolling on a turntable",
+     "problem": "Problem 5\n\nA turntable rotates with constant angular speed $\\Omega$. A ball rolls on it, without slipping. The ball has uniform mass density, so that its moment of inertia is $I = (2/5)MR^2$.\n\nShow that whatever the (non-slipping) initial conditions are, the ball will move in a circle (as viewed from the inertial lab frame). What is the frequency of this circular motion?"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Rope hanging from a spring with a heap on the floor",
+     "problem": "Problem 6\n\nA rope of mass density $\\sigma$ hangs from a spring with spring-constant $k$. In the equilibrium position, the bottom part of the rope lies in a heap on the floor, and a length $L$ is in the air. The top of the spring is held fixed.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2000-1-6-fig1.png\n\nThe rope is raised by a very small distance $b$ and then released. What is the amplitude of oscillations, as a function of time?\n\n(Assume the following: (1) $L \\gg b$, (2) the rope is very thin, so that the size of the heap on the floor is very small compared to $b$, (3) the length of the rope in the initial heap is larger than $b$, so that some of the rope always remains in contact with the floor, and (4) there is no friction of the rope with itself inside the heap.)"
+    }
+   ]
+  },
+  {
+   "year": 2001,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Ball held still inside an accelerating cylinder",
+     "problem": "Problem 1\n\nA ball (with moment of inertia $I = (2/5)mr^2$) rolls without slipping on the inside of a cylinder of radius $R$. The cylinder spins around its axis (which points horizontally) with angular acceleration $\\alpha$. What should $\\alpha$ be if you wish for the center of the ball to remain motionless at an angle $\\theta$ up from the bottom of the cylinder (see figure)?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2001-1-1-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Light from a point source in a reflecting cone",
+     "problem": "Problem 2\n\nA point source emits light (spherically symmetrically) and is located along the axis of a cone (with vertex angle $\\theta$), at a distance $d$ from the tip. The inside surface of the cone is reflective. A receiver is located inside the cone. The receiver consists of all points inside the cone that are a distance $r$ from the tip. (See the figure below for a two-dimensional slice of the setup.) What fraction of the light emitted by the source hits the receiver?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2001-1-2-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Block kicked sideways on an inclined plane",
+     "problem": "Problem 3\n\nA block is placed on a plane inclined at angle $\\theta$. The coefficient of friction between the block and plane is $\\mu = \\tan\\theta$. The block is given a kick so that it initially moves with speed $V$ horizontally (i.e., in the direction perpendicular to the direction pointing straight down the plane; see the figure below). What is the speed of the block after a very long time?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2001-1-3-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Efficiency of a triangular cycle",
+     "problem": "Problem 4\n\nFind the efficiency of the thermodynamic process shown below. The corners of the triangle are located at the points $(V, 2P)$, $(V, P)$, $(2V, P)$.\n\nNotes: (1) The “efficiency” of a thermodynamic process is defined to be $\\epsilon \\equiv (Q_{\\mathrm{in}} - Q_{\\mathrm{out}})/Q_{\\mathrm{in}}$, where $Q_{\\mathrm{in}}$ and $Q_{\\mathrm{out}}$ are the quantities of heat added and removed from the system, respectively, (2) the gas is assumed to be an ideal gas, the internal energy of which is $\\frac{3}{2}nkT$.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2001-1-4-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Ant on a stretching rubber band",
+     "problem": "Problem 5\n\nA rubber band with initial length $L$ has one end tied to a wall. At $t = 0$, the other end is pulled away from the wall at speed $V$. (Assume the rubber band stretches uniformly.) At the same time, an ant located at the end not attached to the wall begins to crawl toward the wall, with a speed of $u$ relative to the band. Will the ant reach the wall? If so, how much time will it take?"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Sum of effective resistances in a network",
+     "problem": "Problem 6\n\n$N$ points in space are connected by a collection of $1\\ \\Omega$ resistors. The network of resistors is arbitrary, except for the fact that it is “connected” (that is, it is possible to travel between any two points via an unbroken chain of resistors). The number of resistors emanating from any point can be any number from 1 to $N - 1$.\n\nConsider two points that are connected by a $1\\ \\Omega$ resistor. The network produces an effective resistance between these two points. What is the sum of the effective resistances across all the $1\\ \\Omega$ resistors in the network?\n\nNote: You will receive 2 points for stating the correct answer (which must be supported by a few simple examples), and then 8 points for proving the general result."
+    }
+   ]
+  },
+  {
+   "year": 2002,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Heated water in connected trapezoidal containers",
+     "problem": "Problem 1\n\nTwo trapezoidal containers, connected by a tube as shown, hold water.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2002-1-1-fig1.png\n\n(a) If the water in container $A$ is heated (causing it to expand), will water flow through the tube? If so, in which direction?\n\n(b) If the water in container $B$ is heated (causing it to expand), will water flow through the tube? If so, in which direction?\n\n(Assume that the containers do not expand when heated.)"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Mass pulled along a circle by a string around a pole",
+     "problem": "Problem 2\n\nA mass, which is free to move on a horizontal frictionless plane, is attached to one end of a massless string which wraps partially around a frictionless vertical pole of radius $r$, as shown on Fig. 2 (top view). You hold on to the other end of the string. At $t = 0$, the mass has speed $v_0$ in the tangential direction along the dotted circle of radius $R$ shown.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2002-1-2-fig1.png\n\nYour task is to pull on the string so that the mass keeps moving along the dotted circle. You are required to do this in such a way that the string remains in contact with the pole at all times.\n\nWhat is the the speed of the mass as a function of time? Explain what happens in this system as time goes by. (Ignore any relativistic effects.)"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Longest path of a thrown brick",
+     "problem": "Problem 3\n\nA brick is thrown (from ground level) at an angle $\\theta$ with respect to the (horizontal) ground. Assume that the long face of the brick remains parallel to the ground at all times, and that there is no deformation in the ground or the brick when the brick hits the ground.\n\nIf the coefficient of friction between the brick and the ground is $\\mu$, what should $\\theta$ be so that the brick travels the maximum total horizontal distance before finally coming to rest?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Creeping metal sheet on a roof",
+     "problem": "Problem 4\n\nA sheet of metal lies on a roof which is inclined at an angle $\\theta$. The coefficient of kinetic friction between the sheet and roof is $\\mu$ (where $\\mu > \\tan\\theta$).\n\nDuring the warmth of daytime, the sheet will expand slightly. And then during the nighttime it will contract. Let the coefficient of thermal expansion of the sheet be $\\alpha$, and let the difference in temperature between day and night be $\\Delta T$. Let the length of the sheet (from its upper edge to lower edge) be $\\ell$.\n\nHow far down the roof will the sheet move in one year if $\\theta = 30^\\circ$, $\\mu = 1$, $\\ell = 1\\ \\mathrm{m}$, $\\Delta T = 10^\\circ\\mathrm{C}$, and $\\alpha = 17 \\cdot 10^{-6}\\ (\\mathrm{C}^\\circ)^{-1}$ (the $\\alpha$ for copper)? Assume uniform contact with the roof.\n\n(Note: the change in length due to thermal expansion is $\\Delta L = \\alpha L \\Delta T$.)"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Damping of a charge moving near a metal plate",
+     "problem": "Problem 5\n\nA charged object generally induces an image charge when placed near a metallic plate. If the object moves, currents in the metal will lead to damping of its motion. Consider the following model for the dissipation: The image charge’s motion lags by time $\\tau$ behind the object’s motion.\n\n(a) What applied force is necessary to sustain the motion of an object with charge $q$ moving with constant velocity $\\mathbf{v}$ parallel to an infinite metal plate, characterized by the time lag $\\tau$? Let the distance from the plate be $r$.\n\n(b) Find the leading contribution (for small $v$ and $\\tau$) to the force calculated in part (a) in the direction of $\\mathbf{v}$. What is the damping coefficient $\\gamma$ (which is defined by $\\mathbf{F} = -\\gamma\\mathbf{v}$)?\n\n(c) What is the damping coefficient for motion perpendicular to the plate?"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Ball winding around a thin pole",
+     "problem": "Problem 6\n\nA small ball is attached to a massless string of length $L$, the other end of which is attached to a very thin vertical pole. The ball is thrown so that it initially travels in a horizontal circle, with the string making an angle $\\theta_0$ with the vertical.\n\nAs time goes on, the string will wrap itself around the pole. Assume that (1) the pole is thin enough so that the length of string in the air decreases very slowly, so that the ball’s motion may always be approximated as a horizontal circle, and (2) the pole has enough friction so that the string does not slide on the pole, once it touches it.\n\nFind the difference in height between the point where the string is attached to the pole and the point where the ball eventually hits the pole.\n\nAlso, find the ratio of the ball’s final speed (right before it hits the pole) to its initial speed."
+    }
+   ]
+  },
+  {
+   "year": 2003,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Falling rope attached to a support",
+     "problem": "Problem 1\n\nA rope with mass $M$ and length $L$ is held in the position shown below, with one end attached to a support. (Assume that only a negligible length of the rope starts out below the support.) The rope is released. Find the force that the support applies to the rope, as a function of time.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2003-1-1-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Mass unwinding from a thin pole",
+     "problem": "Problem 2\n\nA mass is connected to one end of a massless string, the other end of which is connected to a very thin frictionless vertical pole. The string is initially wound completely around the pole (in a very large number of little horizontal circles), with the mass touching the pole. The mass is released, and the string gradually unwinds. What angle does the string make with the pole at the moment it becomes completely unwound?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Infinite nested-square resistor circuit",
+     "problem": "Problem 3\n\nConsider building the following resistor circuit. Start with a square of side length $L$. Connect the centers of each side to form another square. Connect the centers of each side of this square to form yet another square, and so on, to infinity. What is the resistance between two opposite corners of the original square? (Assume that all the wires in the circuit have the same cross-section and resistivity.) Give your answer in terms of the resistance, $R$, of a length $L$ of the wire.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2003-1-3-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Charged particle with friction and a magnetic field",
+     "problem": "Problem 4\n\nA charged particle travels into a region in which there is a friction force proportional to the particle’s velocity. It travels $10\\ \\mathrm{cm}$ from the point of entry into the region before coming to rest. If a magnetic field of unknown strength is turned on in the region, the particle instead moves along a spiral and comes to rest $6\\ \\mathrm{cm}$ from the point of entry. (This $6\\ \\mathrm{cm}$ is the magnitude of the net displacement, that is, the straight-line distance.) How far from the point of entry will the particle come to rest if the magnetic field is doubled?"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Rubber ball bouncing down an inclined plane",
+     "problem": "Problem 5\n\nConsider a ball (with moment of inertia $I = (2/5)MR^2$) which bounces elastically off a surface. Assume that the ball’s speed in the direction perpendicular to the surface is the same before and after a bounce. Also, assume that the ball is made of a type of rubber which allows it to not slip on the surface (which has friction) during the bounce. (This implies that the angular and linear motions may affect each other.)\n\nThe ball is projected from the surface of a plane which is inclined at angle $\\theta$. The initial velocity of the ball is perpendicular to the plane and has magnitude $V$. The initial angular velocity is zero. Find the component of the ball’s velocity along the plane, immediately after the $n$th bounce."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Ball rolling inside a cone",
+     "problem": "Problem 6\n\nA ball (with moment of inertia $I = (2/5)MR^2$) rolls without slipping on the inside surface of a fixed cone, whose tip points downward. The half-angle at the vertex of the cone is $\\theta$. Initial conditions have been set up so that the ball travels around the cone in a horizontal circle of radius $\\ell$, with the contact points (the points on the ball that touch the cone) tracing out a given circle (not necessarily a great circle) on the ball.\n\nWhat should the radius of the circle of these contact points be, if you want the sphere to travel around the cone as fast as possible? (You may work in the approximation where $R$ is much less than $\\ell$. Also, assume that the coefficient of friction between the ball and the cone is arbitrarily large.)"
+    }
+   ]
+  },
+  {
+   "year": 2004,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "BAUPC",
+     "title": "Sled in falling snow; swinging arms on a step",
+     "problem": "Problem 1\n\n(a) (5 points) A sled on which you are riding is given an initial push and slides across frictionless ice. Snow is falling vertically (in the frame of the ice) on the sled. Assume that the sled travels in tracks which constrain it to move in a straight line. Which of the following three strategies causes the sled to move the fastest? The slowest? Explain your reasoning.\n\ni. You sweep the snow off the sled so that it leaves the sled in the direction perpendicular to the sled’s tracks, as seen by you in the frame of the sled.\n\nii. You sweep the snow off the sled so that it leaves the sled in the direction perpendicular to the sled’s tracks, as seen by someone in the frame of the ice.\n\niii. You do nothing.\n\n(b) (5 points) You are standing on the edge of a step on some stairs, facing up the stairs. You feel yourself starting to fall backwards, so you start swinging your arms around in vertical circles, like a windmill. This is what people tend to do in such a situation, but does it actually help you not to fall, or does it simply make you look silly? Explain your reasoning."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "BAUPC",
+     "title": "Rope on two inclined platforms",
+     "problem": "Problem 2\n\nA rope rests on two platforms which are both inclined at an angle $\\theta$ (which you are free to pick), as shown. The rope has uniform mass density, and its coefficient of friction with the platforms is 1. The system has left-right symmetry. What is the largest possible fraction of the rope that does not touch the platforms? What angle $\\theta$ allows this maximum value?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2004-1-2-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "BAUPC",
+     "title": "Radiation detected by a square plate",
+     "problem": "Problem 3\n\nA flat square plate with side length $d$ serves as a detector for the radiation emitted by a particle. The particle emits the radiation uniformly in all directions. Consider the line, $L$, joining points $A$ and $C$, as shown. $C$ is one corner of the square, and $A$ is the point directly above the opposite corner, a distance $d$ above the square.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2004-1-3-fig1.png\n\nWhat fraction of the total radiation emitted by the particle is detected by the detector if the particle is placed on the line $L$:\n\n(a) at point $A$,\n\n(b) at point $B$ (halfway between $A$ and $C$),\n\n(c) at a point infinitesimally close to point $C$."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "BAUPC",
+     "title": "Tetrahedron RLC circuit",
+     "problem": "Problem 4\n\nThe edges of a tetrahedron form an RLC circuit as shown. Two opposite edges are resistors $R$, two opposite edges are capacitors $C$, and two opposite edges are inductors $L$. An alternating voltage with amplitude $V_0$ is connected to the circuit at the ends of one of the resistors. If the frequency takes the form $\\omega = 1/\\sqrt{LC}$, and if additionally $R = \\sqrt{L/C}$, find the amplitude of the total current through the circuit.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2004-1-4-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "BAUPC",
+     "title": "Particle sliding off a movable hemisphere",
+     "problem": "Problem 5\n\nA point particle of mass $m$ sits at rest on top of a frictionless hemisphere of mass $M$, which rests on a frictionless table, as shown. The particle is given a tiny kick and slides down the hemisphere. At what angle $\\theta$ (measured from the top of the hemisphere) does the particle lose contact with the hemisphere?\n\nIn answering this question for $m \\neq M$, it is sufficient for you to produce an equation (please simplify) that $\\theta$ must satisfy. However, for the special case of $m = M$, your equation can be solved without too much difficulty; find the angle in this case.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2004-1-5-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "BAUPC",
+     "title": "Infinite stack of cylinders and planks",
+     "problem": "Problem 6\n\nConsider the infinitely tall system of identical massive cylinders and massless planks shown below. The moment of inertia of the cylinders is $I = MR^2/2$. There are two cylinders at each level, and the number of levels is infinite. The cylinders do not slip with respect to the planks, but the bottom plank is free to slide on a table. If you pull on the bottom plank so that it accelerates horizontally with acceleration $a$, what is the horizontal acceleration of the bottom row of cylinders?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/baupc-2004-1-6-fig1.png"
+    }
+   ]
+  }
+ ]
+}

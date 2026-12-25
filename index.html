@@ -112,6 +112,7 @@
     --nlphys: #1f6f50; --nlphys-ink: #134a35; --nlphys-tint: #e3f2ec;
     --tasc: #2f6f8f; --tasc-ink: #1f4a60; --tasc-tint: #e6f0f5;
     --sphl: #0f6c8f; --sphl-ink: #0a4a62; --sphl-tint: #e2f0f6;
+    --portugal: #0b6b45; --portugal-ink: #07432b; --portugal-tint: #e4f4ec;
     --argentina: #3a7fb5; --argentina-ink: #1f4f78; --argentina-tint: #e6f2fb;
     --baupc: #a31f34; --baupc-ink: #6d1322; --baupc-tint: #fbe8eb;
     --ortvay: #8a3a2e; --ortvay-ink: #5e241b; --ortvay-tint: #f8e9e6;
@@ -391,6 +392,7 @@
 .f-nlphys { --f: var(--nlphys); --f-ink: var(--nlphys-ink); --f-tint: var(--nlphys-tint); }
 .f-tasc { --f: var(--tasc); --f-ink: var(--tasc-ink); --f-tint: var(--tasc-tint); }
 .f-sphl { --f: var(--sphl); --f-ink: var(--sphl-ink); --f-tint: var(--sphl-tint); }
+.f-portugal { --f: var(--portugal); --f-ink: var(--portugal-ink); --f-tint: var(--portugal-tint); }
 .f-argentina { --f: var(--argentina); --f-ink: var(--argentina-ink); --f-tint: var(--argentina-tint); }
 .f-baupc { --f: var(--baupc); --f-ink: var(--baupc-ink); --f-tint: var(--baupc-tint); }
 .f-ortvay { --f: var(--ortvay); --f-ink: var(--ortvay-ink); --f-tint: var(--ortvay-tint); }
@@ -1095,7 +1097,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://archimedes.eisatopon.gr/#dataset",
    "name": "Archimedes – World Physics Olympiads Bank",
-   "description": "Archimedes – World Physics Olympiads Bank: 17,945 problem statements of physics olympiads and related competitions (58 collections: APhO, Argentina, Australia, Australia – QCAA Physics, Australia – TASC Physics, BAUPC, Belarus, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, BPO, Canada, Canada – Newfoundland Physics 3204, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, FYKOS, Germany, Greece, Greece – Panhellenic Exams, Hong Kong – HKPhO, IJSO – Physics, India, India – JEE Advanced, India – JEE Main, India – NSEJS, India – NSEP, IPhO, IYPT, IZhO, Japan, Kazakhstan, Mexico – UNAM OUC, NBPhO, Netherlands, Norway, Náboj, OIbF, OPhO, Ortvay, Physics Brawl Online, Physics Cup, PLANCKS, Poland, RMPh, Romania, Russia, Russia – Moscow Olympiad, Singapore – SPhL, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2027, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
+   "description": "Archimedes – World Physics Olympiads Bank: 18,016 problem statements of physics olympiads and related competitions (59 collections: APhO, Argentina, Australia, Australia – QCAA Physics, Australia – TASC Physics, BAUPC, Belarus, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, BPO, Canada, Canada – Newfoundland Physics 3204, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, FYKOS, Germany, Greece, Greece – Panhellenic Exams, Hong Kong – HKPhO, IJSO – Physics, India, India – JEE Advanced, India – JEE Main, India – NSEJS, India – NSEP, IPhO, IYPT, IZhO, Japan, Kazakhstan, Mexico – UNAM OUC, NBPhO, Netherlands, Norway, Náboj, OIbF, OPhO, Ortvay, Physics Brawl Online, Physics Cup, PLANCKS, Poland, Portugal, RMPh, Romania, Russia, Russia – Moscow Olympiad, Singapore – SPhL, Slovakia, Switzerland, UK – Oxford PAT, USAPhO), 1952–2027, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
    "url": "https://archimedes.eisatopon.gr/",
    "keywords": [
     "physics",
@@ -1150,6 +1152,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
     "Physics Cup",
     "PLANCKS",
     "Poland",
+    "Portugal",
     "RMPh",
     "Romania",
     "Russia",
@@ -1436,6 +1439,10 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "url": "https://www.kgof.edu.pl/?p=baza_zadan",
+     "verification": "unverified"
+    },
+    {
+     "url": "https://olimpiadas.spf.pt/nacionais/nacionais.shtml",
      "verification": "unverified"
     },
     {
@@ -1788,6 +1795,12 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "@type": "DataDownload",
+     "name": "Portugal",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://archimedes.eisatopon.gr/Portugal-national-problems.json"
+    },
+    {
+     "@type": "DataDownload",
      "name": "RMPh",
      "encodingFormat": "application/json",
      "contentUrl": "https://archimedes.eisatopon.gr/RMPh-theory-problems.json"
@@ -2082,15 +2095,16 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20261225-x-argentina2';
+const DATA_VERSION = '20261225-y-portugal1';
 const FIRST = 1967, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', unamouc: 'americas', brawl: 'world', fykos: 'world', hkpho: 'asia', kzfin: 'asia', belarus: 'europe', ijso: 'world', bpo: 'europe', naboj: 'europe', sphl: 'asia', iypt: 'world', plancks: 'world', ortvay: 'europe', baupc: 'americas', argentina: 'americas', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', nsep: 'asia', nsejs: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe', tasc: 'oceania', qcaa: 'oceania', jeemain: 'asia', nlphys: 'americas' };
+const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', unamouc: 'americas', brawl: 'world', fykos: 'world', hkpho: 'asia', kzfin: 'asia', belarus: 'europe', ijso: 'world', bpo: 'europe', naboj: 'europe', sphl: 'asia', iypt: 'world', plancks: 'world', ortvay: 'europe', baupc: 'americas', argentina: 'americas', portugal: 'europe', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', nsep: 'asia', nsejs: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe', tasc: 'oceania', qcaa: 'oceania', jeemain: 'asia', nlphys: 'americas' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-physics:set:v1';  // same origin as the math bank: keep the keys apart
 
 const COUNTRIES = [
+    { key: 'portugal', name: 'Portugal', flag: '🇵🇹', file: 'Portugal-national-problems.json', titled: true, kind: 'years', full: 'Portuguese Physics Olympiad (Olimpíadas de Física), national stage, levels A and B, theory and experiment · problems © Sociedade Portuguesa de Física' },
     { key: 'argentina', name: 'Argentina', flag: '🇦🇷', file: 'Argentina-OAF-problems.json', titled: true, kind: 'years', full: 'Argentine Physics Olympiad (Olimpíada Argentina de Física, OAF), national stage, theory and experiment · problems © OAF' },
     { key: 'baupc', name: 'BAUPC', flag: '🇺🇸', file: 'BAUPC-problems.json', titled: true, kind: 'years', scope: 'undergraduate', full: 'Boston Area Undergraduate Physics Competition (BAUPC) · problems © the authors and organisers' },
     { key: 'ortvay', name: 'Ortvay', flag: '🇭🇺', file: 'Ortvay-problems.json', titled: true, kind: 'years', scope: 'undergraduate', full: 'Rudolf Ortvay Competition in Physics (Eötvös University, Budapest), international contest for university students · problems © the authors and organisers' },
@@ -3312,6 +3326,7 @@ const ORGS = {
     eupho: ['EuPhO', 'the European Physics Olympiad organisers', 'the EuPhO organisers'],
     apho: ['APhO', 'the Asian Physics Olympiad (host organisers)', 'the APhO organisers'],
     nbpho: ['NBPhO', 'the Nordic-Baltic Physics Olympiad (formerly the Estonian-Finnish Olympiad) committee', 'the NBPhO organisers'],
+    portugal: ['Portuguese Physics Olympiad', 'the Sociedade Portuguesa de Física', 'the Sociedade Portuguesa de Física (olimpiadas.spf.pt)'],
     argentina: ['Argentine Physics Olympiad (OAF)', 'the Olimpíada Argentina de Física (OAF, FAMAF, Universidad Nacional de Córdoba)', 'the Olimpíada Argentina de Física (oaf.famaf.unc.edu.ar)'],
     baupc: ['BAUPC', 'the organisers of the Boston Area Undergraduate Physics Competition', 'the authors of the problems and the organisers'],
     ortvay: ['Ortvay Competition', 'the Physics Students’ Association of Eötvös University, the Roland Eötvös Physical Society or the Hungarian Association of Physics Students', 'the authors of the problems and the organisers'],

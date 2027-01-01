@@ -123,6 +123,7 @@
     --houston: #a3282f; --houston-ink: #6b171d; --houston-tint: #fbe8e9;
     --capu: #b3261e; --capu-ink: #74150f; --capu-tint: #fbe9e7;
     --baupc: #a31f34; --baupc-ink: #6d1322; --baupc-tint: #fbe8eb;
+    --spain: #a84e12; --spain-ink: #6f320a; --spain-tint: #fcede2;
     --komal: #9c2f4a; --komal-ink: #671c30; --komal-tint: #fbe9ee;
     --ortvay: #8a3a2e; --ortvay-ink: #5e241b; --ortvay-tint: #f8e9e6;
     --naboj: #0f7a6c; --naboj-ink: #084f46; --naboj-tint: #e0f3f0;
@@ -411,6 +412,7 @@
 .f-houston { --f: var(--houston); --f-ink: var(--houston-ink); --f-tint: var(--houston-tint); }
 .f-capu { --f: var(--capu); --f-ink: var(--capu-ink); --f-tint: var(--capu-tint); }
 .f-baupc { --f: var(--baupc); --f-ink: var(--baupc-ink); --f-tint: var(--baupc-tint); }
+.f-spain { --f: var(--spain); --f-ink: var(--spain-ink); --f-tint: var(--spain-tint); }
 .f-komal { --f: var(--komal); --f-ink: var(--komal-ink); --f-tint: var(--komal-tint); }
 .f-ortvay { --f: var(--ortvay); --f-ink: var(--ortvay-ink); --f-tint: var(--ortvay-tint); }
 .f-naboj { --f: var(--naboj); --f-ink: var(--naboj-ink); --f-tint: var(--naboj-tint); }
@@ -1113,7 +1115,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
    "@type": "Dataset",
    "@id": "https://archimedes.eisatopon.gr/#dataset",
    "name": "Archimedes – World Physics Olympiads Bank",
-   "description": "Archimedes – World Physics Olympiads Bank: 25,518 problem statements of physics olympiads and related competitions (68 collections: APhO, Argentina, Australia, Australia – QCAA Physics, Australia – TASC Physics, BAUPC, Belarus, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, BPO, Bulgaria, Bulgaria – Balkanski, Bulgaria – Spring and Autumn, Canada, Canada – Newfoundland Physics 3204, CAP University Exam, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, FYKOS, Germany, Greece, Greece – Panhellenic Exams, Hong Kong – HKPhO, Hungary – KöMaL, IJSO – Physics, India, India – JEE Advanced, India – JEE Main, India – NSEJS, India – NSEP, IOM (Metropolises), IPhO, IYPT, IZhO, Japan, Kazakhstan, Mexico – UNAM OUC, NBPhO, Netherlands, Norway, Náboj, OIbF, OPhO, Ortvay, Physics Brawl Online, Physics Cup, PLANCKS, Poland, Portugal, RMPh, Romania, Russia, Russia – IPhO Selection, Russia – Moscow Olympiad, Serbia, Singapore – SPhL, Slovakia, Switzerland, UK – Oxford PAT, USA – Houston Contest, USAPhO), 1952–2027, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
+   "description": "Archimedes – World Physics Olympiads Bank: 25,603 problem statements of physics olympiads and related competitions (69 collections: APhO, Argentina, Australia, Australia – QCAA Physics, Australia – TASC Physics, BAUPC, Belarus, BPhO Intermediate Physics Challenge, BPhO Physics Challenge, BPhO Round 1, BPhO Round 2, BPhO Senior Physics Challenge, BPO, Bulgaria, Bulgaria – Balkanski, Bulgaria – Spring and Autumn, Canada, Canada – Newfoundland Physics 3204, CAP University Exam, China, Cyprus – Pancyprian Exams, Czechia, Estonia, EuPhO, F=ma, FYKOS, Germany, Greece, Greece – Panhellenic Exams, Hong Kong – HKPhO, Hungary – KöMaL, IJSO – Physics, India, India – JEE Advanced, India – JEE Main, India – NSEJS, India – NSEP, IOM (Metropolises), IPhO, IYPT, IZhO, Japan, Kazakhstan, Mexico – UNAM OUC, NBPhO, Netherlands, Norway, Náboj, OIbF, OPhO, Ortvay, Physics Brawl Online, Physics Cup, PLANCKS, Poland, Portugal, RMPh, Romania, Russia, Russia – IPhO Selection, Russia – Moscow Olympiad, Serbia, Singapore – SPhL, Slovakia, Spain, Switzerland, UK – Oxford PAT, USA – Houston Contest, USAPhO), 1952–2027, in English with LaTeX, with figures and data tables; papers not written in English are translated, and for several collections the original text is shown too. Statements only: no solutions or answers. The statements are transcribed from the official papers and archives of the organisers (a few from compilations, labelled as such) and checked against them. The problems remain the property of their organisers.",
    "url": "https://archimedes.eisatopon.gr/",
    "keywords": [
     "physics",
@@ -1183,6 +1185,7 @@ dialog p { color: var(--muted); font-size: .92rem; }
     "Serbia",
     "Singapore – SPhL",
     "Slovakia",
+    "Spain",
     "Switzerland",
     "UK – Oxford PAT",
     "USA – Houston Contest",
@@ -1556,6 +1559,14 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "url": "https://nivam.sk/olympiady-a-sutaze/fyzikalna-olympiada/sutazne-ulohy-a-autorske-riesenia/",
+     "verification": "unverified"
+    },
+    {
+     "url": "https://rsef.es/problemas-y-soluciones/",
+     "verification": "unverified"
+    },
+    {
+     "url": "https://rsef.es/olimpiadas/",
      "verification": "unverified"
     },
     {
@@ -1962,6 +1973,12 @@ dialog p { color: var(--muted); font-size: .92rem; }
     },
     {
      "@type": "DataDownload",
+     "name": "Spain",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://archimedes.eisatopon.gr/Spain-OEF-problems.json"
+    },
+    {
+     "@type": "DataDownload",
      "name": "Switzerland",
      "encodingFormat": "application/json",
      "contentUrl": "https://archimedes.eisatopon.gr/Switzerland-SwissPhO-problems.json"
@@ -2227,10 +2244,10 @@ const BASE = './';
 // Figures are linked inside the statements with their published raw URL; a local copy shows its own images/.
 const RAW = 'https://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/';
 // Bump on every data change so browsers never mix old and new files.
-const DATA_VERSION = '20270101-b-komal';
+const DATA_VERSION = '20270101-c-spain';
 const FIRST = 1952, LAST = 2027;
 const REGIONS = [['europe', 'Europe'], ['asia', 'Asia'], ['americas', 'Americas'], ['africa', 'Africa'], ['oceania', 'Oceania'], ['world', 'World'], ['other', 'Other']];
-const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', unamouc: 'americas', brawl: 'world', fykos: 'world', hkpho: 'asia', kzfin: 'asia', belarus: 'europe', ijso: 'world', bpo: 'europe', naboj: 'europe', sphl: 'asia', iypt: 'world', plancks: 'world', ortvay: 'europe', komal: 'europe', baupc: 'americas', houston: 'americas', capu: 'americas', ruteam: 'europe', bulgaria: 'europe', bgsf: 'europe', iom: 'world', balkanski: 'europe', argentina: 'americas', portugal: 'europe', serbia: 'europe', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', nsep: 'asia', nsejs: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe', tasc: 'oceania', qcaa: 'oceania', jeemain: 'asia', nlphys: 'americas' };
+const REGION_OF = { ipho: 'world', eupho: 'europe', nbpho: 'europe', apho: 'asia', usapho: 'americas', fma: 'americas', unamouc: 'americas', brawl: 'world', fykos: 'world', hkpho: 'asia', kzfin: 'asia', belarus: 'europe', ijso: 'world', bpo: 'europe', naboj: 'europe', sphl: 'asia', iypt: 'world', plancks: 'world', ortvay: 'europe', komal: 'europe', spain: 'europe', baupc: 'americas', houston: 'americas', capu: 'americas', ruteam: 'europe', bulgaria: 'europe', bgsf: 'europe', iom: 'world', balkanski: 'europe', argentina: 'americas', portugal: 'europe', serbia: 'europe', bphor1: 'europe', bphospc: 'europe', bphoipc: 'europe', bphopc: 'europe', bphor2: 'europe', greece: 'europe', cap: 'americas', aso: 'oceania', russia: 'europe', moscow: 'europe', inpho: 'asia', nsep: 'asia', nsejs: 'asia', cpho: 'asia', jpho: 'asia', poland: 'europe', nlnno: 'europe', czech: 'europe', oxpat: 'europe', cypan: 'europe', grpan: 'europe', jeep: 'asia', pcup: 'world', izho: 'asia', opho: 'world', skfo: 'europe', roonf: 'europe', oibf: 'americas', germany: 'europe', eefo: 'europe', rmph: 'world', swisspho: 'europe', norway: 'europe', tasc: 'oceania', qcaa: 'oceania', jeemain: 'asia', nlphys: 'americas' };
 const regionOf = key => REGION_OF[key] || 'other';
 const PAGE = 20;
 const STORAGE_KEY = 'eisatopon-physics:set:v1';  // same origin as the math bank: keep the keys apart
@@ -2247,6 +2264,7 @@ const COUNTRIES = [
     { key: 'capu', name: 'CAP University Exam', flag: '🇨🇦', file: 'CAP-University-problems.json', titled: true, kind: 'years', scope: 'undergraduate', full: 'CAP Lloyd G. Elliott University Prize Exam (Canadian Association of Physicists) · problems © CAP' },
     { key: 'houston', groupName: 'USA', sub: 'Houston Contest', name: 'USA – Houston Contest', flag: '🇺🇸', file: 'USA-Houston-Physics-problems.json', kind: 'years', full: 'University of Houston Math Contest, Physics exam (Texas, USA), for high-school students · problems © University of Houston, Department of Mathematics' },
     { key: 'baupc', name: 'BAUPC', flag: '🇺🇸', file: 'BAUPC-problems.json', titled: true, kind: 'years', scope: 'undergraduate', full: 'Boston Area Undergraduate Physics Competition (BAUPC) · problems © the authors and organisers' },
+    { key: 'spain', name: 'Spain', flag: '🇪🇸', file: 'Spain-OEF-problems.json', titled: true, kind: 'years', full: 'Spanish Physics Olympiad (Olimpiada Española de Física, OEF), national phase, theory and experiment · problems © Real Sociedad Española de Física (RSEF)' },
     { key: 'komal', groupName: 'Hungary', sub: 'KöMaL', name: 'Hungary – KöMaL', flag: '🇭🇺', file: 'Hungary-KoMaL-Physics-problems.json', kind: 'years', full: 'KöMaL points contest in Physics, Mathematical and Physical Journal for High Schools (Hungary), nine issues a year · problems © KöMaL, MATFUND Foundation' },
     { key: 'ortvay', name: 'Ortvay', flag: '🇭🇺', file: 'Ortvay-problems.json', titled: true, kind: 'years', scope: 'undergraduate', full: 'Rudolf Ortvay Competition in Physics (Eötvös University, Budapest), international contest for university students · problems © the authors and organisers' },
     { key: 'plancks', name: 'PLANCKS', flag: '🎓', file: 'PLANCKS-problems.json', titled: true, kind: 'years', scope: 'undergraduate', full: 'PLANCKS (IAPS), international final of the theoretical physics competition for undergraduate and master students' },
@@ -3478,6 +3496,7 @@ const ORGS = {
     houston: ['University of Houston Math Contest', 'the University of Houston', 'the University of Houston, Department of Mathematics (mathcontest.uh.edu)'],
     capu: ['CAP University Prize Exam', 'the Canadian Association of Physicists (CAP)', 'the Canadian Association of Physicists (cap.ca)'],
     baupc: ['BAUPC', 'the organisers of the Boston Area Undergraduate Physics Competition', 'the authors of the problems and the organisers'],
+    spain: ['Spanish Physics Olympiad', 'the Real Sociedad Española de Física (RSEF)', 'the Real Sociedad Española de Física (RSEF)'],
     komal: ['KöMaL', 'KöMaL (MATFUND Foundation, Budapest)', 'KöMaL, the MATFUND Foundation (komal.hu)'],
     ortvay: ['Ortvay Competition', 'the Physics Students’ Association of Eötvös University, the Roland Eötvös Physical Society or the Hungarian Association of Physics Students', 'the authors of the problems and the organisers'],
     plancks: ['PLANCKS', 'IAPS (International Association of Physics Students) and the PLANCKS organising committees', 'the PLANCKS organisers'],

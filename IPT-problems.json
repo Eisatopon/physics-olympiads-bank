@@ -1,0 +1,1872 @@
+{
+ "competition": "International Physicists' Tournament (IPT) — the 17 open problems of each tournament, for university students",
+ "years": [
+  {
+   "year": 2012,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Mean Trick in the Shower",
+     "problem": "Problem 1: Mean Trick in the Shower\n\nIt is known that in conditions of collective water supply the temperature of the water flowing on the man in the shower can change, if in the next booth, the valve is being opened or closed. Why does it happen? For how many degrees can one change the temperature of the neighbor's water with such actions?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Water Shield",
+     "problem": "Problem 2: Water Shield\n\nWhen washing dishes one can easily see that if one puts the spoon under the stream, the water will scatter not in the form of droplets but in the form of a thin film of pretty large radius (the faster and the thicker water jet is, the greater is the radius). Describe this phenomenon both qualitatively and quantitatively."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "The Less People the Better",
+     "problem": "Problem 3: The Less People the Better\n\nAs you know, when people are sitting in a small closed room for several hours the air in the room becomes hot and stuffy. Assuming that people just are sitting and talking explore the dependence of the temperature in the room on its size, the temperature on the street, and the number of people in it. How will the situation change if we open the window? How will the humidity outside affect the situation."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Incandescent Data Transfer",
+     "problem": "Problem 4: Incandescent Data Transfer\n\nAchieve a maximum data transfer rate using an incandescent bulb as a transmitter to modulate the optical signal, and a photo sensor as a receiver."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Aerial Man",
+     "problem": "Problem 5: Aerial Man\n\nOne can find a radio with a missing antenna. When one brings a finger close to the aerial plug of such a radio, the reception is often dramatically improved. Aerial of what quality can a man represent without touching the radio antenna? What is the length of a metal spoke that a man can match with in the quality of signal reception?"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Rope Phone",
+     "problem": "Problem 6: Rope Phone\n\nIn the childhood we played with a rope phone. Two cups connected by a rope gave us the opportunity to talk on the distance. What determines the distance and the quality of communication of such a phone? How does the frequency transmission of the sound at the other end of the rope depend on its tension and diameter?"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Cheating Dice",
+     "problem": "Problem 7: Cheating Dice\n\nConsider the possibility of fraud in a casino with the help of the dice with a displaced center of mass or with ferromagnetic marking of faces. Estimate the displacement for center of mass or the magnitude of the magnetic field of the magnet embedded in the table needed to provide double probability of getting the required face in each of the methods."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Dolphin Rings",
+     "problem": "Problem 8: Dolphin Rings\n\nDolphins can create stable vortex rings from air bubbles and play with them under water afterwards. Investigate the stability of this ring, estimate its lifetime. How dolphins manage to disconnect smaller rings from the larger ones? http://www.youtube.com/watch?v=UkmfmosZONc"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Curve Match",
+     "problem": "Problem 9: Curve Match\n\nWhy a horizontal lighted match will be curled up after burning down? However vertical match remains flat. Try to obtain the form of a match burnt at a certain angle."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Soap Cruiser",
+     "problem": "Problem 10: Soap Cruiser\n\nConstruct a toy ship, working on the engine of soap or other surfactant. Estimate the maximum speed that can be achieved in a ship of this type."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Airplane",
+     "problem": "Problem 11: Airplane\n\nYou have a sheet of A4 paper. At what maximum distance can fly an airplane, made from the sheet? How does the distance depend on the density of the paper and the type of airplane? Rules for airplanes making can be found at: http://www.augq07.dsl.pipex.com/paamain/distance.html"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Leaping Halfball",
+     "problem": "Problem 12: Leaping Halfball\n\nTake a tennis ball and cut it into two parts. Turn inside out one of the halves and put it on the table. It will bounce not immediately, but after a few seconds. How one should cut the ball in order to observe this effect? How the altitude and the delay of bouncing depends on the thickness and properties of rubber?"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Hot Shots",
+     "problem": "Problem 13: Hot Shots\n\nFind the speed of the fire wave running along a row of matches with their heads in contact. How will it change when the distance between the heads is increased?"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Candle Overclocking",
+     "problem": "Problem 14: Candle Overclocking\n\nWhen a burning tea candle (low candle in a metal bowl) is boiling one can drip a drop of water in it. This will produce a high fire pillar. How does the height of the pillar depend on the parameters of the problem? Due to which reasons is it restricted?"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Winnie-the-Pooh",
+     "problem": "Problem 15: Winnie-the-Pooh\n\nWhy does the rubber balloon burst produce a lot of scraps? Estimate their amount and examine their size distribution."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Tearing in the Thinnest Points?",
+     "problem": "Problem 16: Tearing in the Thinnest Points?\n\nExperienced anglers say that any knot on the fishing line reduces its strength by several times. Is this true? If so, which knots are the most \"dangerous\" ones? Explore how does the strength of fishing line with a knot depend on the line's diameter with respect to original strength. Explore this phenomenon experimentally and theoretically."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Icy Hedgehog",
+     "problem": "Problem 17: Icy Hedgehog\n\nWhen freezing water in a glass you might see some unusual structure consisting of a set of long channels (see my photo). Explain this phenomenon. What does the average distance between channels depend on?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/ipt-2012-17-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 18,
+     "paper_label": "Open problems",
+     "title": "Precious Cold",
+     "problem": "Problem 18: Precious Cold\n\nThe Snow Queen gave Kai the last task, after which she promised to release him. She often traveled to various countries, some of them were very hot. The only thing that saved the Snow Queen was a thermos of liquid nitrogen. In order to save Kai you should make the best thermos of 0.5 liters volume, that is one in which the nitrogen evaporates as slow as possible. Justify theoretically the choice of your thermos and estimate the time of evaporation.\n\nNote: The Snow Queen gave Kai only 20 Euros for supplies. He also has only 3 hours for its manufacture. Ambient temperature is $20\\ {}^\\circ\\mathrm{C}$, as well as the initial temperature of the thermos (before filling it with nitrogen). The best solution of the bonus problem will be awarded by a special prize from Organizing Committee. Moreover this problem will be the subject of the final captain competition."
+    }
+   ]
+  },
+  {
+   "year": 2013,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "The Tea Is Ready!",
+     "problem": "Problem 1: The Tea Is Ready!\n\nMany tea lovers cool the boiling water by pouring it a thin stream into the teapot. How does the final temperature of the water depend on the height, the water flow and the environmental conditions?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Laser espionage",
+     "problem": "Problem 2: Laser espionage\n\nIt is known that a conversation can be overheard using a laser, pointed on a piece of glass in the room. Suggest design of espionage device that enables to overhear a conversation at the maximal distance. Which factors influence the signal quality at most?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Hexagonal honey",
+     "problem": "Problem 3: Hexagonal honey\n\nIf a small amount of honey is poured out on a plate and then flooded with a layer of cold water a clear hexagonal pattern can sometimes be seen. Explain this phenomenon. Under what conditions this pattern appears and what are the characteristic dimensions of the cells?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Lethal jump",
+     "problem": "Problem 4: Lethal jump\n\nIt is known, that professional stuntmen and traceurs make a roll when they jump from great heights. How does it help to avoid injuries? What is the maximal height one can safely jump on the asphalt from owing rolling technique to perfection? http://www.youtube.com/watch?v=rekmYbFRbK0 – video with David Belle, the founder of Parkour."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Battery Cry",
+     "problem": "Problem 5: Battery Cry\n\nFabricate the AA type battery powered sound source (i.e. continuously converting electric energy, stored in the battery, into sound) which is as loud as possible."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Vibrocar",
+     "problem": "Problem 6: Vibrocar\n\nFix an eccentric vibrator on the top of large cleaning brush. When put on a table with bristles down, the brush will start moving ahead. Study and explain this effect. Research in what way this construction can be optimized for obtaining the maximum possible efficiency."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Spectral Cola",
+     "problem": "Problem 7: Spectral Cola\n\nTake a green laser pointer and a half-full Coca-Cola bottle. If you’ll point the laser beam horizontally into the cola and look through the bottleneck, you’ll see the laser beam propagating on some distance (5-8 cm). The beam will change its color depending on its height: from green near the cola surface to red at a greater depth. What explains this phenomenon? How does the beam spectrum depend on the cola layer thickness?"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Frozen waves",
+     "problem": "Problem 8: Frozen waves\n\nFrozen wave crests and splashes can be seen on a solder drop fallen from the soldering iron a smooth surface. What parameters of the solder alloy can be retrieved from the analysis of these structures? Investigate both theoretically and experimentally."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Drop on water",
+     "problem": "Problem 9: Drop on water\n\nA container filled with water was set up on a vibrating table so that quasi-stationary waves were formed on the water surface. Under what conditions drops of water that fall on the surface will move in between the waves? Explain this effect qualitatively and evaluate the lifetime of such drops. What does it depend upon?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Water mercury",
+     "problem": "Problem 10: Water mercury\n\nA drop of water covered with fine powder, which is obtained by burning the keyboard’s rubber, behaves in an interesting way: it doesn’t stick to hands and rolls like mercury. Explain this phenomenon. What is the effective surface tension coefficient of the obtained liquid? http://www.youtube.com/watch?v=PSiSHhw99Tw&feature=related"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Anomalous Winter",
+     "problem": "Problem 11: Anomalous Winter\n\nOn the roofs of houses icicles can be formed at a certain angle to the vertical (sometimes significant, see photo). Explain this phenomenon. On what parameters does the icicles’ inclination depend?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/ipt-2013-11-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Unipolar motor",
+     "problem": "Problem 12: Unipolar motor\n\nUnipolar motor can be easily made at home: http://www.youtube.com/watch?v=EkU_JmtH3PU. What is its maximal speed of rotation? What maximal energy conversion efficiency can be achieved, what factors does it depend upon?"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Free energy from under high-voltage transmission line",
+     "problem": "Problem 13: Free energy from under high-voltage transmission line\n\nA fluorescent (mercury-vapor) lamp is placed under a high-voltage power line. The lamp shines. Explain this phenomenon qualitatively and describe it quantitatively. Estimate light power emitted by the lamp depending on the lamp’s parameters, the power line’s characteristics and their relative position."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Fridge-Distiller",
+     "problem": "Problem 14: Fridge-Distiller\n\nWhen freezing water the quantity of salt it contains decreases. What is the minimum quantity of salt one may obtain by freezing the water once? May this be a method to desalinate the sea water?"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Sand Castle",
+     "problem": "Problem 15: Sand Castle\n\nEstimate the strength of wet sand. What is the maximum height of a \"sand castle\" that can be built on a given base area?"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Conductance quantum",
+     "problem": "Problem 16: Conductance quantum\n\nFew people know that conductance quantization can be observed in a simple electro-mechanical relay at room temperature. Obtain the experimental value of conductivity quantum. How close can it be to the theoretical value at room temperature? The possible scheme of the experimental assembly is shown in the figure.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/ipt-2013-16-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Spirit of Africa",
+     "problem": "Problem 17: Spirit of Africa\n\nMany native tribes (as well as Japanese ninjas and some others) use blowguns to shoot poisoned needles in war or for hunting. Suggest the optimal construction for achieving maximal shooting range and estimate the shooting range (the air pressure is created by human lungs)?"
+    }
+   ]
+  },
+  {
+   "year": 2014,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Tagged along",
+     "problem": "Problem 1: Tagged along\n\nIt is well known that in the race cyclists often break up into groups of two or three and tag along with each other in order to minimize air resistance. How much do they benefit from this strategy? Is it useful to marathon runners?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "High-voltage clock",
+     "problem": "Problem 2: High-voltage clock\n\nIn the so-called Jacob's Ladder experiment a spark goes up between two V-shaped electrodes, fades out at the top and burns up again in the bottom http://www.youtube.com/results?search_query=jacob%27s+ladder+spark. Evaluate the period of this process given different parameters of the experimental setup. What error will a chronometer have if based on such a device as frequency standard? Be very careful when working with high voltage!"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Air Pocket",
+     "problem": "Problem 3: Air Pocket\n\nA stable volume of air can appear near the tap end. That volume increases with time until some moment. After this moment it abruptly decreases. This situation repeats periodically. Explain the phenomenon and find the conditions for it to occur. Find out how the speed of pocket growth and period of oscillations depend on jet parameters."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "PowerBall",
+     "problem": "Problem 4: PowerBall\n\nWhat is the maximum frequency at which a person can spin a PowerBall? In what way must one rotate the PowerBall so that the energy transfer is the most efficient?"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Irreversibility",
+     "problem": "Problem 5: Irreversibility\n\nThere is a famous experiment where a viscous liquid is placed between the walls of two coaxial cylinders. A drop of ink that is dropped into the viscous liquid can visually be spread apart and gathered back in a drop. Is it possible to carry out this experiment using water between the two cylinders instead and what parameters of the setup should be used? http://youtu.be/_dbnH-BBSNo"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Dry Ball",
+     "problem": "Problem 6: Dry Ball\n\nA ping-pong ball placed over a hair dryer can float in the air, even when the air stream is inclined. What is the biggest angle for which the ball can be in equilibrium? http://www.youtube.com/watch?v=WWHXTumy4RQ"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Dangerous flash",
+     "problem": "Problem 7: Dangerous flash\n\nIn many museums it is prohibited to take photos with a flash. Explain the mechanisms by which a flash can destroy materials. How many flashes does it take to spoil a) medieval icon, b) metal armor, c) papyrus from ancient Egypt? How does the effect depend on flash power?"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Rubber band ball",
+     "problem": "Problem 8: Rubber band ball\n\nHow does the “bounciness” of a rubber band ball vary with its size? i.e. for a rubber band ball dropped from a height of 1m, how many rubber bands maximizes the rebound height? The ball must be composed entirely of rubber bands."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "The incantation of levitation",
+     "problem": "Problem 9: The incantation of levitation\n\nIt is possible to levitate small objects using standing waves of sound: http://www.youtube.com/watch?v=G9SlyXhNoZ4 . How does the maximum particle size that can be levitated depend on the properties of the sound wave?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "The water rocket",
+     "problem": "Problem 10: The water rocket\n\nWater rockets are easily made using a simple plastic bottle: some water is poured in the bottle, the bottle is pumped to big pressure, the water starts pouring out of the bottle and the rocket flies up. What is the maximum height for a rocket with one PET bottle as the engine? (http://www.youtube.com/user/gk123434534)"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "The burning arrow",
+     "problem": "Problem 11: The burning arrow\n\nWhat is the maximal speed for a burning arrow not to die out during the flight? At what speed should one run with the burning candle in hands without wind to blow it out?"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "The sound energy",
+     "problem": "Problem 12: The sound energy\n\nIs it possible to use city noises as an energy source? Make a setup to gather the biggest amount of energy from the sound of a train passing nearby."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Gears of chaos",
+     "problem": "Problem 13: Gears of chaos\n\nPropose a simple clockwork mechanism that demonstrates chaotic dynamics with oscillations close to “white noise”. Develop the theory of that mechanism's motion and study it experimentally."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Priceless vitrages",
+     "problem": "Problem 14: Priceless vitrages\n\nThe vitrages (stained glass windows) in churches are often colored by the colloidal solution of gold particles. What size and form should these particles be in order to obtain the bright red color of a vitrage at minimum cost (minimal gold expenses)?"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Wireless energy transmission",
+     "problem": "Problem 15: Wireless energy transmission\n\nMake a setup to wirelessly transfer the maximum amount of power possible from a normal AA type battery. The energy transmission should be continuous and there should be at least one meter of air between the energy transmitter and receiver. The transmitter and receiver size should not exceed 20x20x20 cm."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Chelyabinsk meteor",
+     "problem": "Problem 16: Chelyabinsk meteor\n\nEstimate the mass needed by a meteor on entering the Earth’s atmosphere in order to break the glass in windows at a distance of one kilometer from the point of impact."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "The hospitable scientist",
+     "problem": "Problem 17: The hospitable scientist\n\nSome guests of Sir Isaac Newton once complained that the gate to his garden was hard to open and suggested he replace it with a better one. Newton responded, “I don’t know if a better one is possible. You see that gate is a pump. Every person who comes in draws at least a gallon of water from my well to my water tank!”. Propose a schematic diagram of such a gate, that delivers water from a well at 10m depth to the surface with the maximum efficiency. Is it likely that a guest could lift a gallon of water easily?"
+    }
+   ]
+  },
+  {
+   "year": 2015,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Thermal clock",
+     "problem": "Problem 1: Thermal clock\n\nConstruct the most precise clock that uses a periodic change of temperature of one of its components as a timer. It should use a continuous heat supply and the working substance may be air or water in any form. The device should not have any moving parts (such as pistons or gears)."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Vortex cannon",
+     "problem": "Problem 2: Vortex cannon\n\nVortex cannons can be easily constructed to create smoke/air rings: http://www.youtube.com/watch?v=4b2SV3ASUxY What factors influence the range of the rings? How can this range be maximized?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Wet rocks",
+     "problem": "Problem 3: Wet rocks\n\nIt’s well known that many materials (asphalt, cloth, etc.) change their color on wetting. Describe the processes that lead to such a spectrum change for reflected (or transmitted) light. What properties of the material/liquid influence the process and how?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Tuning fork connection",
+     "problem": "Problem 4: Tuning fork connection\n\nDevelop a setup for data transmission that uses tuning forks as the transmitter and receiver. The tuning forks should be 440 Hz and may include a resonator and small features to change the frequency. How does the maximum data transmission rate depend on the distance between the forks?"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Ping-Pong-Panda",
+     "problem": "Problem 5: Ping-Pong-Panda\n\nSometimes Ping-Pong players “chop” the ball in such a way that it changes direction after hitting the table. Estimate the maximum angle of deviation from the ball’s initial direction (i.e. a plane formed by the normal vector of the table and the velocity of the ball before bouncing) and determine what parameters it depends on. How will the answer change for a super ball? http://youtu.be/ppT6wbep7AM"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "“Superconductivity”",
+     "problem": "Problem 6: “Superconductivity”\n\nThere exists a phenomenon where neodymium magnets levitate a round graphite plate at room temperature. Explain the effect. Propose a setup with minimal mass that will stably levitate a 1 g graphite plate. http://youtu.be/K9lpykPcdS0"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Entropiemeter",
+     "problem": "Problem 7: Entropiemeter\n\nPropose a setup to directly measure the entropy (or its linear function with coefficients that do not depend on system state) of a system containing a small volume of a) gas (air), b) liquid (water), c) a solid body with a lattice (iron). The setup should work in conditions not extreme for humans."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Jalousies",
+     "problem": "Problem 8: Jalousies\n\nA strong air flow passing though jalousies make them oscillate and produce a specific sound (it’s most often seen in horizontal models). Describe this phenomenon and explain the dependence of the oscillation characteristics on the setup parameters. Obtain the threshold (conditions) at which the oscillations start."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Reactive balloon",
+     "problem": "Problem 9: Reactive balloon\n\nAn untied balloon, if released, flies along a complicated spiral trajectory. Why does the balloon spin? What does the spiral period depend upon?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "“Vegetable cell”",
+     "problem": "Problem 10: “Vegetable cell”\n\nSome fruits and vegetables can be used as natural souce of electricity. Is it possible to use this property to determine the vegetable ‘readiness’ when being cooked (boiled/fried)?"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Lifter",
+     "problem": "Problem 11: Lifter\n\nConstruct the most powerful Lifter possible with the surface area below $0.1\\ \\mathrm{m^2}$. http://jnaudin.free.fr/lifters/howto.htm"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "The angry salt",
+     "problem": "Problem 12: The angry salt\n\nWhen sea salt is heated in frying pan it begins hissing and jumping. Explain this phenomenon. Find the relationship between the distribution of salt grains and the jumping height."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Trampoline dad",
+     "problem": "Problem 13: Trampoline dad\n\nWhen two people bounce on a trampoline it is possible for them to time their bounces such that most of the energy is transferred to only one person. Determine what influences the maximum bounce height of a person under these circumstances."
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Earth charge",
+     "problem": "Problem 14: Earth charge\n\nMeasure the electric charge of the Earth. Explain your experimental procedure in detail, prove its correctness and estimate its error. Ideal solution - measure the charge using several different approaches, calculate it and show that results coincide. Does your measured charge depend on time? If yes - how?"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Curly ribbon",
+     "problem": "Problem 15: Curly ribbon\n\nWhy do ribbons curl after being scored with a blade? What is the typical size of the curl? How do the ribbons parameters influence the effect?"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Prince Rupert’s drop",
+     "problem": "Problem 16: Prince Rupert’s drop\n\nPrince Rupert’s drops are objects obtained by dropping hot glass into water. They can be destroyed by breaking off a piece of the thin tail. The destruction process moves from the tail to the opposite side with some speed. Calculate this speed and investigate how the speed depends on the environmental conditions during the drop formation and the properties of the glass. Be careful carrying out the experiments for this problem!"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Beer battle",
+     "problem": "Problem 17: Beer battle\n\nIf you tap a beer bottle with the bottom of another one, the beer will spill out like a geyser. Explain this phenomenon and estimate the amount of liquid that can be removed from the bottle via this method. What are the important parameters for this effect to occur?"
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Popsicle stick cobra",
+     "problem": "Problem 1: Popsicle stick cobra\n\nWhat and how do the speed and height of the wave travelling in a popsicle stick bomb depend on? (video on IPT website)"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "The torque",
+     "problem": "Problem 2: The torque\n\nWhy do screws loosen when they are vibrated? Under what conditions is it possible to use vibration to loosen them? Can the screws be made to tighten using vibrations?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Cooling Jug",
+     "problem": "Problem 3: Cooling Jug\n\nIn the old days, a clay pot cooler (also called a zeer or pot-in-pot cooler) was often used for keeping foodstuffs fresh in very hot and dry areas. Water was used to cool the inner pot as it flowed through a porous surface (such as sand) and subsequently evaporated. What is the minimum temperature that can be achieved using such a device and what does this minimum temperature depend upon? Explain what determines the rate of cooling?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Ferromagnetic sea",
+     "problem": "Problem 4: Ferromagnetic sea\n\nDesign a ship which is able to move around on an ocean of a ferromagnetic fluid (ferrofluid) using variable and/or permanent magnets as part of the propulsion system. What is the maximum speed that can be reached by such a ship? In developing your design, you should base the principle of the ship movement on the interaction between the fluid and the field associated with the magnets."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Cracks on the glass",
+     "problem": "Problem 5: Cracks on the glass\n\nWhen a piece of glass is struck with a hammer, it may not break, but can crack instead. How does the density of the cracks depend on the distance from the point of impact? How does the crack density distribution depend on the impact force and on the parameters associated with the glass plate?"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "The “silencer”",
+     "problem": "Problem 6: The “silencer”\n\nNobody likes neighbours who love listening to loud music! Propose a design for an electromagnetic cannon that is easy to make at home and which will generate electromagnetic disturbances strong enough to disrupt a neighbour’s sound system. Propose your own criterion for the minimum level of noise required assuming that your main goal is to make your neighbor to stop listening to the music. Explain how the answer will change for a PC with an acoustic system. You should assume that the sound system is 5 metres away from you in a neighbouring room and that there is a 0.5 m ferroconcrete wall separating the two rooms. Note that your setup should not be able to injure the neighbour or his family and pets."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Greenhouse effect",
+     "problem": "Problem 7: Greenhouse effect\n\nGreenhouses are used to encourage vegetable growth and to increase the temperature using nothing but solar energy. What is the highest temperature that can be reached in a $1\\ \\mathrm{m^2}$ greenhouse?"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Drop-jumping-jack",
+     "problem": "Problem 8: Drop-jumping-jack\n\nBuild an apparatus that is capable of throwing a water drop on to a still water surface at a controlled angle of incidence. Explain the physics of how the drop can be made to bounce and optimize your design so that the drop bounces on the surface the maximum number of times. How does the average number of bounces depend on the incident angle, velocity and size of the drop? Will your results change qualitatively if you used honey instead of water?"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Sultry day",
+     "problem": "Problem 9: Sultry day\n\nIf you look along a heated surface the image often appears hazy because of density fluctuations in the heated air above the surface. Can one determine the temperature of the surface using this effect? What is the precision of such a measurement?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Water bomb",
+     "problem": "Problem 10: Water bomb\n\nA balloon filled with water is thrown from a large height. How far will the water splash after the balloon hits the ground? What parameters influence the range of splashing and how?"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "True quantum randomizer",
+     "problem": "Problem 11: True quantum randomizer\n\nPropose a random number generator with more or less uniform and stable probability distribution which exhibits strongly quantum behaviour. Consider ways to optimize the device in order to achieve the maximal bit rate or minimal response time."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Half-empty bottle",
+     "problem": "Problem 12: Half-empty bottle\n\nIf you push a horizontally lying bottle half-full of water, it will roll forward with an oscillating speed. What does the magnitude of the oscillations in speed depend upon and how? (video on IPT website)"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Cross-talking metronomes",
+     "problem": "Problem 13: Cross-talking metronomes\n\nOne hundred metronomes are laid-out on a table and set running at random intervals. After a while their motion will become synchronized. What is the time required for all the metronome oscillations to be in phase? What are the important parameters that influence this phase locking behaviour? (video on IPT website)"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Sticky balloon",
+     "problem": "Problem 14: Sticky balloon\n\nWhen a balloon is rubbed on your hair it can often be made to stick to the ceiling. How long can such a balloon hang suspended? How does this time depend on its size, weight and the ambient conditions?"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Electric fountain",
+     "problem": "Problem 15: Electric fountain\n\nMake a fountain that pumps water continuously using only the energy of two AA batteries. Determine the maximum height that the water pumped by your fountain can reach and compare this to the theoretical maximum height. Determine the key parameters that influence the maximum height."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Magnetic cannon",
+     "problem": "Problem 16: Magnetic cannon\n\nConsider a line of steel balls that are stuck to a strong magnet. If an additional ball collides with the line, the final ball will be ejected at high speed. Determine the maximum speed that the final ball can have? How does this speed depend upon the position of the magnet in the line and other properties of the system? (video on IPT website)"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Looking for the signs of civilization",
+     "problem": "Problem 17: Looking for the signs of civilization\n\nIt is difficult to imagine a civilization without war. Propose the least expensive setup that is required to observe the explosion of an atomic bomb of Hiroshima strength in the Alpha Centauri solar system. How will the answer change for a H-bomb (100 Mton TNT equivalent)?"
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Handy glider",
+     "problem": "Problem 1: Handy glider\n\nIt is possible to make small gliders with paper and to make them fly for a very long time by putting your hand below the glider during flight (video on IPT website). Explain the physics behind this phenomenon and describe the optimal set of parameters for the best control of the glider."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Too many magnets",
+     "problem": "Problem 2: Too many magnets\n\nHow many magnets can be accommodated within a given surface area before the structure collapses and the magnets stick together? (video on IPT website) How does the maximal areal number density of magnets depend on the important parameters?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "LEGO tower",
+     "problem": "Problem 3: LEGO tower\n\nA LEGO mold, water and gelatin can be used to produce jelly, or ‘gummy’ LEGO bricks (video on IPT website). It is possible to build towers using these gummy LEGO bricks in the same way as can be achieved with their plastic counterparts. What is the maximum height of gummy LEGO tower that can be built and how does this depend on the concentration of gelatin in the bricks?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Long shot",
+     "problem": "Problem 4: Long shot\n\nIt often happens in movies that a hero shoots an arrow vertically up and after some time the arrow falls and strikes the enemy. Suppose you are a professional archer with the best ancient Asian bow, such that you are able to take into account the effects of the wind and the Coriolis force and make the best shot possible in order to minimize the deviation of the arrow from the target. If you shoot with the maximum power in the straight up direction, how far will the arrow deviate from the target as a result of factors that are beyond your control? How is the answer likely to change for a modern rifle and bullet? Be extremely careful when performing experiments!"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Popcorn",
+     "problem": "Problem 5: Popcorn\n\nAt a certain temperature, popcorn bursts open, jumps and emits a ‘pop’ sound. Devise a method to estimate the jump height of the corn kernels based on measurements of the sound of the pop and determine the limits of the precision in your chosen method. Typical parameters for consideration may include the type of corn, initial positioning of corn, heating mechanism, heat, heating rate, kernel coupling, etc."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Electro-hydro entanglement",
+     "problem": "Problem 6: Electro-hydro entanglement\n\nAn analogy is often made between the behaviour of electric circuits and water flow in pipes. State the conditions under which this analogy holds. Can this analogy be readily applied to oscillatory circuits? electrovacuum lamps-triods? diodes? semiconductors? superconductors? logical elements? You may even try to create and demonstrate the analogy to some common electric device containing active and passive circuit elements such as “water radio”."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Aurora",
+     "problem": "Problem 7: Aurora\n\nConstruct an experimental setup to simulate the aurora borealis in the laboratory. You should describe the theory behind its operation and give limits for the minimum possible size of your experimental apparatus."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Nail it!",
+     "problem": "Problem 8: Nail it!\n\nNail guns are often used to drive nail into wood. Build your own nail gun using liquid nitrogen evaporation. What is the maximum thickness of the wood board that can be pierced by a nail fired from such a pistol if it should consume no more than 50 ml of liquid nitrogen per shot? Be extremely careful when performing experiments!"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Water trail",
+     "problem": "Problem 9: Water trail\n\nA spray of water drops can be generated behind the wheels of a moving car on a wet road. How does the height and length of the spray trail that is formed depend on the speed of the car? What is the mean size of the drops that are formed? Can the drops form a mist that is thick enough to seriously reduce the visibility on a busy highway?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Light-driven vehicle",
+     "problem": "Problem 10: Light-driven vehicle\n\nBuild a toy car that is powered by an external light source. What is the maximum speed that the car can reach if it starts moving from rest? The light source cannot be moving with the car and is limited to 5 W of power consumption. What are the important parameters that influence the final speed of the car?"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Walking chain",
+     "problem": "Problem 11: Walking chain\n\nIf you apply a short impulse to a long chain spinning around a horizontal axis, the chain may “walk” on a short distance (video on IPT website). Explain this phenomenon and investigate the key parameters of the distance walked."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "The thing",
+     "problem": "Problem 12: The thing\n\nLeon Theremin is alleged to have designed a spy device called “the thing”. Develop your own version of this device in such a way that you can maximize the ratio of its working distance to its largest linear dimension. The optimi-zation should be made after choosing some working frequency less than 1 GHz and some transmitter power less than 1 W (see «The Thing (listening device) » on Wikipedia). Take into account the legal restrictions on radio transmitters in your country!"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Flat trees",
+     "problem": "Problem 13: Flat trees\n\nSome liquids don’t flow freely down the walls of a vessel, but form tree-like structure (see picture). Which properties are required for liquids to behave in this way? Explain how these properties affect the shape and characteristic dimensions of the structures that are formed by these liquids.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/ipt-2017-13-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Flashing lamp",
+     "problem": "Problem 14: Flashing lamp\n\nThe flashing of a faulty fluorescent lamp appears to be random in time. What are the physical origin and the statistical properties of the flashing?"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Tea with honey",
+     "problem": "Problem 15: Tea with honey\n\nConstruct a device to continuously stir a cup of tea with a tea spoon of honey at the bottom. The device should be operated using a single 1.5V AA battery and the honey should be dissolved and uniformly distributed in the minimum possible time. Propose your own criterion for determining the homogeneity of the stirred solution. How will using the sugar instead of honey, or adding a slice of lemon to your tea influence the results?"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Smart cop",
+     "problem": "Problem 16: Smart cop\n\nThere is a rumor that one policeman in a small town can tell the speed of an approaching car without using any devices – it is simply enough for him to hear the sound of the car. Devise a method of finding the speed of a car by measuring the sound that it emits as it approaches. State the precision with which your method is able to detect the speed of the car if the result is to be obtained at least 30 m before the car passes by?"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Magnetic fissioning of droplets",
+     "problem": "Problem 17: Magnetic fissioning of droplets\n\nWhen a Neodymium magnet is brought close to a ferrofluid droplet suspended on a superhy-drophobic surface, the droplets are observed to fission (video on IPT website). Determine the smallest drop size that can be created in this way. How does the smallest drop size depend upon important parameters (initial droplet composition and volume, magnet and surface properties, the speed and position of the magnet approaching the droplet, etc.)?"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Sound thermometer",
+     "problem": "Problem 1: Sound thermometer\n\nDevise a method to obtain the temperature of a fluid by listening to the sound emitted when it is poured into a cup (video on IPT website). State the precision, accuracy and the limits of your method as well as the important parameters of the fluid."
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Static speaker",
+     "problem": "Problem 2: Static speaker\n\nBuild an audio speaker without any moving part. Discuss the maximum bandwidth, signal-to-noise ratio and power efficiency achieved with your design. Is it possible to modify your device to use it as a microphone?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Ink tree",
+     "problem": "Problem 3: Ink tree\n\nWhen a drop of ink is injected inside especially still water, or dropped very close to its surface, it firstly forms a ring of ink which then divides into smaller rings (video on IPT website). The process repeats again and again and forms a tree-like structure of ink. What is the maximal number of ring divisions that one can see and how does it depend on the important parameters?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Origami launcher",
+     "problem": "Problem 4: Origami launcher\n\nFolded paper structures such as the Miura-ori origami can be programmed to exhibit a wide range of elastic properties depending on their crease and defect patterns. Design and build an origami cannon to vertically launch a standard Ping-Pong ball using only a single uncut sheet of A4 paper (80g/m²). How is the height of the ball elevation related to the folding pattern? Optimize your design to achieve the maximum height possible."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Fluidic Calculator",
+     "problem": "Problem 5: Fluidic Calculator\n\nDroplets having different concentrations of food coloring (containing propylene glycol) move in beautiful and intricate patterns when placed on a clear glass slide (video on IPT website). A wide variety of autonomous fluidic machines can be produced using this property. Implement diverse arithmetic operations using such droplets and optimize the operation speed."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Sonic black hole",
+     "problem": "Problem 6: Sonic black hole\n\nA sonic black hole is a phenomenon in which sound is unable to escape a region of space which is not bounded by any walls. Just the same as for usual black holes where light is unable to escape some region of spacetime. Try to create your own sonic black hole. What represents the event horizon? Does the Hawking radiation exist for your black hole model? Which properties of usual black holes cannot be represented?"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Half-life sparkles",
+     "problem": "Problem 7: Half-life sparkles\n\nSparks caused by an angle grinder tend to fly over a certain distance and then to split into several smaller sparks. What causes them to split? What is the condition for a split to occur? What influences the distance before the split? What will be the distance distribution of the sparks to fly? Be extremely careful when performing experiments!"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Candle lighting trick",
+     "problem": "Problem 8: Candle lighting trick\n\nIt is possible to relight a candle that has just been blown out by lighting the smoke that is created in the process (video on IPT website). Indeed, the smoke contains vaporized wax which is the substance that burns in the flame in the first place. What is the maximum distance (between the match and the candle) from which one can relight the candle? Identify the important parameters and find how they influence this maximal distance."
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Screaming balloon",
+     "problem": "Problem 9: Screaming balloon\n\nIf you put a hex nut in a balloon it is possible to make it «scream» by giving a certain rotational movement to the balloon (video on IPT website). How do the characteristics of the sound produced depend on the important parameters of the system?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Quaint jet",
+     "problem": "Problem 10: Quaint jet\n\nWhen water is forced through a thin slit, the flow sometimes takes the shape of a helix. Describe the phenomenon and explain the dependence of the aspect ratio(s) of the helix on the fluid parameters, parameters of the flow and the shape of the nozzle."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Chalk on the water",
+     "problem": "Problem 11: Chalk on the water\n\nIf you draw a line on a glass surface covered with a thin layer of water using chalk, the line will blur in offshoots distributed in the lengthwise direction. What are the statistical properties of this distribution and how do they depend on the important parameters?"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Particle detectors for dummies",
+     "problem": "Problem 12: Particle detectors for dummies\n\nBuild a simple device that can detect cosmic ray particles. Characterize the particle identification capabilities of your device. Try to test your device in different conditions and also try to obtain the energy spectrum of the cosmic ray particles."
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Egg white pearls",
+     "problem": "Problem 13: Egg white pearls\n\nEgg whites are separated from the yolk and put into a syringe. From the syringe, the egg white is ejected into heated oil while the tip is in motion (video on IPT website). How does the size of the egg white pearls produced depend on the various parameters such as the temperature of the oil, ejection and motion speed, nozzle diameter or the non-Newtonian properties of egg whites? Be extremely careful when performing experiments!"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Erratic raindrops",
+     "problem": "Problem 14: Erratic raindrops\n\nWhen a car moves with high speed in rain sometimes the drops on its side window walk up but not down. Explain the phenomenon and find the conditions for it to occur (size of the drops and the car speed for example). What determines the drop trajectory and how does it depend on the important parameters?"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "High-speed CD",
+     "problem": "Problem 15: High-speed CD\n\nIf one spins a compact disk very fast, its surface starts to warp (video on IPT website). However one can observe that the warp rotates with a different speed than the point on the surface, How do these two rotational velocities relate to each other? Be extremely careful when performing experiments!"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Bubble light",
+     "problem": "Problem 16: Bubble light\n\nSonoluminescence is the emission of short bursts of light from imploding bubbles in liquid. Although the effect has been known for decades, there is no widely-accepted explanation. Suggest a setup to observe the phenomenon and to study the spectrum of emitted light. Can this effect be used to obtain coherent laser-like light emission?"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Balancing pebble",
+     "problem": "Problem 17: Balancing pebble\n\nStones which are taken by wind on the ice of Baikal Lake can be found after some time staying on a thin «stand». Reproduce and explain this «stand» phenomenon and estimate the curve of the stand depending on the important parameters."
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Tesla coil engine",
+     "problem": "Problem 1: Tesla coil engine\n\nWhen a thin metal wire is placed on top of a Tesla coil, the wire shoots off sparks from its ends and acquires a rotational motion, as if propelled by the sparks (https://youtu.be/L5E4NiP4hpM?t=255). Explain the phenomenon. Optimize the electrical and mechanical part of the setup to obtain the maximum rotational speed. What is the efficiency of such an engine compared with conventional electric engines?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Yut",
+     "problem": "Problem 2: Yut\n\nWhen making a choice or playing a game, we employ methods such as tossing a coin, rolling dice, or, throwing a Yut stick. Yut sticks are roughly half-cylindrical in shape and as such it is much easier to bias the outcome of up vs. down than it is for a coin or dice. If the floor is soft, then the stick is likely to have its flat side up, as the round side has a larger surface. If the floor is hard and the stick is 'rolled', the stick is likely to have its round side up. How does the probability of the outcomes depend on the relevant parameters?"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Apples and Oranges",
+     "problem": "Problem 3: Apples and Oranges\n\nA simple radio can be made even from a potato (https://youtu.be/N2wOo1jzrUg). Will the quality of the sound depend on the fruit/vegetable type and/or any other parameters? What hypothetical plant could provide high fidelity sound? Can the setup be modified in order for it to work as a radio transmitter?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Escaping helicopters",
+     "problem": "Problem 4: Escaping helicopters\n\nCertain species of trees (such as maple, ash, or the guapuruvo) produce a type of dry fruit known as a samara. It has a winged structure that allows the seeds to be carried by the wind over large distances. How does the terminal speed of a samara depend on the relevant parameters? Is it more efficient than a parachute?"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Water dancing ball",
+     "problem": "Problem 5: Water dancing ball\n\nWhen a ball lying on a hard and flat surface is hit by a jet of water that falls perpendicular to the surface, it may start to oscillate (https://youtu.be/yq_qSWZDHHk). Investigate how the oscillations depend on the relevant parameters."
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Broken pencils",
+     "problem": "Problem 6: Broken pencils\n\nIt is universally believed that the fall of a pencil leads to the breakage of its graphite rod. What is the probability of fracture? How does this probability depend on the height of the fall and the length of the pencil? Propose an effective non-invasive technique to test whether the rod of a pencil is damaged."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Drunken glass",
+     "problem": "Problem 7: Drunken glass\n\nSometimes, when we place a glass upside down on a wet flat table, it starts moving. Investigate its speed dependence on the relevant parameters and try to maximize it."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Runaway bubbles",
+     "problem": "Problem 8: Runaway bubbles\n\nBubbles float in all directions when a jet of water pours from the tap into a container. Investigate the distribution of the distance to the jet from which bubbles escape, and its dependence on the impact velocity of the jet with the water and the depth of the water tank. Will the situation qualitatively change in a waterfall?"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Rail track divination",
+     "problem": "Problem 9: Rail track divination\n\nThe sound of an approaching train, propagating in metals, reaches our ears earlier than the train arrives. Is it possible to estimate the distance to the train and speed of its movement using this phenomenon? Estimate the accuracy and precision of your method."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Cup flyers",
+     "problem": "Problem 10: Cup flyers\n\nA lightweight cup flyer thrown horizontally with a high backspin initially rises against gravity (https://www.youtube.com/watch?v=05zF0sBwHe8) Consider a flyer with a center of mass that is shifted from its geometrical center. Explain the flyer’s trajectory and discuss the influence of the center of mass location and other relevant parameters on the maximum height and the stability of the flight."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Circle magnet",
+     "problem": "Problem 11: Circle magnet\n\nIf you stack many small cylindrical magnets, the resulting stick of the magnets will have some elasticity. Is it possible make it sufficiently elastic to join both ends of the magnet stick? If yes, what is the minimal attainable ratio of the radius of the resulting circle of magnets to the single magnet radius?"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Jet charged!",
+     "problem": "Problem 12: Jet charged!\n\nWith charged rods or balloons one can make a fine water jet bend, see https://www.youtube.com/watch?v=xZ69kHTCHUA. Study the jet trajectory. What is the smallest radius of curvature of the water jet that can be achieved? Are loops or helices possible?"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "String shooter",
+     "problem": "Problem 13: String shooter\n\nA closed loop of string fed between two high-speed rotating wheels seems to defy gravity. Explain the overall shape of the loop and investigate the propagation of waves on the string. https://www.youtube.com/watch?v=rffAjZPmkuU"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Solar cell characterizer",
+     "problem": "Problem 14: Solar cell characterizer\n\nPropose and implement a method to determine the irradiance and color temperature of a light source by using solar cell materials? How accurately can they be measured? What are the limitations of your method? What are the relevant parameters?"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Pouring a Sandcastle",
+     "problem": "Problem 15: Pouring a Sandcastle\n\nTake a large flat dish (of at least 30 cm in diameter) and fill it with water to a 2cm depth. Next, gently pour 1 liter of dry sand on it from a height of around 40 cm. After a few seconds, a sand stalagmite starts to rise from the dish. What is the maximal height you can reach by this construction method? What are the most relevant parameters controlling that maximal height? https://www.youtube.com/watch?v=shu2RfdqXN0"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Camera inception",
+     "problem": "Problem 16: Camera inception\n\nIf you project in real time what a camera is recording and use that camera to film this projection, you will see a pattern of recursively nested images (the so-called Droste effect). Due to the finite speed of light and processing time of the camera, each image will be slightly shifted in time. Determine under what conditions can the effect be used to measure the speed of light."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Lab Shock Diamonds",
+     "problem": "Problem 17: Lab Shock Diamonds\n\nShock Diamonds are diamond-shaped structures appearing in the super-sonic flow exhaust from a propelling nozzle. Although very common in the exhaust of aerospace propulsion system, the phenomenon may also appear in other systems. Using standard laboratory equipment, construct a setup to effectively observe Shock Diamonds, specifying the important parameters and methodological considerations employed in their creation and observation. Investigate the dependence of the shape and number of diamonds on the important parameters. What properties of the gas and jet can be inferred from your observations?"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Cumulative cannon",
+     "problem": "Problem 1: Cumulative cannon\n\nHow high may a ping-pong ball jump using the setup on the video? What is the maximal fraction of the total kinetic energy that can be transferred to the ball? https://youtu.be/mPOcFSHyd9o?t=478"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Precious energy",
+     "problem": "Problem 2: Precious energy\n\nShaking a bottle of carbonated liquid (soda, beer, champagne etc.) before opening it will lead to a fountain of liquid coming out. Design and optimize a setup to extract electrical energy from opening such a bottle."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Paper tube",
+     "problem": "Problem 3: Paper tube\n\nRoll a long paper strip into a tight tube and put it vertically on a table. Why does it often unwind in jerks? What determines the period of the jerks? https://youtu.be/G3yzSMLMRds"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Electrostatic copier",
+     "problem": "Problem 4: Electrostatic copier\n\nIf you rub against each other two sheets of paper, one of which contains text, they become electrified. The electrical pattern that is formed on the clear sheet may be analyzed later to restore the text, depending on the way the text was created. Propose and build a setup to recover an image of the original text with the highest possible resolution."
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Whirlpool in a bottle",
+     "problem": "Problem 5: Whirlpool in a bottle\n\nWhen an open bottle of water is turned upside down and slightly rotated, a whirlpool is formed. What are its characteristics? How fast can the bottle be emptied that way? What will change if the bottle is filled with sand instead? https://youtu.be/J207s0zk6Kg"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Planetary clock",
+     "problem": "Problem 6: Planetary clock\n\nPropose the most accurate clock that measures time with a temporal resolution of a minute or less using the rotation of the Earth. The clock design should allow calibrating the clock to work even on a different planet. With what certainty will your clock show the correct time after one year?"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Wavy pages",
+     "problem": "Problem 7: Wavy pages\n\nAfter extensive use of a book, wavy bends may form in the stacked paper. Investigate the shape and distribution of bends."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Rippled water columns",
+     "problem": "Problem 8: Rippled water columns\n\nWhen a vertical water jet hits a surface, ripples may appear. If certain conditions are met, the ripple structure is pronounced, steady and very reproducible. Describe the phenomenon. What properties of the fluid and the flow can be deduced from the observations? https://youtu.be/266bwu9CuyA"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Optical compass",
+     "problem": "Problem 9: Optical compass\n\nBees locate themselves in space using their eyes’ sensitivity to light polarization. Design an inexpensive optical compass using polarization effects to obtain the best accuracy. How would the presence of clouds in the sky change this accuracy?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Hail",
+     "problem": "Problem 10: Hail\n\nExtract as much information as possible about the shape and dimensions of a metal container from the sound produced when dropping small objects (such as peas) into it."
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Flat fog",
+     "problem": "Problem 11: Flat fog\n\nAfter pouring liquid nitrogen into a mug, you will notice that the mug starts to cast a mist. The mist's border is a clearly marked thin plane at a certain height from the mug. Investigate the phenomenon."
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Resonating glasses",
+     "problem": "Problem 12: Resonating glasses\n\nWhen you take two glasses between your fingers, they sometimes emit a particular sound containing a frequency sweep. Investigate the phenomenon. https://youtu.be/AIZkIfoQhIU"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Pickle night light",
+     "problem": "Problem 13: Pickle night light\n\nIf you pass current from a conventional household wall socket through a pickle it will glow. Investigate this effect, including the effect of alternating current, and the use of multiple pickles in a chain. What is the mechanism (and time) for a pickle to die out? Be very careful not to confuse the pickles with your fingers! https://youtu.be/aab8VjzuXyM?t=39, https://youtu.be/axbAvYK9Hcw"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Jumping bean",
+     "problem": "Problem 14: Jumping bean\n\nA simple toy called a \"jumping bean\" can be constructed by putting a metal ball inside of a pill capsule. Placed on an inclined surface at a certain inclination, the jumping bean will tumble down in a rather surprising way, seemingly standing up-right, flipping end to end, instead of rolling. Investigate its motion. Find the dimensions of the fastest and slowest beans for a given inclination. https://youtu.be/Azb9bDktZVc"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Wobbly vortex rings",
+     "problem": "Problem 15: Wobbly vortex rings\n\nIt is known that a vortex cannon with a non-circular aperture may produce oscillating smoke rings. Investigate the ring shape dynamics. https://youtu.be/N7d_RWyOv20?t=190"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Little soldiers",
+     "problem": "Problem 16: Little soldiers\n\nInvestigate and explain the phenomenon whereby metal chips, initially resting on a flat surface, suddenly arrange vertically as the support begins to vibrate intensively."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Quantum gram",
+     "problem": "Problem 17: Quantum gram\n\nAs of 2019, the International System of Units (SI) defines the kilogram from the Planck constant, which is now defined exactly as $6.62607015 \\times 10^{-34}\\ \\mathrm{J\\cdot s}$. Propose and make a room-temperature experiment to calibrate a weight of one gram with maximal precision using the new definition (you may freely measure the other primary units with your equipment considering them calibrated at the room temperature too)."
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Nuclear mousetraps",
+     "problem": "Problem 1: Nuclear mousetraps\n\nAn array of mousetraps and ping-pong balls results in a chain reaction. Construct a model for the macroscopic dynamics of such a system, identifying all relevant parameters, and determine the spatiotemporal behavior of the mousetrap excitation probability, and the threshold mousetrap density for the chain reaction to occur. https://youtu.be/IQJMyO6cfMo, https://youtu.be/wJ2NMD3VWio"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Pop-Pop away",
+     "problem": "Problem 2: Pop-Pop away\n\nThe Pop-Pop boat is a small toy powered by a candle. Its engine is very simple, since it is just made of a boiler. Propose a boat design that maximizes the travelled distance using a tealight candle. Estimate the energy conversion efficiency of your boat."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Dirty racing",
+     "problem": "Problem 3: Dirty racing\n\nInvestigate the distance a ball travels on a horizontal surface of wet sand before coming to rest if initially it was subjected to translational motion parallel to the surface. How does this distance depend on the ball material (wood, metal, rubber etc.), its initial velocity and other relevant parameters?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Hydraulic jump white hole",
+     "problem": "Problem 4: Hydraulic jump white hole\n\nWhen a steady stream of water from a tap hits the sink, the water spreads in a circular disc bounded by a region where the water height is greater than its surroundings, as seen in the Figure. This so-called hydraulic jump is analogous to a white hole, the time-reversed version of a black hole, in the sense that surface waves cannot enter the disc against the flow, whilst there is a natural outward flow. Explain the physics behind the hydraulic jump, and how its properties can be matched to those of a white hole. Perform an experiment in order to verify the correspondence. Is it possible to make a hydraulic jump with liquids other than water? When does the white hole analogy break down?\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/ipt-2021-4-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Distant thunder",
+     "problem": "Problem 5: Distant thunder\n\nWhat parameters of thunder can one reconstruct from a photograph of lightning? How does the answer change if a silent video recording is used instead? Conversely, what parameters of lightning can one reconstruct from an audio recording of thunder? https://youtu.be/qQKhIK4pvYo?t=285"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "The finger of death",
+     "problem": "Problem 6: The finger of death\n\nUnder some conditions, a stalactite of ice known as a brinicle can form underneath the frozen surface of an ocean. Reproduce the phenomenon on a laboratory or home scale, and study the brinicle growth rate and its final size. https://youtu.be/lAupJzH31tc"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Vegetable electricity",
+     "problem": "Problem 7: Vegetable electricity\n\nSome internet posts suggest that it is possible to generate electricity from photosynthesis by using a metallic network that winds through the roots of a plant. In response, a skeptic may claim that the setup is just a voltaic pile, and that therefore, photosynthesis is irrelevant. Explain the phenomenon and specifically determine whether photosynthesis is indeed involved. Determine the main factors affecting the phenomenon, and optimize them so as to generate the maximal power per unit of soil area. https://youtu.be/5QY-E0gzW90"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Heavy parachute",
+     "problem": "Problem 8: Heavy parachute\n\nIs it possible to build a magnetic parachute to protect a load from impact when landing on a non-magnetic metallic surface? How should it be built in order to minimize the impact damage? What are the limitations of your parachute? https://youtu.be/sENgdSF8ppA?t=80"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Solar retraction motor",
+     "problem": "Problem 9: Solar retraction motor\n\nA solar retraction motor works by using the thermal shrinkage and relaxation of polyethylene or other materials. Investigate the maximal rotation speed and maximal power of these types of motors, and explore ways to maximize their efficiency using commonly found materials. How do these quantities scale with size of the motor? https://youtu.be/VQqpnAKf9cM"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Rolling pasta",
+     "problem": "Problem 10: Rolling pasta\n\nWhen spaghetti is rehydrated on a wet cloth, the noodles gradually acquire a curvature that persists even when they are taken out to dry, and they will start moving with some velocity. Investigate the noodle movement and its shape dynamics. Is the phenomenon present for other common shapes of pasta, such as linguine, bucatini or lasagna? https://youtu.be/NyewlvPgxxg"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "The spinning washer",
+     "problem": "Problem 11: The spinning washer\n\nA washer on a vertical steel rod may start spinning instead of simply sliding down. Study the motion of the washer, the sliding-spinning transition, and determine the terminal velocity. https://youtu.be/oD6yxsCkkpg"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Metallic forest",
+     "problem": "Problem 12: Metallic forest\n\nIn the electrolysis of aqueous solutions of metal salts, fractal-like dendrites can begin to grow gradually on the electrodes. How can the dendrite shape and fractal dimension be controlled by choice and variation of the setup parameters?"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Branching light",
+     "problem": "Problem 13: Branching light\n\nWhen a laser beam passes through a thin film (e.g., soap bubble film), random filaments of light are created by effect known as branch flow. Explain the phenomenon. Can one design a medium to produce specific branching patterns? Can it be extended to other wave phenomena (water waves or sound waves, etc.)? https://youtu.be/UNCNp1tBqKY"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Ice clock",
+     "problem": "Problem 14: Ice clock\n\nAn ice cube inside a mix of vegetable oil and baby oil will remain between the two liquids because of its density. As the ice cube melts and releases trapped bubbles, it goes up and down periodically in an intriguing way. Can this experiment be turned into a clock? What would be its longevity and precision? Optimize the setup parameters (shape, temperature, composition, length scales, etc.) to obtain the maximal clock precision. https://youtu.be/rEstw8LLMpY"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Burning bottle cutter",
+     "problem": "Problem 15: Burning bottle cutter\n\nIt is possible to cut glass bottles into two pieces with a string using fire and cold water. What is the physics behind this effect, and how can one optimize it? Is it possible to cut out a shape in the glass that is more complex than a simple straight line? https://youtu.be/IuUK8T_8FNc?t=294"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Graphite lamp",
+     "problem": "Problem 16: Graphite lamp\n\nDevise the most energy efficient lamp possible using the graphite rod from a pencil. Investigate how the intensity and duration of the light depend on the hardness of the graphite and other relevant parameters."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Quantum-droplet analogy",
+     "problem": "Problem 17: Quantum-droplet analogy\n\nSmall droplets on the surface of a vibrating liquid can exhibit quantum-like behavior in analogy with the so-called pilot wave theory. Construct an experiment to test as many quantum analogies as possible, and discuss the theoretical and experimental limitations of this analogy. Can the analogy be pushed to cover phenomena involving entanglement, such as Bell inequality violations? https://youtu.be/WIyTZDHuarQ"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Physics of math",
+     "problem": "Problem 1: Physics of math\n\nBuild a device (no calculators and computers please) that can be used to compute some famous mathematical constant in the most physically ingenious way. Optimize the accuracy of your device. Note that there are, in addition to for instance π or e, many other interesting constants such as Apery’s or Feigenbaum’s constants. Example for π: https://youtu.be/HEfHFsfGXjs"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Airbounce",
+     "problem": "Problem 2: Airbounce\n\nWhen a Frisbee is thrown in a certain way it can be made to bounce in mid-air. Study the physics of this phenomenon. https://youtu.be/yXmcIzrZlu8"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Noise FM",
+     "problem": "Problem 3: Noise FM\n\nAmplitude, frequency and phase modulations are old robust methods to transfer information via electromagnetic waves. Propose a method to encode information in such a way that the signal will be indistinguishable from the background noise for an uninformed outsider. Propose and implement a setup giving maximum transfer rate and signal-to-noise ratio at some transmitter-receiver distance."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Filled ball",
+     "problem": "Problem 4: Filled ball\n\nA ping-pong ball that has been partially filled with some fluid or sand will bounce much lower than a filled one. Explain this phenomenon. How does the height of the bounce depend on the relevant parameters? https://youtu.be/tGDj783Y6kQ?t=85"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Sparkler",
+     "problem": "Problem 5: Sparkler\n\nInvestigate the burning process of a sparkler. How far can the sparks fly? What determines the size of the flame? https://youtu.be/0K_1runDNnM"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Flat Earth",
+     "problem": "Problem 6: Flat Earth\n\nPropose an experiment using only a camera and/or the sensors of your smartphone to prove or disprove the flat Earth hypothesis. Using the same equipment, estimate the size of the Earth with as high accuracy as possible."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Washboard roads",
+     "problem": "Problem 7: Washboard roads\n\nWhen an unpaved road (usually sand or gravel) is used by many cars, a wavy pattern is formed causing strong discomfort for the drivers. Study how the wave parameters depend on the properties of the granular material and on the average speed of the cars. Is there a safe way to drive fast on this type of road? https://practicalmotoring.com.au/4x4/how-are-corrugations-formed/"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Ferrofluidic patterns",
+     "problem": "Problem 8: Ferrofluidic patterns\n\nWhen ferrofluid is placed in a rotating magnetic field, strange patterns may appear. Investigate the shape of these patterns and characterize them in terms of the relevant parameters. https://youtu.be/-NgEblHXwJo"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Electrostatic lighter",
+     "problem": "Problem 9: Electrostatic lighter\n\nAncient people used to make fire by rubbing wood. Propose an alternative setup, based on electrostatic effects, made from materials available to Bronze age people. Make a device capable of setting fire using just static electricity in the shortest time possible to a piece of wood."
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Droplet sandy fingerprints",
+     "problem": "Problem 10: Droplet sandy fingerprints\n\nWhen droplets fall on a surface covered by a layer of sand, interesting patterns are formed. Study the formation process. What parameters of the droplets can be inferred from the resulting crater?"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Smashing spheres",
+     "problem": "Problem 11: Smashing spheres\n\nSmashing two steel spheres together with a paper in between at the point of collision, produces enough heat that it burns off the paper. Conducting the same experiment with aluminium foil, you will observe concentric rings on the foil after collision. Study this phenomenon. Can it be observed for other materials? https://youtu.be/I4cVADCfHQY"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Inverse coffee cup vibration problem",
+     "problem": "Problem 12: Inverse coffee cup vibration problem\n\nIf you tap the top of a coffee cup with a spoon you will notice that the sound strongly depends on where you tap. Knowing the cup geometry one can predict the frequency spectrum of the emitted sound when tapping at different points. Consider now the inverse problem and find an experimental technique to reconstruct the cup geometry from the emitted sound. What is the minimal knowledge about the cup geometry needed to make the problem solvable? https://youtu.be/MfzNJE4CK_s?t=333"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Chaotic magnetic pendulum",
+     "problem": "Problem 13: Chaotic magnetic pendulum\n\nConsider a pendulum consisting of a magnetic bob attached to a string. If the pendulum is allowed to swing over a structure of permanent magnets, it will display complex motion. Study the pendulum dynamics and its dependence on the number of permanent magnets and their arrangement. https://youtu.be/yQeQwwXXa7A"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Rising in the bulk",
+     "problem": "Problem 14: Rising in the bulk\n\nIf a vessel containing granular material is shaken appropriately, an item placed at the bottom will ascend upward through the material and emerge at the top. Explain the phenomenon and devise the most energy efficient shaking technique to raise the item up. https://youtu.be/GPaneRyQp6A"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Galileo method",
+     "problem": "Problem 15: Galileo method\n\nWhat is the maximum height a piece of chalk might be dropped without breaking for a given surface? Which parameters does the height depend on? Are there any dropping or throwing techniques which minimize the breakage probability?"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Midnight Special",
+     "problem": "Problem 16: Midnight Special\n\nLiquid crystal displays can be used as diffraction gratings. What information about the display structure can be retrieved by studying the diffraction pattern? This could comprise pixel density, subpixel structure, pixel shape and fabrication technology."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Resistor thermodynamics",
+     "problem": "Problem 17: Resistor thermodynamics\n\nThermal electrons in a resistor can be treated as a closed thermodynamic system where the electrons are interacting with the rest of the conductor held at finite constant temperature https://doi.org/10.1103/PhysRev.32.110. Create an experiment which allows you to investigate the thermodynamic properties of such a system using an electronic signal. Which thermodynamic quantities can you measure?"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Match counting",
+     "problem": "Problem 1: Match counting\n\nHow accurately can you determine the number of matches in a matchbox from the sound it makes when you shake it? Can the same methods be applied to a box containing chewing gums?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Singing ice",
+     "problem": "Problem 2: Singing ice\n\nMost of us have tried to make pebbles bounce from the surface of a lake or a river. But if the surface is frozen, the pebbles produce a peculiar sound when bouncing, similar to the sound produced when skating on thin clear ice. Study this phenomenon. Describe quantitative characteristics of the sound and how they depend on the pebble, environmental, and launch parameters. https://youtu.be/bvdDASjNJmQ https://youtu.be/v3O9vNi-dkA"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Honey holding on to a spoon",
+     "problem": "Problem 3: Honey holding on to a spoon\n\nOne may prevent honey or other viscous fluids from dripping off a spoon by rotating it around its long axis. But if one tries the same trick with water it does not work. Investigate how the liquid properties determine whether one can observe this phenomenon. https://youtu.be/acfPH5RZplI"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Stuck metallic spheres",
+     "problem": "Problem 4: Stuck metallic spheres\n\nFill a bottle with small metal/plastic spheres with diameters of the same order of magnitude as the size of the opening. Try to pour the spheres out of the bottle by turning it upside down. Similar to pouring salt from small openings, one can see that after a certain time the spheres become stuck and stop pouring out. Investigate the phenomenon. What is the average time it takes before the system becomes stuck? What bottle shapes can prevent the system from getting stuck?"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Pringles stack ring",
+     "problem": "Problem 5: Pringles stack ring\n\nIt is possible to build structures by stacking Pringles on top of one another in various configurations. What are the physical parameters that allow some geometric patterns to be constructed? What is the largest stack ring that can be built? What maximal weight can it support? https://youtu.be/Sp47lvGR8Ek"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Flapping flag",
+     "problem": "Problem 6: Flapping flag\n\nStudy a flag (or any piece of fabric and other sheet materials) hanging down while being subject to a uniform wind. Under what conditions does it start flapping? Build the most accurate anemometer based on the sound of the flapping flag."
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Gravity defying lip gloss",
+     "problem": "Problem 7: Gravity defying lip gloss\n\nUnder certain circumstances, lip gloss appears to defy gravity. Investigate this phenomenon. What is the highest velocity of ejection, maximal branch length, and longest shooting distance of a typical commercial lip gloss? https://youtu.be/_4VgQo-bAnY"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Mendocino meter",
+     "problem": "Problem 8: Mendocino meter\n\nThe Mendocino motor is a solar-powered magnetically levitated electric motor. Can one make a precise illuminance meter based on this motor? https://www.youtube.com/watch?v=HA15RPNtYpc"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Spinning droplets",
+     "problem": "Problem 9: Spinning droplets\n\nOne can make small water droplets rotate over a hydrophobic surface by making various hydrophilic patterns over them. What properties of the liquid (not necessarily water) can we extract from this type of experiment? Optimize the setup to maximize the rotational speed of the droplets. https://www.youtube.com/watch?v=nzhjBFhEwvg"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Magnetic gears",
+     "problem": "Problem 10: Magnetic gears\n\nThe coupling of mechanical gears is usually done through their teeth, but an equivalent mechanism can be made using magnets, so that the gears do not touch each other. Explain how the device works and explore its limitations. How does it depend on the arrangement of the magnets? https://www.youtube.com/watch?v=1w5Ol05blLE"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "The chalk trick",
+     "problem": "Problem 11: The chalk trick\n\nIt is possible to draw continuous lines in a blackboard with chalk. However, by changing the angle of contact, the line drawn on the board becomes a dotted line, though the movement is still continuous. What parameters from the relative movement between the chalk and the board can be inferred from the resulting trace? Is it possible to infer anything about the dimensions of the chalk? https://www.youtube.com/watch?v=hbWeSHbL-rM"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Dancing lights",
+     "problem": "Problem 12: Dancing lights\n\nPut a membrane with a mirror over a speaker. Then project the reflection of a laser pointer over a screen. By driving the speaker with single or multiple frequencies you may observe lines and shapes projected in the screen. Given a closed trajectory in 2D of a single line, find the input on the speaker required to “paint” the line. Can you also “rotate” the line as you desire? Investigate the limitations. https://youtu.be/rYrdiQckGhw?t=190"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Glass halo",
+     "problem": "Problem 13: Glass halo\n\nGlittering circles can be seen when light from a source with small angular size passes through a glass. On closer examination they appear to be composed of small scratches and structural inhomogeneities. In some cases, specific rays can be seen, diverging from the light source (left part of the photo). Under which conditions can such circle halos and lines can be seen? Investigate their geometrical properties and what shapes you can engineer.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/ipt-2023-13-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Bubble love and tensions",
+     "problem": "Problem 14: Bubble love and tensions\n\nWhen two soap bubbles collide, they may rebound or coalesce. Find the conditions for both phenomena to occur. https://youtu.be/BRe9M1lF4Hs?t=200"
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Fire-shot-fire",
+     "problem": "Problem 15: Fire-shot-fire\n\nIt is well known that a directed air blast can suppress a fire. Usually, such air blasts are directed by guiding the air through a pipe. Determine the parameters of the pipe to extinguish the fire from a maximum distance (measured from the end of the tube closest to the fire) using only your breath. Perform experiments on the fire from a candle http://www.youtube.com/watch?v=x5-O3ffWso8"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Unstable levitation",
+     "problem": "Problem 16: Unstable levitation\n\nIt is possible to levitate a magnet stably without a superconductor or control system using a magnet rotating at high speeds. Investigate the limitations and determine if it is possible to levitate two magnets at the same time. The levitated magnets should not touch each other. https://youtu.be/V5FyFvgxUhE"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Graphite plasma lamp",
+     "problem": "Problem 17: Graphite plasma lamp\n\nWhen a graphite rod is placed in a microwave oven, one can observe plasma formation at the tip of the rod. Investigate the duration of the phenomenon and the influencing parameters (microwave power, rod geometry and material, volume of the containment bowl, etc.). Investigate the duration of the plasma phase without burning the graphite rod: can we create an infinite lamp? https://youtu.be/e4h-bycHuRM"
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Galton Board",
+     "problem": "Problem 1: Galton Board\n\nDropping a set of beads on a board with evenly distributed pegs results in a binomial distribution. Is it possible to generate other kinds of distributions by varying some parameters (Pegs size, pegs distribution, bead format, etc.)? Is it possible to achieve a distribution that does not obey the central limit theorem in an i.i.d. scenario? What happens to the distribution when one makes the board vibrate?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Jumpy hoop",
+     "problem": "Problem 2: Jumpy hoop\n\nGiven enough angular momentum, a hoop with a mass attached to it may demonstrate a jumping motion when it is rolling. Explain the phenomenon and how it depends on the relevant parameters. Is it possible to reproduce this behavior with any unbalanced mass distribution on a wheel? What happens when one changes the profile of the ground? Can you add a mechanical contraption (that will not touch the ground) to the hoop to increase the maximal height of the jump? https://youtu.be/ETRpkp03stQ"
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Solenoid resonance",
+     "problem": "Problem 3: Solenoid resonance\n\nConsider a helicoidal spring hanging vertically with a mass attached to it as a solenoid. If one lets current flow through the spring, it creates a magnetic field. How can one influence the motion of the spring by changing this current? What happens if we put this system in an RLC circuit (where L is our spring) with AC current? What kind of resonant phenomena and energy transfer between the mechanical and electromagnetic modes can be achieved?"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Alcohol sound check",
+     "problem": "Problem 4: Alcohol sound check\n\nSome distilleries in Brazil praise their product’s quality by the distinct sound it makes when the bottle is hit after being quickly turned upside down. Investigate the phenomenon. Why does the effect not work with alcoholic carbonated drinks? What other liquids will maintain this “damping” effect for longer? https://youtu.be/CoSdcy4cfHA"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "PVC cement droplets",
+     "problem": "Problem 5: PVC cement droplets\n\nPVC cement is a material used in plumbing to solder PVC pipes together. PVC cement droplets have been observed to spin when dropped in water. Explain the physical mechanisms that cause the peculiar motion of the droplets. Study how the shape of the droplets impacts their rotation. Can you create droplets that propel across the water instead of rotating? Maximize their rotational and translational motion. https://youtu.be/38XWz1IL6j8"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Salty shapes",
+     "problem": "Problem 6: Salty shapes\n\nIn some deserts, such as Death Valley, one can see salt polygons that have formed through the evaporation of salty water (https: //physics.aps.org/articles/v16/31). Investigate and explain the phenomenon. Reproduce the phenomenon in the lab. Which two-dimensional pattern can one obtain in such an experiment? What is the size of the smallest polygon you can obtain?"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Smart water",
+     "problem": "Problem 7: Smart water\n\nIf you let water flow in a maze you end up with a physical maze-solving algorithm. Many other algorithms and computations can be done with physical systems. Create a water-based computer (without electronics) that solves an NP-hard problem. https://youtu.be/81ebWToAnvA"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Peculiar echo",
+     "problem": "Problem 8: Peculiar echo\n\nThe combination of a clap and the massive pyramid (Chichen Itza, Mexico) gives rise to a mysterious sound called “Quetzal tail”, as shown in the video. Investigate the phenomenon, find the necessary conditions to create it, and reproduce it. https://youtu.be/cvC_deZuDDg"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "The bright spot",
+     "problem": "Problem 9: The bright spot\n\nThere is a famous phenomenon in wave optics called the Arago-Poisson spot where a bright spot is created in the middle of the shadow of a spherical object when one shines coherent light on it. By shining the light on other types of solids (e.g. cubes, cylinders, etc.) one gets different patterns to appear in the shadow of the object. What information about the geometry of a solid can be obtained by analyzing the pattern in its shadow?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Bubbles under a wet glass",
+     "problem": "Problem 10: Bubbles under a wet glass\n\nIn the right conditions, if a wet glass is turned upside down and put on a flat (but not necessarily polished) surface, air bubbles start appearing in the bottom part of it. Reproduce and explain the phenomenon. Which parameters define the number of bubbles (and lines, in which they aggregate) and their lifetime? Can one make a complete circle of bubbles along the inner wall of the glass? https://youtu.be/7CIT1KvoUpU"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "The big bang",
+     "problem": "Problem 11: The big bang\n\nWhen a balloon explodes, it produces a short loud sound. Can you predict the geometry and internal pressure of the exploded balloon from the sound of the explosion? Do any external parameters affect the sound?"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Pool vortex rings",
+     "problem": "Problem 12: Pool vortex rings\n\nA plate dragged through the surface of still water can produce two black circles on the bottom of the pool, which are the shadows of vortices on the surface (see the provided video). Analyzing a short video of the shadows at some point in time, can you predict how long the vortices will last? https://youtu.be/pnbJEg9r1o8"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Egg fight",
+     "problem": "Problem 13: Egg fight\n\nEgg tapping is a traditional game where two players hold a boiled egg. Each player hits the other player’s egg with their own, as shown in the video. The player whose egg has cracked loses the game. Devise a non-invasive method to predict the winning egg among the given two. Improve the prediction with invasive examination methods. https://youtu.be/wNoUPcRsD8U"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Unrolling Tape",
+     "problem": "Problem 14: Unrolling Tape\n\nWhen unrolling a roll of adhesive tape, a loud sound can be produced. Explain the physics of the sound emission. Find ways to maximize and minimize the noise."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Anti-bubbles",
+     "problem": "Problem 15: Anti-bubbles\n\nFill a container with water with decreased surface tension. Then drop a droplet of regular water into the container (very slowly). The droplet will create a so-called “anti-bubble”. Investigate the phenomenon. Maximize the size and lifetime of an anti-bubble. Are these quantities related? https://youtu.be/w5UMyck8D64"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Pulsar bar",
+     "problem": "Problem 16: Pulsar bar\n\nConstruct a mechanical model of a pulsar using a magnet. What frequency do you expect your device to radiate at? At what angles around the model do you expect the radiation to be detectable? Propose a contraption to detect this radiation directly or indirectly."
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Thermal snail",
+     "problem": "Problem 17: Thermal snail\n\nMake an autonomous device that makes use of thermal expansion to move due to daily temperature fluctuations. Your device should work in the shade and is not allowed to include any electronics or piezoelectric elements for transduction. Furthermore, you are not allowed to exploit any temperature difference between the device and the surface it is on. Maximize its speed for a fixed maximum linear dimension of 10 cm and your outdoor weather conditions (or equivalent laboratory conditions if the outside weather is not suited to the experiment)."
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "Rip Fast",
+     "problem": "Problem 1: Rip Fast\n\nIs it possible to tell how fast a sheet of paper has been torn into two pieces by examining its torn edges? Investigate how the edge patterns depend on the tearing dynamics and the kind of paper that is used. What types of paper give the largest and smallest estimation uncertainty in the tearing speed?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "Bouncing Honey",
+     "problem": "Problem 2: Bouncing Honey\n\nWhen honey is dripping from a spoon, the trickle can stop flowing, oscillate up and down before flowing again. Explain the phenomenon. Investigate how the oscillations depend on the relevant parameters."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Oscillating Rings",
+     "problem": "Problem 3: Oscillating Rings\n\nTake two ferromagnetic rings of different radii and tie them by a string. Connect another string to the larger ring at the same point. Now holding the whole construction by the second string, you can suspend it in the air by a magnet placed above (see link below). Being held only by these vertical strings, the rings are free to rotate around the vertical axis. Investigate their rotational motion based on the parameters of the system (magnetic permeability of the rings, moments of inertia, positions, thickness, etc). What happens if you replace the central ring with a disk? https://drive.google.com/file/d/1hyvaKpPFhtNlJ_Grksj_DE4sJMujqyFy/view?usp=share_link"
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Traveling Flame",
+     "problem": "Problem 4: Traveling Flame\n\nUnder certain circumstances a flame can travel along an open canal (see link below). Explain the phenomenon. Investigate its lifetime and speed. Under which circumstances does it display a periodic behavior? Maximize the lifetime of a traveling flame for a given amount of fuel. https://www.youtube.com/watch?v=SqhXQUzVMlQ"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Flying Coin",
+     "problem": "Problem 5: Flying Coin\n\nOne can make a coin fly from a table into a plate placed on it by blowing on it from a certain angle. Investigate the movement of the coin and how it depends on the relevant parameters. What is the maximum height of the plate’s edge such that the coin still lands on/in it? Can you predict the face on which the coin lands based on the relevant parameters? https://youtu.be/CFOmBmYBJw8?si=746ZM-J5HOGFyLTl"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "An Optimal Candle",
+     "problem": "Problem 6: An Optimal Candle\n\nMaximize the luminosity of a candle by varying its size and shape for a chosen wick. What shape should it have to ensure that, when the wick has fully burnt out, all the wax has also completely vaporized away?"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Tea Stripes",
+     "problem": "Problem 7: Tea Stripes\n\nWhen looking on the surface of hot tea, over time a stripe formation can be seen. Explain the phenomenon and estimate the characteristic time of pattern formation and stripe size.\n\nHint: Usually, this phenomenon is observed when using hard water for tea."
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Kelvin Dropper",
+     "problem": "Problem 8: Kelvin Dropper\n\nA reservoir containing a conducting liquid is connected to two hoses that release two falling streams of drops, which land in two containers. Each stream passes through a metal ring or open cylinder which is electrically connected to the opposite receiving container. After a while, a spark may be observed between two conducting rods connected to the setup. Use this setup as an electrical generator. Investigate and optimize its power efficiency. https://arxiv.org/pdf/1707.06861 https://www.youtube.com/watch?v=rv4MjaF_wow"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Chaotic Laces",
+     "problem": "Problem 9: Chaotic Laces\n\nIf a sufficiently large number of shoelaces is rotated in a centrifuge with water – similar to a washing machine – the laces become entangled. Investigate the number of knots in a single lace, as well as knots between different laces. Study the length distribution of the longest resultant rope that can be formed as a function of the number of laces and their individual length?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Rotating Ring",
+     "problem": "Problem 10: Rotating Ring\n\nWhen a magnetic ring is left at the top of a ferromagnetic rod, several types of motion can be observed. Under which conditions does each type of motion appear? Which types of motion lead to the longest fall time for a given ring radius? https://www.youtube.com/shorts/UlFNOCading"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Soft Rescuer",
+     "problem": "Problem 11: Soft Rescuer\n\nUnder certain circumstances, soap bubbles don’t break when they fall on a soft carpet. Investigate this phenomenon. What is the maximal landing speed that a bubble can survive for a given carpet?"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Rubber Shot",
+     "problem": "Problem 12: Rubber Shot\n\nEstimate the highest possible launch speed of a rubber band using its own extension. What is the maximal speed that can be reliably achieved over multiple shots with the same rubber band?"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Paper Blade",
+     "problem": "Problem 13: Paper Blade\n\nInvestigate the conditions for a paper sheet to cut through different materials. What is the strongest material the paper blade can cut through?"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Loud Bicycle",
+     "problem": "Problem 14: Loud Bicycle\n\nSome cyclists attach ratchets made of clothes pegs and plastic plates that touch the spokes of a wheel. When the bike is rolling, the plates are repeatedly hit by the spokes, causing sound emission. How loud can one make this sound? Optimize the setup for a usual bicycle at normal speed, while keeping the bicycle operational."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Creeping Salt",
+     "problem": "Problem 15: Creeping Salt\n\nWhen concentrated brine (water and dissolved salt) is allowed to evaporate in a container, the salt precipitates and forms small crystals. But more surprisingly, many crystals form outside the container. The salt crawls away from the walls of the container and may cover the outer walls or climb up a plunging rod. Explain the phenomenon. What is the maximum height that salt crystals can reach on the rod? Maximize the amount of salt that can be extracted on the rod per unit volume of evaporated solution via this method."
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "PET Bottle Rocket",
+     "problem": "Problem 16: PET Bottle Rocket\n\nBuild your own rocket using a single PET bottle and add any modifications you like. The working principle of the rocket should be via expulsion, without any combustion or chemical reactions. Investigate what are the limits of the height and the speed of such rockets. https://www.scienceworld.ca/resource/pop-bottle-rocket-part-i-action-and-reaction/ https://www.grc.nasa.gov/www/k-12/rocket/BottleRocket/about.htm"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "The Slinky",
+     "problem": "Problem 17: The Slinky\n\nWhen one places a slinky at the top of a staircase, it can be pushed to travel in its peculiar motion down the stairs. Investigate how the average slope influences the motion of the slinky. What is the minimal average slope such that the slinky successfully reaches its steady periodic motion? What happens if you replace the stairs with an inclined plane?"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "problems": [
+    {
+     "day": 1,
+     "number": 1,
+     "paper_label": "Open problems",
+     "title": "String Telephone",
+     "problem": "Problem 1: String Telephone\n\nBuild a string telephone without any electronics and analyze the transmission properties (e.g. bandwidth, signal to noise ratio, etc.) of the device. Maximize the distance over which this device allows you to speak. Can you modify the device to make a group call?"
+    },
+    {
+     "day": 1,
+     "number": 2,
+     "paper_label": "Open problems",
+     "title": "The Life of Beer Foam",
+     "problem": "Problem 2: The Life of Beer Foam\n\nInvestigate the dynamics of beer foam (or the foam of any equivalent non-alcoholic drink) after pouring. Study and characterize the relevant parameters of the foam evolution. Maximize the lifetime of the foam per unit volume of beer."
+    },
+    {
+     "day": 1,
+     "number": 3,
+     "paper_label": "Open problems",
+     "title": "Ping-Pong Balls Cannon",
+     "problem": "Problem 3: Ping-Pong Balls Cannon\n\nConstruct a mechanical cannon (no explosives or compressed gas) capable of launching a ping pong ball a considerable distance without breaking it. Optimize the design to maximize the distance reached by the ping-pong balls. Discuss the distance vs. precision trade-off. Take extreme care when performing these experiments."
+    },
+    {
+     "day": 1,
+     "number": 4,
+     "paper_label": "Open problems",
+     "title": "Periodic Gurgles",
+     "problem": "Problem 4: Periodic Gurgles\n\nTurn an open bottle of water, juice, lemonade, ketchup, or shampoo upside down. Rather than flowing continuously, the liquid comes out in periodic gurgles. Investigate the phenomenon. How do results change if the bottle is tilted?"
+    },
+    {
+     "day": 1,
+     "number": 5,
+     "paper_label": "Open problems",
+     "title": "Electrostatic Cyclotron",
+     "problem": "Problem 5: Electrostatic Cyclotron\n\nUsing a DC voltage source and a plastic ball covered in aluminum foil, build the setup shown in the video. Determine under which conditions the setup can work and maximize the ball’s speed. https://www.youtube.com/shorts/t6uECHfaxgs"
+    },
+    {
+     "day": 1,
+     "number": 6,
+     "paper_label": "Open problems",
+     "title": "Maxwell’s Demon",
+     "problem": "Problem 6: Maxwell’s Demon\n\nThe Maxwell’s demon thought experiment is a famous setup in which one is able to create a temperature differential in an initially thermalized gas by exploiting the information extracted from measurements on the gas particles. There are many versions of the setup that fundamentally show the same thing (e.g. creating a difference in number of particles instead of temperature). By placing a shallow box with small balls inside on a vibrating table one can simulate a confined 2D gas. Implement the Maxwell Demon setup (or one of its cousins) in such a system and optimize the speed and efficiency of the process by which you create the difference in thermodynamic potential. Furthermore, is it possible to turn your device into an engine and use perform work? If so, characterize its power and power fluctuations.\n\nHint: By using balls of different masses one can simulate a gas with different chemical species.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/ipt-2026-6-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 7,
+     "paper_label": "Open problems",
+     "title": "Double Decker Newton’s Cradle",
+     "problem": "Problem 7: Double Decker Newton’s Cradle\n\nMake a double decker Newton’s cradle (as in the video) and explain the phenomenon. Optimize the transmission of the kinetic energy between the levels. How does the number of balls per layer change the transmission efficiency? https://youtu.be/kY2YeM5fNDw"
+    },
+    {
+     "day": 1,
+     "number": 8,
+     "paper_label": "Open problems",
+     "title": "Eddy Current Engine",
+     "problem": "Problem 8: Eddy Current Engine\n\nMake an Eddy current engine, with an AC voltage source and aluminum discs as in the video. Explain the phenomena, maximize the angular velocity of the discs, and maximize the efficiency of this engine. https://www.youtube.com/shorts/TVdB5-UKN8s"
+    },
+    {
+     "day": 1,
+     "number": 9,
+     "paper_label": "Open problems",
+     "title": "Water “Laser”",
+     "problem": "Problem 9: Water “Laser”\n\nA shallow water tank mechanically excited by a motor features some of the basic ingredients of a laser (i.e. a cavity and an amplifier). To what extent can this simple analogy capture more complex aspects of laser physics, such as spontaneous and stimulated emission, population inversion, Q switching, and others?"
+    },
+    {
+     "day": 1,
+     "number": 10,
+     "paper_label": "Open problems",
+     "title": "Dancing Soapy Vortices",
+     "problem": "Problem 10: Dancing Soapy Vortices\n\nWhen exposed to sound, a soap film shows beautiful dancing color patterns. Under certain conditions, vortices appear on the film surface. Investigate the phenomena. What are the best conditions for them to appear (e.g. sound frequency, incident angle of the sound waves, size of the film, etc.)? https://www.youtube.com/shorts/j9Y3ansvt0U"
+    },
+    {
+     "day": 1,
+     "number": 11,
+     "paper_label": "Open problems",
+     "title": "Cosmic Skyscraper Tomography",
+     "problem": "Problem 11: Cosmic Skyscraper Tomography\n\nRadiography is an imaging technique that uses X-rays, gamma rays, or similar ionizing or non-ionizing radiation to view the shape of an object. There also exist many methods of using cosmic rays in tomography of terrestrial objects, such as muography. Develop a similar method that will allow you to determine how many floors are above you in the building where you place the experiment. How does the accuracy of your method depend on the relevant parameters?"
+    },
+    {
+     "day": 1,
+     "number": 12,
+     "paper_label": "Open problems",
+     "title": "Kinetic Voltmeter",
+     "problem": "Problem 12: Kinetic Voltmeter\n\nA DIY method of testing the charge of a battery is to drop it on a hard surface and observe whether it bounces. Explain the phenomenon and find other non-invasive mechanical methods to estimate the remaining charge. Optimize the accuracy of your method. https://www.youtube.com/watch?v=suH32X91sQE"
+    },
+    {
+     "day": 1,
+     "number": 13,
+     "paper_label": "Open problems",
+     "title": "Rice Holes",
+     "problem": "Problem 13: Rice Holes\n\nIf you cook rice without ever stirring it, you will find out that your well-cooked and tasty rice shows a pattern of holes like the one in the picture. Can you suggest a physical explanation for the phenomenon? Identify the relevant parameters.\n\nhttps://raw.githubusercontent.com/Eisatopon/physics-olympiads-bank/main/images/ipt-2026-13-fig1.png"
+    },
+    {
+     "day": 1,
+     "number": 14,
+     "paper_label": "Open problems",
+     "title": "Kaleidoscope Tomography",
+     "problem": "Problem 14: Kaleidoscope Tomography\n\nA kaleidoscope is an interesting device that uses a set of mirrors to construct fascinating geometric patterns. Using a coherent light source and optical elements on one end, and a camera on the other end, reconstruct the internal structure of the kaleidoscope."
+    },
+    {
+     "day": 1,
+     "number": 15,
+     "paper_label": "Open problems",
+     "title": "Singing Water",
+     "problem": "Problem 15: Singing Water\n\nSeveral cultures use water as a musical instrument, creating a variety of sounds depending on how the surface of the water is stroked. Explain how the sound is formed and investigate how the properties of the sound depend on the stroke technique. https://youtu.be/i5ECtJvKd94"
+    },
+    {
+     "day": 1,
+     "number": 16,
+     "paper_label": "Open problems",
+     "title": "Singing Flame",
+     "problem": "Problem 16: Singing Flame\n\nIt is now well known that flames can travel. However, did you know that they can sing too? They will emit sound if an alternating electrical current passes through them. Explain this phenomenon and identify the relevant parameters. Find a way to record sounds with the flame. Characterize the spectral response function of your device and optimize it to have the highest sound fidelity. https://www.youtube.com/watch?v=2ZJ8SF3BnNw"
+    },
+    {
+     "day": 1,
+     "number": 17,
+     "paper_label": "Open problems",
+     "title": "Crazy Cylinder",
+     "problem": "Problem 17: Crazy Cylinder\n\nFill the space between two parallel panels with liquid, then attach two threads to the ends of a heavy circular cylinder and submerge it into the liquid. The cylinder diameter should be slightly smaller than the inter-panel distance. Next, pull the cylinder up, and under some circumstances the cylinder will begin to hit the walls periodically. Explain this phenomenon. Identify the conditions for the oscillations to occur. What is the oscillation frequency and how does it depend on relevant parameters? What changes if the liquid is non-Newtonian?"
+    }
+   ]
+  }
+ ]
+}
